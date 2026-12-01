@@ -27,13 +27,16 @@ and leave a field null/None rather than guess when extraction fails
 to produce something parseable.
 """
 from __future__ import annotations
+import datetime
 import json
 import re
 import sqlite3
+import urllib.parse
 from pathlib import Path
-from typing import Any, Dict, Optional, Tuple
+from typing import Any, Dict, List, Optional, Tuple
 
 import requests
+from bs4 import BeautifulSoup
 
 from config.settings import PROJECT_ROOT, DATABASE_PATH
 from modules.source_tracking import register_source, record_statement_value
@@ -43,7 +46,11 @@ AUTO_DIR = PROJECT_ROOT / "data" / "processed" / "auto_fetched"
 AUTO_DIR.mkdir(parents=True, exist_ok=True)
 
 GEMINI_MODEL_SEARCH = "gemini-3.8-flash"
-GEMINI_MODEL_EXTRACT = "gemini-3.8-flash"  # higher-accuracy model for the actual figure extraction
+# NOTE: gemini-3.1-pro-preview is NOT available on the free tier (confirmed via
+# Google AI Studio's own forum - its free-tier rate limit is 0/0, so every call
+# 429s immediately, regardless of actual usage). Using Flash for extraction too,
+# since it's the strongest model this free API key can actually call.
+GEMINI_MODEL_EXTRACT = "gemini-3.8-flash"
 
 
 class AutoFetchError(Exception):
@@ -60,58 +67,147 @@ def _client(api_key: str):
 YEARS_TO_FETCH = 5  # matches the flagship companies' FY2021-22..FY2025-26 window
 
 
+def _duckduckgo_search(query: str, max_results: int = 8) -> List[Dict[str, str]]:
+    """Free, keyless web search via DuckDuckGo's HTML endpoint.
+
+    NOT using Gemini's built-in Google Search grounding tool here - that
+    tool requires an active paid billing tier even on an otherwise-free
+    Gemini API key (confirmed: it returns 429 RESOURCE_EXHAUSTED
+    immediately on free-tier keys, regardless of which model it's attached
+    to). DuckDuckGo's HTML results page needs no API key and no billing,
+    so this is what actually works on a free deployment.
+
+    Returns a list of {"title", "url", "snippet"} - real results only,
+    nothing synthesized. Returns an empty list (not an error) if the query
+    simply has no results, so callers can try other queries."""
+    try:
+        resp = requests.post(
+            "https://html.duckduckgo.com/html/",
+            data={"q": query},
+            headers={"User-Agent": "Mozilla/5.0 (compatible; FININTEL-AI research tool)"},
+            timeout=20,
+        )
+        resp.raise_for_status()
+    except requests.RequestException:
+        return []
+
+    soup = BeautifulSoup(resp.text, "html.parser")
+
+    # Primary selector matches DuckDuckGo's HTML-endpoint markup as of this
+    # writing. If their markup changes, fall back to scanning every link
+    # that carries DuckDuckGo's redirect wrapper (uddg=), which is a more
+    # stable signal than any particular class name.
+    anchors = soup.select("a.result__a")
+    if not anchors:
+        anchors = [a for a in soup.find_all("a", href=True) if "uddg=" in a["href"]]
+
+    results: List[Dict[str, str]] = []
+    for a in anchors[: max_results * 2]:  # grab extra before filtering, then trim
+        href = a.get("href", "")
+        real_url = href
+        if "uddg=" in href:
+            parsed = urllib.parse.urlparse(href)
+            qs = urllib.parse.parse_qs(parsed.query)
+            if "uddg" in qs:
+                real_url = urllib.parse.unquote(qs["uddg"][0])
+        if not real_url.lower().startswith(("http://", "https://")):
+            continue
+        title = a.get_text(strip=True)
+        snippet = ""
+        body = a.find_parent("div", class_="result__body")
+        if body:
+            snip_el = body.select_one(".result__snippet")
+            if snip_el:
+                snippet = snip_el.get_text(strip=True)
+        results.append({"title": title, "url": real_url, "snippet": snippet})
+        if len(results) >= max_results:
+            break
+    return results
+
+
 def locate_annual_reports(company_name: str, api_key: str, n_years: int = YEARS_TO_FETCH) -> Dict[str, Any]:
-    """Uses Gemini + Google Search grounding to identify the company's
-    BSE/NSE listing and find direct URLs to its last n_years annual
-    report PDFs (so multi-year models - Beneish, Piotroski, 5yr CFO
-    trend - have enough history to compute on a freshly-added company).
-    Returns a dict with a list of {financial_year, pdf_url} entries;
-    raises AutoFetchError if nothing sufficiently confident is found -
-    never guesses a scrip code or a URL that wasn't actually returned
-    by the grounded search. A company with fewer than n_years listed
-    (recent IPO) legitimately returns fewer entries - that is reported,
-    not padded with guesses."""
+    """Finds the company's listing info and up to n_years annual report
+    PDF URLs using a free DuckDuckGo web search (see _duckduckgo_search
+    for why this replaces Gemini's Google Search grounding tool - that
+    tool is billing-gated on free tier regardless of model). Gemini is
+    still used, but only to read genuine search results and pick/rank the
+    best matching URL per year - every URL Gemini returns is checked
+    against the actual search results before being trusted, so it is
+    structurally unable to fabricate a URL that wasn't really found. A
+    company with fewer than n_years listed (recent IPO) legitimately
+    returns fewer entries - that is reported, not padded with guesses."""
     from google.genai import types
 
-    client = _client(api_key)
-    prompt = f"""Find the Indian listed company "{company_name}" on BSE and/or NSE.
+    general_results = _duckduckgo_search(
+        f"{company_name} India NSE BSE annual report investor relations"
+    )
 
-I need:
-1. Its exact legal name as registered
-2. BSE scrip code (number) and/or NSE trading symbol, whichever you can verify
-3. Direct URLs to PDFs of its last {n_years} annual reports (one per
-   financial year, most recent first) - prefer the company's own
-   investor-relations page, or its BSE/NSE corporate filing page, not a
-   news article that merely mentions a report. If the company has been
-   listed for fewer than {n_years} years, only list the years that
-   actually exist - do not guess or fabricate a URL for a year with no
-   report.
+    current_year = datetime.datetime.now().year
+    all_candidates: List[Dict[str, str]] = list(general_results)
+    for i in range(n_years + 1):  # a little slack since FY naming/timing varies
+        fy_guess = f"FY{(current_year - i - 1) % 100:02d}-{(current_year - i) % 100:02d}"
+        all_candidates.extend(
+            _duckduckgo_search(f"{company_name} annual report {fy_guess} filetype:pdf", max_results=5)
+        )
 
-If you cannot find a verifiable direct PDF URL for a given year, leave
-it out of the list rather than guessing one. If the company name is
-ambiguous (matches multiple listed companies), list the candidates
-instead of picking one.
+    # De-duplicate by URL while preserving order
+    seen = set()
+    unique_candidates = []
+    for c in all_candidates:
+        if c["url"] not in seen:
+            seen.add(c["url"])
+            unique_candidates.append(c)
+
+    if not unique_candidates:
+        raise AutoFetchError(
+            f"Could not find any web search results for '{company_name}'. "
+            f"It may not be listed, or the name may be misspelled."
+        )
+
+    candidates_text = "\n".join(
+        f"- URL: {c['url']}\n  Title: {c['title']}\n  Snippet: {c['snippet']}"
+        for c in unique_candidates[:40]
+    )
+
+    prompt = f"""I searched the web for the Indian listed company "{company_name}" and its
+annual reports. Below are REAL search results (titles, URLs, snippets) -
+nothing here was invented by you, and you may not add any URL that isn't
+in this list.
+
+{candidates_text}
+
+From ONLY the URLs listed above (never invent or modify a URL), identify:
+1. The company's exact legal name as registered, if determinable from the snippets
+2. BSE scrip code and/or NSE trading symbol, if mentioned in any snippet
+3. Up to {n_years} of these URLs that are most likely to be direct links to
+   PDF annual reports for this company, one per financial year, most recent
+   first. Only include a URL if it plausibly is a PDF annual report for
+   THIS company (matching name) - do not include unrelated companies,
+   news articles, or non-PDF pages. If you are not confident about a
+   URL's financial year, label it "FY-Unclear" rather than guessing wrong.
+4. If none of the URLs above look like genuine annual report PDFs, say so
+   honestly in confidence_notes and return an empty "reports" list - do
+   not pick an unrelated URL just to fill the list.
+5. If multiple clearly different companies match "{company_name}", list
+   them in ambiguous_candidates instead of guessing which one is meant.
 
 Respond ONLY with JSON in this exact shape, no other text:
 {{
-  "legal_name": "...",
+  "legal_name": "... or null",
   "bse_scrip_code": "... or null",
   "nse_symbol": "... or null",
   "reports": [
-    {{"financial_year": "FY2024-25", "pdf_url": "..."}},
-    {{"financial_year": "FY2023-24", "pdf_url": "..."}}
+    {{"financial_year": "FY2024-25", "pdf_url": "... (must be copied exactly from the list above)"}}
   ],
   "ambiguous_candidates": ["..."],
   "confidence_notes": "why you believe these URLs are correct, or what you could not find"
 }}"""
 
+    client = _client(api_key)
     resp = client.models.generate_content(
         model=GEMINI_MODEL_SEARCH,
         contents=prompt,
-        config=types.GenerateContentConfig(
-            tools=[types.Tool(google_search=types.GoogleSearch())],
-            temperature=0.0,
-        ),
+        config=types.GenerateContentConfig(temperature=0.0),  # no grounding tool - it's billing-gated on free tier
     )
     text = resp.text or ""
     match = re.search(r"\{.*\}", text, re.DOTALL)
@@ -127,10 +223,18 @@ Respond ONLY with JSON in this exact shape, no other text:
             f"'{company_name}' is ambiguous - multiple listed companies match: "
             f"{', '.join(data['ambiguous_candidates'])}. Please specify the exact legal name or ticker."
         )
+
+    # Trust-but-verify: only accept a URL Gemini returns if it's literally
+    # one of the search results we actually found - Gemini cannot smuggle
+    # in a fabricated or modified URL.
+    valid_urls = {c["url"] for c in unique_candidates}
+    verified_reports = [rep for rep in data.get("reports", []) if rep.get("pdf_url") in valid_urls]
+    data["reports"] = verified_reports
+
     if not data.get("reports"):
         raise AutoFetchError(
-            f"Could not find any verifiable annual report PDFs for '{company_name}'. "
-            f"Notes from search: {data.get('confidence_notes', 'none')}"
+            f"Could not find any verifiable annual report PDFs for '{company_name}' via web search. "
+            f"Notes: {data.get('confidence_notes', 'none')}"
         )
     return data
 
