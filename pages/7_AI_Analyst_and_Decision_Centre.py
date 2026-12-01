@@ -1,7 +1,7 @@
 """PAGE 7 - AI ANALYST AND DECISION CENTRE"""
 import streamlit as st
 
-from modules.dashboard_common import render_sidebar_and_load, synthetic_banner
+from modules.dashboard_common import render_sidebar_and_load, synthetic_banner, unverified_banner
 from modules.fiss_scoring import compute_fiss
 from modules.altman_model import compute_altman_zscore
 from modules.forensic_analysis import run_all_forensic_triggers
@@ -16,6 +16,7 @@ cy, py, history = ctx["cy"], ctx["py"], ctx["history"]
 st.title("AI Analyst and Decision Centre")
 st.caption(f"{ctx['company_name']} - {ctx['financial_year']}")
 synthetic_banner(is_synthetic)
+unverified_banner(ctx["validation_status"])
 
 if LLM_PROVIDER == "none":
     st.info("No LLM API key is configured (see .env.example) - running in deterministic rule-based mode. "

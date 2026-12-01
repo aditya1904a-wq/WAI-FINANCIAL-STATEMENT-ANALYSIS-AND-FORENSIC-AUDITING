@@ -3,7 +3,7 @@ import streamlit as st
 import pandas as pd
 import plotly.graph_objects as go
 
-from modules.dashboard_common import render_sidebar_and_load, synthetic_banner
+from modules.dashboard_common import render_sidebar_and_load, synthetic_banner, unverified_banner
 from modules.cashflow_analysis import compute_all_cashflow_metrics
 from modules.beneish_model import compute_beneish_mscore
 
@@ -14,6 +14,7 @@ years, is_synthetic = ctx["years"], ctx["is_synthetic"]
 st.title("Earnings Quality and Cash-Flow Intelligence")
 st.caption(f"{ctx['company_name']}")
 synthetic_banner(is_synthetic)
+unverified_banner(ctx["validation_status"])
 
 rows = {}
 for i, y in enumerate(years):

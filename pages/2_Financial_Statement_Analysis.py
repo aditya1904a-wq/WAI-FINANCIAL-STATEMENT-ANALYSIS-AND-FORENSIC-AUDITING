@@ -3,7 +3,7 @@ import streamlit as st
 import pandas as pd
 import plotly.graph_objects as go
 
-from modules.dashboard_common import render_sidebar_and_load, synthetic_banner
+from modules.dashboard_common import render_sidebar_and_load, synthetic_banner, unverified_banner
 from modules.utils import pct_change
 
 st.set_page_config(page_title="Financial Statement Analysis", layout="wide")
@@ -13,6 +13,7 @@ years, is_synthetic = ctx["years"], ctx["is_synthetic"]
 st.title("Financial Statement Analysis")
 st.caption(f"{ctx['company_name']} - Consolidated, {years[0]['financial_year']} to {years[-1]['financial_year']}")
 synthetic_banner(is_synthetic)
+unverified_banner(ctx["validation_status"])
 
 df = pd.DataFrame(years).set_index("financial_year")
 

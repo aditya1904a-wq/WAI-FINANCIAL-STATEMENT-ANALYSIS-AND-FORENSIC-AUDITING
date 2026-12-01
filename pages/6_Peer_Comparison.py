@@ -4,8 +4,7 @@ import pandas as pd
 import plotly.graph_objects as go
 
 from modules.dashboard_common import render_sidebar_and_load, synthetic_banner
-from modules.data_loader import load_company_years, load_disclosures
-from config.settings import CANDIDATE_COMPANIES
+from modules.data_loader import load_company_years, load_disclosures, get_all_companies
 from modules.fiss_scoring import compute_fiss
 from modules.altman_model import compute_altman_zscore
 from modules.piotroski_model import compute_piotroski_fscore
@@ -18,10 +17,11 @@ ctx = render_sidebar_and_load()
 synthetic_any = False
 
 st.title("Peer Comparison")
-st.caption("All four candidate companies, same financial year and accounting basis (Consolidated)")
+st.caption("Every company currently loaded (flagship + any auto-fetched), same financial year and accounting basis (Consolidated)")
 
+all_companies = get_all_companies()
 rows = {}
-for c in CANDIDATE_COMPANIES:
+for c in all_companies:
     yrs, is_synth = load_company_years(c["ticker"])
     synthetic_any = synthetic_any or is_synth
     idx = next((i for i, y in enumerate(yrs) if y.get("financial_year") == ctx["financial_year"]), len(yrs) - 1)
@@ -35,7 +35,11 @@ for c in CANDIDATE_COMPANIES:
     piotroski = compute_piotroski_fscore(cy, py, yrs[idx - 2] if idx >= 2 else None) if py else {"total_score": None}
     rev_growth = pct_change(cy.get("revenue"), py.get("revenue")) if py else None
 
-    rows[c["name"]] = {
+    # Mark auto-fetched/unverified companies directly in the row label, since
+    # this page shows several companies side by side - a single banner at the
+    # top wouldn't tell you WHICH row's figures are unverified.
+    row_label = c["name"] + ("" if c.get("validation_status") == "Validated" else "  ⚠ Unverified")
+    rows[row_label] = {
         "FISS": fiss["fiss_overall_score"],
         "Revenue Growth %": rev_growth,
         "EBITDA Margin %": ebitda_margin(cy)["value"],
@@ -63,6 +67,8 @@ for name, r in rows.items():
 fig2.update_layout(height=400, xaxis_title="ROCE %", yaxis_title="CFO/PAT")
 st.plotly_chart(fig2, use_container_width=True)
 
-st.caption("Comparisons assume consistent accounting definitions and the same financial period across all four "
-           "companies; any company-specific consolidation-scope differences should be checked before drawing "
-           "conclusions (see company_master.consolidation_notes once populated from source documents).")
+st.caption("Comparisons assume consistent accounting definitions and the same financial period across companies; "
+           "any company-specific consolidation-scope differences should be checked before drawing conclusions "
+           "(see company_master.consolidation_notes once populated from source documents). Rows marked "
+           "'⚠ Unverified' were added via the auto-fetch feature and have not been manually cross-checked - "
+           "weigh them with more caution than the flagship companies.")

@@ -8,7 +8,7 @@ pages/ and are auto-discovered by Streamlit's multipage navigation.
 import streamlit as st
 import plotly.graph_objects as go
 
-from modules.dashboard_common import render_sidebar_and_load, synthetic_banner
+from modules.dashboard_common import render_sidebar_and_load, synthetic_banner, unverified_banner
 from modules.fiss_scoring import compute_fiss
 from modules.altman_model import compute_altman_zscore
 from modules.cashflow_analysis import cfo_to_pat
@@ -25,6 +25,7 @@ cy, py, history = ctx["cy"], ctx["py"], ctx["history"]
 st.title("Executive Intelligence")
 st.caption(f"{ctx['company_name']} - {ctx['financial_year']}")
 synthetic_banner(is_synthetic)
+unverified_banner(ctx["validation_status"])
 
 fiss_result = compute_fiss(history, disclosures) if len(history) >= 2 else None
 altman_result = compute_altman_zscore(cy)

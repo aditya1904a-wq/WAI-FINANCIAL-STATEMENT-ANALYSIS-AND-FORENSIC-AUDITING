@@ -2,7 +2,7 @@
 import streamlit as st
 import pandas as pd
 
-from modules.dashboard_common import render_sidebar_and_load, synthetic_banner
+from modules.dashboard_common import render_sidebar_and_load, synthetic_banner, unverified_banner
 from modules.financial_ratios import compute_all_ratios
 from modules.altman_model import compute_altman_zscore
 from modules.piotroski_model import compute_piotroski_fscore
@@ -14,6 +14,7 @@ years, is_synthetic = ctx["years"], ctx["is_synthetic"]
 st.title("Credit Risk and Financial Health")
 st.caption(f"{ctx['company_name']}")
 synthetic_banner(is_synthetic)
+unverified_banner(ctx["validation_status"])
 
 rows = {}
 for i, y in enumerate(years):

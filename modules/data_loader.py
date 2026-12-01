@@ -23,6 +23,27 @@ def get_connection() -> sqlite3.Connection:
     return conn
 
 
+def get_all_companies() -> List[Dict[str, Any]]:
+    """Returns every company in company_master - the 4 flagship,
+    manually-verified companies (validation_status='Validated') plus
+    any companies added later through the auto-fetch pipeline
+    (validation_status='Candidate'), so the sidebar's company picker
+    stays in sync with the database rather than the original hardcoded
+    4-company list. Falls back to the static CANDIDATE_COMPANIES list
+    only if the database itself can't be reached."""
+    try:
+        conn = get_connection()
+        rows = conn.execute(
+            "SELECT ticker, legal_name AS name, sector, validation_status FROM company_master ORDER BY company_id"
+        ).fetchall()
+        conn.close()
+        if rows:
+            return [dict(r) for r in rows]
+    except sqlite3.Error:
+        pass
+    return [dict(c, validation_status="Validated") for c in CANDIDATE_COMPANIES]
+
+
 def get_company_id(conn: sqlite3.Connection, ticker: str) -> Any:
     row = conn.execute("SELECT company_id FROM company_master WHERE ticker = ?", (ticker,)).fetchone()
     return row["company_id"] if row else None

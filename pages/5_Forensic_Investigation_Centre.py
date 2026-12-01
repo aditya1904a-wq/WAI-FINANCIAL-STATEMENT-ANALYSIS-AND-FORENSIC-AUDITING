@@ -1,7 +1,7 @@
 """PAGE 5 - FORENSIC INVESTIGATION CENTRE"""
 import streamlit as st
 
-from modules.dashboard_common import render_sidebar_and_load, synthetic_banner
+from modules.dashboard_common import render_sidebar_and_load, synthetic_banner, unverified_banner
 from modules.forensic_analysis import run_all_forensic_triggers
 from modules.benford_analysis import run_benford_test, generate_synthetic_demo_dataset
 from modules.ai_engine import root_cause_investigation
@@ -13,6 +13,7 @@ years, disclosures, is_synthetic = ctx["years"], ctx["disclosures"], ctx["is_syn
 st.title("Forensic Investigation Centre")
 st.caption(f"{ctx['company_name']}")
 synthetic_banner(is_synthetic)
+unverified_banner(ctx["validation_status"])
 
 alerts = run_all_forensic_triggers(years, disclosures) if len(years) >= 2 else []
 
