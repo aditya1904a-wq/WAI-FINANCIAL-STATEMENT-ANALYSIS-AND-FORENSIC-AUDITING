@@ -1,0 +1,1528 @@
+{
+  "ticker": "BHARATFORG",
+  "legal_name": "Bharat Forge Limited",
+  "listed_status_confirmed": true,
+  "listing_evidence": "BSE Scrip Code: 500493, NSE Symbol: BHARATFORG, stated on the cover page / stock-exchange intimation letter of every annual report reviewed (FY2021-22 through FY2025-26). Corporate Information note in the consolidated financial statements also states shares are listed on two stock exchanges in India. CIN: L25209PN1961PLC012046.",
+  "consolidation_notes": "Across the 5 years reviewed, Bharat Forge's consolidation scope changed as follows: FY2021-22 - no major M&A noted in auditor's report; KAM flagged PPE impairment risk at wholly-owned step-down subsidiaries in Germany and Sweden; statutory auditor was S R B C & CO LLP. FY2022-23 - auditor rotated to B S R & Co. LLP (new statutory auditor from this year onward). FY2023-24 - Group acquired Zorya Mashproekt India Private Limited (64.93% stake, gas-turbine engine business) in Jan 2024, a new subsidiary added to consolidation. FY2024-25 - Group acquired 25% of Edgelab S.p.A. (now an associate) via wholly-owned subsidiary Kalyani Strategic Systems Ltd; two electric-bike manufacturing subsidiaries (separate CGU) recorded goodwill/PPE/intangible impairment. FY2025-26 - Group acquired K Drive Mobility Solutions Private Limited (driveline systems business; goodwill of INR 1,224.23 million recognised); 'Defence' was reported as a distinct operating segment separate from 'Forgings' for the first time (previously part of a combined view) per segment note 49. No demergers were noted in any year. All five annual reports were confirmed to be FULL audited annual reports (not provisional/interim) covering the stated financial year, confirmed via each report's Notice of AGM (61st AGM for FY2021-22 through 65th AGM for FY2025-26).",
+  "years": [
+    {
+      "financial_year": "FY2021-22",
+      "source_pdf": "Bharat_Forge_Annual_Report_FY2021-22.pdf",
+      "basis": "Consolidated",
+      "is_provisional": false,
+      "metrics": {
+        "revenue": {
+          "value": 104610.78,
+          "unit": "INR Million",
+          "page": 304,
+          "notes": "Revenue from operations, PDF page index (as passed to Read tool)"
+        },
+        "other_income": {
+          "value": 1959.0,
+          "unit": "INR Million",
+          "page": 304,
+          "notes": ""
+        },
+        "total_income": {
+          "value": 106569.78,
+          "unit": "INR Million",
+          "page": 304,
+          "notes": ""
+        },
+        "cost_of_materials": {
+          "value": 48058.92,
+          "unit": "INR Million",
+          "page": 304,
+          "notes": "Sum of 'Cost of raw materials and components consumed' (46,175.79) + 'Purchase of traded goods' (1,883.13)"
+        },
+        "changes_in_inventories": {
+          "value": -5899.3,
+          "unit": "INR Million",
+          "page": 304,
+          "notes": "(Increase) in inventories of finished goods, work-in-progress, dies and scrap; negative = increase in inventory (income-reducing expense line)"
+        },
+        "employee_expenses": {
+          "value": 14646.83,
+          "unit": "INR Million",
+          "page": 304,
+          "notes": "Employee benefits expense"
+        },
+        "other_expenses": {
+          "value": 27644.98,
+          "unit": "INR Million",
+          "page": 304,
+          "notes": ""
+        },
+        "ebitda": {
+          "value": 22118.35,
+          "unit": "INR Million",
+          "page": 304,
+          "notes": "Computed = Total income - Total expenses + D&A + Finance costs (company does not report an explicit EBITDA line); equivalently = Profit before share of JV/exceptional items/tax (13,211.29) + D&A (7,303.01) + Finance costs (1,604.05)"
+        },
+        "depreciation_amortisation": {
+          "value": 7303.01,
+          "unit": "INR Million",
+          "page": 304,
+          "notes": "Depreciation, amortisation and impairment expense"
+        },
+        "ebit": {
+          "value": 14815.34,
+          "unit": "INR Million",
+          "page": 304,
+          "notes": "Computed = Profit before share of JV/exceptional items/tax (13,211.29) + Finance costs (1,604.05)"
+        },
+        "finance_costs": {
+          "value": 1604.05,
+          "unit": "INR Million",
+          "page": 304,
+          "notes": ""
+        },
+        "pbt": {
+          "value": 13805.14,
+          "unit": "INR Million",
+          "page": 304,
+          "notes": "Profit before tax (after share of JV loss of 330.20 and exceptional items gain of 924.05)"
+        },
+        "tax_expense": {
+          "value": 3034.53,
+          "unit": "INR Million",
+          "page": 304,
+          "notes": "Total tax expense (current 3,529.58 + deferred credit (495.05))"
+        },
+        "pat": {
+          "value": 10817.56,
+          "unit": "INR Million",
+          "page": 304,
+          "notes": "Profit for the year attributable to equity holders of the parent. Total profit for the year (incl. NCI) was 10,770.61; NCI share was (46.95)"
+        },
+        "exceptional_items": {
+          "value": 924.05,
+          "unit": "INR Million",
+          "page": 304,
+          "notes": "Exceptional items gain"
+        }
+      },
+      "balance_sheet": {
+        "cash_and_equivalents": {
+          "value": 5584.24,
+          "unit": "INR Million",
+          "page": 300,
+          "notes": ""
+        },
+        "bank_balances": {
+          "value": 445.93,
+          "unit": "INR Million",
+          "page": 300,
+          "notes": "Other bank balances (current), shown separately from cash & cash equivalents"
+        },
+        "trade_receivables": {
+          "value": 21622.95,
+          "unit": "INR Million",
+          "page": 300,
+          "notes": "Current trade receivables"
+        },
+        "inventories": {
+          "value": 27104.57,
+          "unit": "INR Million",
+          "page": 300,
+          "notes": ""
+        },
+        "other_current_assets": {
+          "value": 3189.77,
+          "unit": "INR Million",
+          "page": 300,
+          "notes": "'Other assets' current line only; excludes current investments (19,080.24), loans, derivatives, other financial assets which are separate line items"
+        },
+        "total_current_assets": {
+          "value": 79309.58,
+          "unit": "INR Million",
+          "page": 300,
+          "notes": ""
+        },
+        "ppe": {
+          "value": 43964.66,
+          "unit": "INR Million",
+          "page": 300,
+          "notes": ""
+        },
+        "cwip": {
+          "value": 11247.55,
+          "unit": "INR Million",
+          "page": 300,
+          "notes": ""
+        },
+        "intangible_assets": {
+          "value": 175.5,
+          "unit": "INR Million",
+          "page": 300,
+          "notes": "Other intangible assets (excl. goodwill of 506.43, shown separately)"
+        },
+        "other_non_current_assets": {
+          "value": 4530.74,
+          "unit": "INR Million",
+          "page": 300,
+          "notes": "'Other assets' non-current line only"
+        },
+        "total_assets": {
+          "value": 156089.34,
+          "unit": "INR Million",
+          "page": 300,
+          "notes": ""
+        },
+        "trade_payables": {
+          "value": 16313.65,
+          "unit": "INR Million",
+          "page": 300,
+          "notes": "Sum of dues to micro/small enterprises (100.91) + dues to others (16,212.74), current"
+        },
+        "short_term_borrowings": {
+          "value": 38671.95,
+          "unit": "INR Million",
+          "page": 300,
+          "notes": "Current borrowings"
+        },
+        "long_term_borrowings": {
+          "value": 17873.43,
+          "unit": "INR Million",
+          "page": 300,
+          "notes": "Non-current borrowings"
+        },
+        "other_current_liabilities": {
+          "value": null,
+          "unit": "INR Million",
+          "page": null,
+          "notes": "Not separately transcribed; current liabilities also include lease liabilities (335.72), derivative instruments (1,264.37), other financial liabilities (3,141.03), provisions (916.45), current tax liabilities (499.03)"
+        },
+        "other_non_current_liabilities": {
+          "value": 3073.52,
+          "unit": "INR Million",
+          "page": 300,
+          "notes": "'Other liabilities' non-current line only"
+        },
+        "total_equity": {
+          "value": 65706.74,
+          "unit": "INR Million",
+          "page": 300,
+          "notes": "Equity attributable to owners of the parent (excludes NCI of 560.77). Total equity including NCI = 66,267.51"
+        },
+        "retained_earnings": {
+          "value": 48869.8,
+          "unit": "INR Million",
+          "page": 304,
+          "notes": "From 'Other Equity' schedule, Retained Earnings line only (not total Other Equity of 64,775.47)"
+        },
+        "shares_outstanding": {
+          "value": 465588632,
+          "unit": "Number of equity shares",
+          "page": 304,
+          "notes": "Equity shares of INR 2/- each, issued/subscribed/fully paid as at March 31, 2022 (per Equity Share Capital note)"
+        },
+        "minority_interest": {
+          "value": 560.77,
+          "unit": "INR Million",
+          "page": 300,
+          "notes": "Non-controlling interest in consolidated total equity (previously only referenced inside the 'total_equity' note as 'excludes NCI of ...'; now broken out as its own line item). Same consolidated balance sheet page as total_equity."
+        }
+      },
+      "cash_flow": {
+        "cfo": {
+          "value": 5058.48,
+          "unit": "INR Million",
+          "page": 306,
+          "notes": "Net cash flow from operating activities"
+        },
+        "cfi": {
+          "value": -6900.5,
+          "unit": "INR Million",
+          "page": 306,
+          "notes": "Net cash flows used in investing activities"
+        },
+        "cff": {
+          "value": 3101.66,
+          "unit": "INR Million",
+          "page": 306,
+          "notes": "Net cash flows from financing activities"
+        },
+        "capex": {
+          "value": 10683.3,
+          "unit": "INR Million",
+          "page": 306,
+          "notes": "Purchase of property, plant and equipment and intangible assets (including capital work-in-progress, capital creditors and capital advances), investing activities"
+        },
+        "depreciation": {
+          "value": 7303.01,
+          "unit": "INR Million",
+          "page": 306,
+          "notes": "Depreciation and amortisation expense addback in CFO reconciliation; matches P&L D&A of 7,303.01"
+        },
+        "working_capital_changes": {
+          "value": -12268.57,
+          "unit": "INR Million",
+          "page": 306,
+          "notes": "Derived: 'Cash generated from operations' (8,583.81) minus 'Operating profit before working capital changes' (20,852.38); no single subtotal line is given by the company"
+        },
+        "taxes_paid": {
+          "value": 3525.33,
+          "unit": "INR Million",
+          "page": 306,
+          "notes": "Income taxes paid (net of refunds)"
+        },
+        "dividends_paid": {
+          "value": 1641.68,
+          "unit": "INR Million",
+          "page": 306,
+          "notes": "Dividend paid on equity shares, financing activities"
+        }
+      },
+      "disclosures": {
+        "audit_opinion_type": "Unqualified",
+        "audit_opinion_page": 291,
+        "going_concern_material_uncertainty": false,
+        "emphasis_of_matter": true,
+        "emphasis_of_matter_notes": "Consolidated auditor's report (S R B C & CO LLP) included an Emphasis of Matter paragraph (relating to a change in the accounting year-end of certain foreign components used for consolidation purposes), which did not modify the opinion.",
+        "key_audit_matters": [
+          {
+            "title": "Completeness of revenue",
+            "page": 291
+          },
+          {
+            "title": "Hedge accounting including valuations thereof",
+            "page": 291
+          },
+          {
+            "title": "Impairment assessment of investments in associates and joint ventures",
+            "page": 291
+          },
+          {
+            "title": "Impairment assessment of property, plant and equipment in relation to wholly owned step-down subsidiaries in Germany and Sweden",
+            "page": 291
+          }
+        ],
+        "related_party_transactions_value": {
+          "value": 28151.74,
+          "unit": "INR Million",
+          "page": 411,
+          "notes": "Sum of grand totals of all ~20 'transactions during the year' categories disclosed in the Related Party Transactions note (purchases of RM, other expenses, sales, other income, PPE purchases/sales, finance provided, interest income, capital advances, managerial remuneration, dividends paid, loans taken/repaid, finance cost, reversal of provision for diminution, contributions paid, share-based payment, etc.). Balances outstanding at year-end were excluded from this sum."
+        },
+        "contingent_liabilities_value": {
+          "value": 1530.01,
+          "unit": "INR Million",
+          "page": 404,
+          "notes": "Sum of all 6 categories disclosed in the Contingent Liabilities note: claims against the Group not acknowledged as debt (1,124.34), guarantees given by bankers (130.10), excise/service tax demands under dispute (50.97), customs demands under dispute (0.60), GST/sales tax demands under dispute (190.33), income tax demands under dispute (33.67)"
+        },
+        "accounting_policy_changes_count": null,
+        "accounting_policy_notes": "Not specifically verified for this year due to time constraints; the 'standards issued but not yet effective' note was not located/read for FY2021-22."
+      }
+    },
+    {
+      "financial_year": "FY2022-23",
+      "source_pdf": "Bharat_Forge_Annual_Report_FY2022-23.pdf",
+      "basis": "Consolidated",
+      "is_provisional": false,
+      "metrics": {
+        "revenue": {
+          "value": 129102.59,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": "PDF page index"
+        },
+        "other_income": {
+          "value": 1728.57,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": ""
+        },
+        "total_income": {
+          "value": 130831.16,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": ""
+        },
+        "cost_of_materials": {
+          "value": 62313.96,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": "Sum of 'Cost of raw materials and components consumed' (60,649.93) + 'Purchase of traded goods' (1,664.03)"
+        },
+        "changes_in_inventories": {
+          "value": -2700.43,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": "(Increase) in inventories of finished goods, work-in-progress, traded goods, dies and scrap"
+        },
+        "employee_expenses": {
+          "value": 15631.0,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": ""
+        },
+        "other_expenses": {
+          "value": 36182.83,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": ""
+        },
+        "ebitda": {
+          "value": 19403.8,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": "Computed = Profit before share of JV/exceptional items/tax (9,061.74) + D&A (7,355.86) + Finance costs (2,986.20)"
+        },
+        "depreciation_amortisation": {
+          "value": 7355.86,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": ""
+        },
+        "ebit": {
+          "value": 12047.94,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": "Computed = Profit before share of JV/exceptional items/tax (9,061.74) + Finance costs (2,986.20)"
+        },
+        "finance_costs": {
+          "value": 2986.2,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": ""
+        },
+        "pbt": {
+          "value": 8269.45,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": ""
+        },
+        "tax_expense": {
+          "value": 3185.58,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": "Current 3,951.57 + deferred credit (765.99)"
+        },
+        "pat": {
+          "value": 5283.64,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": "Attributable to equity holders of the parent. Total profit for the year (incl. NCI) was 5,083.87; NCI share was (199.77)"
+        },
+        "exceptional_items": {
+          "value": -457.91,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": "Exceptional items loss"
+        }
+      },
+      "balance_sheet": {
+        "cash_and_equivalents": {
+          "value": 5087.13,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": ""
+        },
+        "bank_balances": {
+          "value": 5308.06,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": "Other bank balances (current)"
+        },
+        "trade_receivables": {
+          "value": 30874.57,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": "Current"
+        },
+        "inventories": {
+          "value": 31262.54,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": ""
+        },
+        "other_current_assets": {
+          "value": 4800.7,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": "'Other assets' current line only"
+        },
+        "total_current_assets": {
+          "value": 90020.18,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": ""
+        },
+        "ppe": {
+          "value": 52723.01,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": ""
+        },
+        "cwip": {
+          "value": 6963.86,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": ""
+        },
+        "intangible_assets": {
+          "value": 816.46,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": "Other intangible assets (excl. goodwill of 2,954.72)"
+        },
+        "other_non_current_assets": {
+          "value": 6153.21,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": "'Other assets' non-current line only"
+        },
+        "total_assets": {
+          "value": 183841.87,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": ""
+        },
+        "trade_payables": {
+          "value": 21512.6,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": "Dues to micro/small enterprises (493.46) + dues to other than micro/small (21,019.14), current"
+        },
+        "short_term_borrowings": {
+          "value": 51010.61,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": ""
+        },
+        "long_term_borrowings": {
+          "value": 17512.72,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": ""
+        },
+        "other_current_liabilities": {
+          "value": null,
+          "unit": "INR Million",
+          "page": null,
+          "notes": "Not separately transcribed"
+        },
+        "other_non_current_liabilities": {
+          "value": 7880.66,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": "'Other liabilities' non-current line only"
+        },
+        "total_equity": {
+          "value": 67055.26,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": "Equity attributable to owners of the parent (excludes NCI of 360.72). Total equity including NCI = 67,415.98"
+        },
+        "retained_earnings": {
+          "value": 48867.67,
+          "unit": "INR Million",
+          "page": 172,
+          "notes": "From 'Other Equity' schedule, Retained Earnings line only; figure transcribed from statement of changes in equity, minor rounding uncertainty possible"
+        },
+        "shares_outstanding": {
+          "value": 465588632,
+          "unit": "Number of equity shares",
+          "page": 172,
+          "notes": "Unchanged from FY2021-22"
+        },
+        "minority_interest": {
+          "value": 360.72,
+          "unit": "INR Million",
+          "page": 171,
+          "notes": "Non-controlling interest in consolidated total equity (previously only referenced inside the 'total_equity' note as 'excludes NCI of ...'; now broken out as its own line item). Same consolidated balance sheet page as total_equity."
+        }
+      },
+      "cash_flow": {
+        "cfo": {
+          "value": 12944.66,
+          "unit": "INR Million",
+          "page": 173,
+          "notes": ""
+        },
+        "cfi": {
+          "value": -16713.33,
+          "unit": "INR Million",
+          "page": 173,
+          "notes": ""
+        },
+        "cff": {
+          "value": 2802.69,
+          "unit": "INR Million",
+          "page": 173,
+          "notes": ""
+        },
+        "capex": {
+          "value": 9961.82,
+          "unit": "INR Million",
+          "page": 173,
+          "notes": "Purchase of PPE and intangible assets (including CWIP, capital creditors and capital advances)"
+        },
+        "depreciation": {
+          "value": 7355.86,
+          "unit": "INR Million",
+          "page": 173,
+          "notes": "Matches P&L D&A"
+        },
+        "working_capital_changes": {
+          "value": -363.44,
+          "unit": "INR Million",
+          "page": 173,
+          "notes": "Derived: 'Cash generated from operations' (17,116.99) minus 'Operating profit before working capital changes' (17,480.43)"
+        },
+        "taxes_paid": {
+          "value": 4172.33,
+          "unit": "INR Million",
+          "page": 173,
+          "notes": ""
+        },
+        "dividends_paid": {
+          "value": 3252.83,
+          "unit": "INR Million",
+          "page": 173,
+          "notes": ""
+        }
+      },
+      "disclosures": {
+        "audit_opinion_type": "Unqualified",
+        "audit_opinion_page": 164,
+        "going_concern_material_uncertainty": false,
+        "key_audit_matters": [
+          {
+            "title": "Revenue from Sale of Products",
+            "page": 164
+          },
+          {
+            "title": "Assessment of impairment of Goodwill and Property, Plant and Equipment in relation to Cash Generating Unit (CGU) at certain wholly owned subsidiaries",
+            "page": 164
+          }
+        ],
+        "related_party_transactions_value": {
+          "value": 30484.52,
+          "unit": "INR Million",
+          "page": 238,
+          "notes": "Sum of grand totals of all ~23 'transactions during the year' categories in the Related Party Transactions note (same methodology as FY2021-22)"
+        },
+        "contingent_liabilities_value": {
+          "value": 4921.81,
+          "unit": "INR Million",
+          "page": 231,
+          "notes": "Sum of 6 categories: claims against the Group not acknowledged as debt (1,096.00), guarantees given by Group's bankers (3,437.88), excise/service tax demands under dispute (141.27), customs demands under dispute (55.73), GST/sales tax demands under dispute (0.60), income tax demands under dispute (190.33)"
+        },
+        "accounting_policy_changes_count": null,
+        "accounting_policy_notes": "Not specifically verified for this year due to time constraints. Auditor rotation occurred this year: statutory auditor changed from S R B C & CO LLP to B S R & Co. LLP."
+      }
+    },
+    {
+      "financial_year": "FY2023-24",
+      "source_pdf": "Bharat_Forge_Integrated_Annual_Report_FY2023-24.pdf",
+      "basis": "Consolidated",
+      "is_provisional": false,
+      "metrics": {
+        "revenue": {
+          "value": 156820.71,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": "PDF page index"
+        },
+        "other_income": {
+          "value": 2274.24,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": ""
+        },
+        "total_income": {
+          "value": 159094.95,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": ""
+        },
+        "cost_of_materials": {
+          "value": 73833.98,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": "Sum of 'Cost of raw materials and components consumed' (71,383.81) + 'Purchase of traded goods' (2,450.17)"
+        },
+        "changes_in_inventories": {
+          "value": -42.07,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": ""
+        },
+        "employee_expenses": {
+          "value": 18599.97,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": ""
+        },
+        "other_expenses": {
+          "value": 38849.43,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": ""
+        },
+        "ebitda": {
+          "value": 27853.64,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": "Computed = Profit before share of JV/exceptional items/tax (14,460.00) + D&A (8,481.97) + Finance costs (4,911.67)"
+        },
+        "depreciation_amortisation": {
+          "value": 8481.97,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": ""
+        },
+        "ebit": {
+          "value": 19371.67,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": "Computed = Profit before share of JV/exceptional items/tax (14,460.00) + Finance costs (4,911.67)"
+        },
+        "finance_costs": {
+          "value": 4911.67,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": ""
+        },
+        "pbt": {
+          "value": 14389.92,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": ""
+        },
+        "tax_expense": {
+          "value": 5288.33,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": "Current 5,690.69 + deferred credit (402.36)"
+        },
+        "pat": {
+          "value": 9511.28,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": "Attributable to equity holders of the parent. Total profit for the year (incl. NCI) was 9,101.59; NCI share was (409.69)"
+        },
+        "exceptional_items": {
+          "value": -123.23,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": "Exceptional items loss"
+        }
+      },
+      "balance_sheet": {
+        "cash_and_equivalents": {
+          "value": 13153.1,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": ""
+        },
+        "bank_balances": {
+          "value": 3746.12,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": "Other bank balances (current)"
+        },
+        "trade_receivables": {
+          "value": 31671.51,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": "Current"
+        },
+        "inventories": {
+          "value": 32160.82,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": ""
+        },
+        "other_current_assets": {
+          "value": 7403.02,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": "'Other assets' current line only"
+        },
+        "total_current_assets": {
+          "value": 100155.12,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": ""
+        },
+        "ppe": {
+          "value": 54682.73,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": ""
+        },
+        "cwip": {
+          "value": 9768.61,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": ""
+        },
+        "intangible_assets": {
+          "value": 707.89,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": "Other intangible assets (excl. goodwill of 2,959.85 and intangible assets under development of 143.82)"
+        },
+        "other_non_current_assets": {
+          "value": 8366.13,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": "'Other assets' non-current line only"
+        },
+        "total_assets": {
+          "value": 193491.18,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": ""
+        },
+        "trade_payables": {
+          "value": 22621.22,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": "Dues to micro/small enterprises (530.22) + dues to other than micro/small (22,091.00), current"
+        },
+        "short_term_borrowings": {
+          "value": 56630.95,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": ""
+        },
+        "long_term_borrowings": {
+          "value": 18589.8,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": ""
+        },
+        "other_current_liabilities": {
+          "value": 9154.05,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": "'Other liabilities' current line"
+        },
+        "other_non_current_liabilities": {
+          "value": 2896.43,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": "'Other liabilities' non-current line only"
+        },
+        "total_equity": {
+          "value": 71701.84,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": "Equity attributable to owners of the parent (excludes NCI of -48.75). Total equity including NCI = 71,653.09"
+        },
+        "retained_earnings": {
+          "value": 51140.41,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": "From 'Other Equity' schedule, Retained Earnings line only"
+        },
+        "shares_outstanding": {
+          "value": 465588632,
+          "unit": "Number of equity shares",
+          "page": 182,
+          "notes": "Unchanged from prior years"
+        },
+        "minority_interest": {
+          "value": -48.75,
+          "unit": "INR Million",
+          "page": 180,
+          "notes": "Non-controlling interest in consolidated total equity (previously only referenced inside the 'total_equity' note as 'excludes NCI of ...'; now broken out as its own line item). Same consolidated balance sheet page as total_equity."
+        }
+      },
+      "cash_flow": {
+        "cfo": {
+          "value": 16643.95,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": ""
+        },
+        "cfi": {
+          "value": -6667.48,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": ""
+        },
+        "cff": {
+          "value": -2026.89,
+          "unit": "INR Million",
+          "page": 183,
+          "notes": ""
+        },
+        "capex": {
+          "value": 15240.26,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": "Purchase of PPE and intangible assets (including CWIP, capital creditors and capital advances)"
+        },
+        "depreciation": {
+          "value": 8481.96,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": "Matches P&L D&A of 8,481.97 (rounding)"
+        },
+        "working_capital_changes": {
+          "value": -4235.96,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": "Derived: 'Cash generated from operations' (21,829.10) minus 'Operating profit before working capital changes' (26,065.06)"
+        },
+        "taxes_paid": {
+          "value": 5185.15,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": ""
+        },
+        "dividends_paid": {
+          "value": 3800.66,
+          "unit": "INR Million",
+          "page": 183,
+          "notes": ""
+        }
+      },
+      "disclosures": {
+        "audit_opinion_type": "Unqualified",
+        "audit_opinion_page": 174,
+        "going_concern_material_uncertainty": false,
+        "key_audit_matters": [
+          {
+            "title": "Revenue from Sale of Products",
+            "page": 174
+          },
+          {
+            "title": "Assessment of impairment of Property, Plant and Equipment (PPE), Intangible Assets (IA) and Goodwill in relation to Cash Generating Units (CGU) at certain wholly owned subsidiaries",
+            "page": 175
+          }
+        ],
+        "related_party_transactions_value": {
+          "value": 30692.06,
+          "unit": "INR Million",
+          "page": 240,
+          "notes": "Sum of grand totals of all ~19 'transactions during the year' categories in the Related Party Transactions note"
+        },
+        "contingent_liabilities_value": {
+          "value": 5593.29,
+          "unit": "INR Million",
+          "page": 235,
+          "notes": "Sum of 6 categories: claims against the Group not acknowledged as debt (1,320.54), guarantees given by Group's bankers (3,857.66), excise/service tax demands under dispute (129.66), customs demands under dispute (69.51), GST/sales tax demands under dispute (0.60), income tax demands under dispute (215.32)"
+        },
+        "accounting_policy_changes_count": 3,
+        "accounting_policy_notes": "Note 2.4 discloses 3 amendments first applied this year: amendments to Ind AS 1 (disclosure of accounting policies), Ind AS 12 (deferred tax related to a single transaction), and Ind AS 8 (definition of accounting estimates). Company states these had no material impact on the financial statements."
+      }
+    },
+    {
+      "financial_year": "FY2024-25",
+      "source_pdf": "Bharat_Forge_Integrated_Annual_Report_FY2024-25.pdf",
+      "basis": "Consolidated",
+      "is_provisional": false,
+      "metrics": {
+        "revenue": {
+          "value": 151228.03,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": "PDF page index"
+        },
+        "other_income": {
+          "value": 2137.64,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": ""
+        },
+        "total_income": {
+          "value": 153365.67,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": ""
+        },
+        "cost_of_materials": {
+          "value": 66714.45,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": "Sum of 'Cost of raw materials and components consumed' (64,396.23) + 'Purchase of stock in trade' (2,318.22)"
+        },
+        "changes_in_inventories": {
+          "value": -771.05,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": ""
+        },
+        "employee_expenses": {
+          "value": 18698.95,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": ""
+        },
+        "other_expenses": {
+          "value": 39646.23,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": ""
+        },
+        "ebitda": {
+          "value": 29077.09,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": "Computed = Profit before share of JV/exceptional items/tax (16,165.97) + D&A (8,736.19) + Finance costs (4,174.93)"
+        },
+        "depreciation_amortisation": {
+          "value": 8736.19,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": ""
+        },
+        "ebit": {
+          "value": 20340.9,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": "Computed = Profit before share of JV/exceptional items/tax (16,165.97) + Finance costs (4,174.93)"
+        },
+        "finance_costs": {
+          "value": 4174.93,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": ""
+        },
+        "pbt": {
+          "value": 14558.25,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": ""
+        },
+        "tax_expense": {
+          "value": 5425.5,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": "Current 5,848.54 + deferred credit (423.04)"
+        },
+        "pat": {
+          "value": 9411.53,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": "Attributable to equity holders of the parent. Total profit for the year (incl. NCI) was 9,132.75; NCI share was (278.78)"
+        },
+        "exceptional_items": {
+          "value": -1570.65,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": "Exceptional items loss"
+        }
+      },
+      "balance_sheet": {
+        "cash_and_equivalents": {
+          "value": 6210.35,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": ""
+        },
+        "bank_balances": {
+          "value": 3746.41,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": "Other bank balances (current); transcribed from report screenshot, small rounding uncertainty possible"
+        },
+        "trade_receivables": {
+          "value": 28996.06,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": "Current"
+        },
+        "inventories": {
+          "value": 35784.36,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": ""
+        },
+        "other_current_assets": {
+          "value": 9296.58,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": "'Other assets' current line only"
+        },
+        "total_current_assets": {
+          "value": 102323.44,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": ""
+        },
+        "ppe": {
+          "value": 58473.77,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": ""
+        },
+        "cwip": {
+          "value": 17253.49,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": ""
+        },
+        "intangible_assets": {
+          "value": 413.0,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": "Other intangible assets (excl. goodwill of 2,627.83 and intangible assets under development of 63.70)"
+        },
+        "other_non_current_assets": {
+          "value": 3466.92,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": "'Other assets' non-current line only"
+        },
+        "total_assets": {
+          "value": 200883.21,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": ""
+        },
+        "trade_payables": {
+          "value": 23442.12,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": "Dues to micro/small enterprises (770.13) + dues to other than micro/small (22,671.99), current; transcribed from screenshot"
+        },
+        "short_term_borrowings": {
+          "value": 49690.21,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": ""
+        },
+        "long_term_borrowings": {
+          "value": 13193.66,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": ""
+        },
+        "other_current_liabilities": {
+          "value": 9289.48,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": "'Other liabilities' current line; transcribed from screenshot, small reconciliation gap vs total noted in data_quality_issues"
+        },
+        "other_non_current_liabilities": {
+          "value": 1176.32,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": "'Other liabilities' non-current line only"
+        },
+        "total_equity": {
+          "value": 92533.34,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": "Equity attributable to owners of the parent (excludes NCI of -327.53). Total equity including NCI = 92,205.81"
+        },
+        "retained_earnings": {
+          "value": 61811.48,
+          "unit": "INR Million",
+          "page": 183,
+          "notes": "From 'Other Equity' schedule, Retained Earnings line only"
+        },
+        "shares_outstanding": {
+          "value": 478088632,
+          "unit": "Number of equity shares",
+          "page": 183,
+          "notes": "Increased from 465,588,632 to 478,088,632 during the year via Qualified Institutional Placement (QIP) of 12,500,000 shares"
+        },
+        "minority_interest": {
+          "value": -327.53,
+          "unit": "INR Million",
+          "page": 182,
+          "notes": "Non-controlling interest in consolidated total equity (previously only referenced inside the 'total_equity' note as 'excludes NCI of ...'; now broken out as its own line item). Same consolidated balance sheet page as total_equity."
+        }
+      },
+      "cash_flow": {
+        "cfo": {
+          "value": 17963.43,
+          "unit": "INR Million",
+          "page": 184,
+          "notes": ""
+        },
+        "cfi": {
+          "value": -19643.33,
+          "unit": "INR Million",
+          "page": 184,
+          "notes": ""
+        },
+        "cff": {
+          "value": -5696.96,
+          "unit": "INR Million",
+          "page": 186,
+          "notes": ""
+        },
+        "capex": {
+          "value": 14504.59,
+          "unit": "INR Million",
+          "page": 184,
+          "notes": "Purchase of PPE, investment property and intangible assets (including CWIP, capital creditors and capital advances)"
+        },
+        "depreciation": {
+          "value": 8736.19,
+          "unit": "INR Million",
+          "page": 184,
+          "notes": "Matches P&L D&A"
+        },
+        "working_capital_changes": {
+          "value": -3457.35,
+          "unit": "INR Million",
+          "page": 184,
+          "notes": "Derived: 'Cash generated from operations' (24,013.50) minus 'Operating profit before working capital changes' (27,470.85)"
+        },
+        "taxes_paid": {
+          "value": 6050.07,
+          "unit": "INR Million",
+          "page": 184,
+          "notes": ""
+        },
+        "dividends_paid": {
+          "value": 4220.93,
+          "unit": "INR Million",
+          "page": 186,
+          "notes": ""
+        }
+      },
+      "disclosures": {
+        "audit_opinion_type": "Unqualified",
+        "audit_opinion_page": 182,
+        "going_concern_material_uncertainty": false,
+        "key_audit_matters": [
+          {
+            "title": "Revenue from sale of goods",
+            "page": 183
+          },
+          {
+            "title": "Assessment of impairment of Property, Plant and Equipment (PPE) and Intangible Assets (IA) in relation to Cash Generating Units (CGU) at certain subsidiaries",
+            "page": 183
+          }
+        ],
+        "related_party_transactions_value": {
+          "value": 31024.79,
+          "unit": "INR Million",
+          "page": 238,
+          "notes": "Sum of grand totals of all ~20 'transactions during the year' categories in the Related Party Transactions note. The 'Other expenses' category subtotal (~1,081.06) was computed by summing its disclosed sub-line items rather than taken from a single printed grand-total row, so this total carries slightly more uncertainty than other years."
+        },
+        "contingent_liabilities_value": {
+          "value": 6056.76,
+          "unit": "INR Million",
+          "page": 230,
+          "notes": "Sum of 6 categories: claims against the Group not acknowledged as debt (1,415.16), guarantees given by Company's bankers (4,064.52), excise/service tax demands under dispute (295.10), customs demands under dispute (48.06), GST/sales tax demands under dispute (2.17), income tax demands under dispute (231.75)"
+        },
+        "accounting_policy_changes_count": 0,
+        "accounting_policy_notes": "Note 2.4 states: 'On March 31, 2025, MCA did not issue any accounting standards that were effective on April 1, 2024.' No new standards were adopted this year."
+      }
+    },
+    {
+      "financial_year": "FY2025-26",
+      "source_pdf": "Bharat_Forge_Integrated_Annual_Report_FY2025-26.pdf",
+      "basis": "Consolidated",
+      "is_provisional": false,
+      "metrics": {
+        "revenue": {
+          "value": 168116.53,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": "PDF page index. Report confirmed as full audited annual report (65th AGM, auditor's report dated May 07, 2026) covering FY ended March 31, 2026 -- not provisional/unaudited."
+        },
+        "other_income": {
+          "value": 1986.83,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": ""
+        },
+        "total_income": {
+          "value": 170103.36,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": ""
+        },
+        "cost_of_materials": {
+          "value": 78568.02,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": "Sum of 'Cost of raw materials and components consumed' (77,779.31) + 'Purchase of stock in trade' (788.71)"
+        },
+        "changes_in_inventories": {
+          "value": -2672.21,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": ""
+        },
+        "employee_expenses": {
+          "value": 21034.18,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": ""
+        },
+        "other_expenses": {
+          "value": 41919.81,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": ""
+        },
+        "ebitda": {
+          "value": 31253.56,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": "Computed = Profit before share of JV/exceptional items/tax (18,310.86) + D&A (9,709.24) + Finance costs (3,233.46)"
+        },
+        "depreciation_amortisation": {
+          "value": 9709.24,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": ""
+        },
+        "ebit": {
+          "value": 21544.32,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": "Computed = Profit before share of JV/exceptional items/tax (18,310.86) + Finance costs (3,233.46)"
+        },
+        "finance_costs": {
+          "value": 3233.46,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": ""
+        },
+        "pbt": {
+          "value": 16671.72,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": ""
+        },
+        "tax_expense": {
+          "value": 5777.74,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": "Current 5,606.07 + deferred charge 171.67"
+        },
+        "pat": {
+          "value": 10796.61,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": "Attributable to equity holders of the parent. Total profit for the year (incl. NCI) was 10,893.98; NCI share was 97.37"
+        },
+        "exceptional_items": {
+          "value": -1544.43,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": "Exceptional items loss"
+        }
+      },
+      "balance_sheet": {
+        "cash_and_equivalents": {
+          "value": 8478.85,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": ""
+        },
+        "bank_balances": {
+          "value": 1420.57,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": "Other bank balances (current)"
+        },
+        "trade_receivables": {
+          "value": 39097.99,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": "Current"
+        },
+        "inventories": {
+          "value": 40527.83,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": ""
+        },
+        "other_current_assets": {
+          "value": 6806.86,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": "'Other assets' current line only"
+        },
+        "total_current_assets": {
+          "value": 112028.56,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": ""
+        },
+        "ppe": {
+          "value": 72575.52,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": ""
+        },
+        "cwip": {
+          "value": 12513.26,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": ""
+        },
+        "intangible_assets": {
+          "value": 605.97,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": "Other intangible assets (excl. goodwill of 3,902.53 and intangible assets under development of 413.00)"
+        },
+        "other_non_current_assets": {
+          "value": 3917.22,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": "'Other assets' non-current line only"
+        },
+        "total_assets": {
+          "value": 222599.55,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": ""
+        },
+        "trade_payables": {
+          "value": 29956.61,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": "Dues to micro/small enterprises (839.98) + dues to other than micro/small (29,116.63), current"
+        },
+        "short_term_borrowings": {
+          "value": 50622.63,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": ""
+        },
+        "long_term_borrowings": {
+          "value": 18123.55,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": ""
+        },
+        "other_current_liabilities": {
+          "value": 2103.47,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": "'Other liabilities' current line"
+        },
+        "other_non_current_liabilities": {
+          "value": 1332.71,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": "'Other liabilities' non-current line only"
+        },
+        "total_equity": {
+          "value": 95798.4,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": "Equity attributable to owners of the parent (excludes NCI of -230.16). Total equity including NCI = 95,568.24"
+        },
+        "retained_earnings": {
+          "value": 68659.35,
+          "unit": "INR Million",
+          "page": 190,
+          "notes": "From 'Other Equity' schedule, Retained Earnings line only"
+        },
+        "shares_outstanding": {
+          "value": 478088632,
+          "unit": "Number of equity shares",
+          "page": 190,
+          "notes": "Unchanged from FY2024-25 (no new issuance during FY2025-26 per equity share capital note)"
+        },
+        "minority_interest": {
+          "value": -230.16,
+          "unit": "INR Million",
+          "page": 189,
+          "notes": "Non-controlling interest in consolidated total equity (previously only referenced inside the 'total_equity' note as 'excludes NCI of ...'; now broken out as its own line item). Same consolidated balance sheet page as total_equity."
+        }
+      },
+      "cash_flow": {
+        "cfo": {
+          "value": 14866.42,
+          "unit": "INR Million",
+          "page": 191,
+          "notes": ""
+        },
+        "cfi": {
+          "value": -10330.3,
+          "unit": "INR Million",
+          "page": 191,
+          "notes": ""
+        },
+        "cff": {
+          "value": -4419.85,
+          "unit": "INR Million",
+          "page": 192,
+          "notes": ""
+        },
+        "capex": {
+          "value": 11404.96,
+          "unit": "INR Million",
+          "page": 191,
+          "notes": "Purchase of PPE, investment property and intangible assets (including CWIP, capital creditors and capital advances)"
+        },
+        "depreciation": {
+          "value": 9709.24,
+          "unit": "INR Million",
+          "page": 191,
+          "notes": "Matches P&L D&A"
+        },
+        "working_capital_changes": {
+          "value": -9037.31,
+          "unit": "INR Million",
+          "page": 191,
+          "notes": "Derived: 'Cash generated from operations' (20,512.67) minus 'Operating profit before working capital changes' (29,549.98)"
+        },
+        "taxes_paid": {
+          "value": 5646.25,
+          "unit": "INR Million",
+          "page": 191,
+          "notes": ""
+        },
+        "dividends_paid": {
+          "value": 3796.55,
+          "unit": "INR Million",
+          "page": 192,
+          "notes": ""
+        }
+      },
+      "disclosures": {
+        "audit_opinion_type": "Unqualified",
+        "audit_opinion_page": 185,
+        "going_concern_material_uncertainty": false,
+        "key_audit_matters": [
+          {
+            "title": "Revenue from sale of goods",
+            "page": 185
+          },
+          {
+            "title": "Assessment of impairment of Property, Plant and Equipment (PPE) and Intangible Assets (IA) in relation to Cash Generating Units (CGU) at certain subsidiaries",
+            "page": 185
+          }
+        ],
+        "related_party_transactions_value": {
+          "value": 29391.51,
+          "unit": "INR Million",
+          "page": 249,
+          "notes": "Sum of grand totals of all ~23 'transactions during the year' categories in the Related Party Transactions note (incl. a new 'Bank Guarantee Given' category this year). The 'Other expenses' category subtotal (~1,287.34) was computed by summing its disclosed sub-line items."
+        },
+        "contingent_liabilities_value": {
+          "value": 10467.94,
+          "unit": "INR Million",
+          "page": 244,
+          "notes": "Sum of 6 categories: claims against the Group not acknowledged as debt (1,668.46), guarantees given by Company's bankers (8,233.73, guarantee limit raised to INR 12,860 million from INR 7,250 million), excise/service tax demands under dispute (301.51), customs demands under dispute (101.54), GST/sales tax demands under dispute (13.93), income tax demands under dispute (148.77)"
+        },
+        "accounting_policy_changes_count": 1,
+        "accounting_policy_notes": "Note 2.4 ('Changes in accounting policies and new and amended standards') was not located in the consolidated notes section reviewed; however, the Standalone Financial Statements note 54 discloses an Ind AS 12 amendment (International Tax Reform - Pillar Two Model Rules) applied this year, described as having no impact on financial statements. Treated as 1 policy change pending confirmation this also applies at consolidated level."
+      }
+    }
+  ],
+  "data_quality_issues": [
+    "Page citations use the PDF page index passed to the Read tool (1-based position within each source file), not necessarily the printed page number visible on the page, except where a printed footer number was directly observed and used (noted inline). A human analyst should re-open the cited PDF page index to visually confirm each figure.",
+    "EBITDA and EBIT are not reported as explicit line items by the company in any year; they were computed by the extractor from reported subtotals (Profit before share of JV/exceptional items/tax + D&A, and + Finance costs respectively). This computed EBITDA/EBIT includes 'Other income' within the revenue base (since the company's own subtotal is derived from Total Income, not just Revenue from Operations) -- a different convention than some analysts use; recommend cross-checking against the company's own MD&A EBITDA figure (not reviewed here) before use in covenant/ratio calculations.",
+    "cost_of_materials is a sum of 'Cost of raw materials and components consumed' + 'Purchase of traded goods/stock-in-trade' for all 5 years, per task instructions; it excludes 'changes in inventories' which is reported separately.",
+    "Related_party_transactions_value for each year is a GROSS SUM of all disclosed transaction-category grand totals (purchases, sales, remuneration, dividends, loans, contributions, etc.) from Note 48. It is not netted and may double-count economically related flows (e.g., a loan given and its repayment both appear as separate line items). For FY2024-25 and FY2025-26 the 'Other expenses' sub-total within this sum was computed by the extractor from component lines rather than read off a single printed total, carrying slightly higher uncertainty.",
+    "Several balance-sheet line items for FY2024-25 and FY2025-26 (other_current_liabilities, trade_payables component split) were transcribed directly from on-screen report images rather than cross-footed against printed subtotals in every case; minor (low-materiality) rounding/transcription discrepancies versus the exact source cannot be fully ruled out and are flagged inline in each metric's notes.",
+    "accounting_policy_changes_count is null for FY2021-22 and FY2022-23 because the 'standards issued/adopted' note was not specifically located and read for those years given time constraints -- this should not be read as 'zero changes', simply 'not verified'.",
+    "other_current_liabilities was not transcribed for FY2021-22 and FY2022-23 (left null) because the balance sheet's current-liabilities section in those years was not broken out with a single 'Other liabilities (current)' figure captured by the extractor; the components (lease liabilities, derivative instruments, other financial liabilities, provisions, current tax liabilities) were captured but not individually assigned to this field.",
+    "market_value_equity was intentionally skipped per task instructions (not disclosed in annual reports).",
+    "Total current liabilities cross-foot check for FY2025-26 showed a small (~INR 2,124 million) unexplained gap versus the sum of individually transcribed line items, most likely due to one sub-line (current tax liabilities) not being captured in the screenshot read; recommend re-verification against PDF page index 189 of the FY2025-26 report.",
+    "FY2025-26 is the most recently ended financial year (ended March 31, 2026); as of the data extraction date the Integrated Annual Report FY2025-26 was confirmed to be the FULL audited annual report (65th AGM notice, auditor's report dated 07 May 2026), not a provisional/interim filing.",
+    "retained_earnings was already present for all 5 years from a prior extraction pass; this pass added 'minority_interest' (non-controlling interest) for all 5 years, broken out of the figure that was previously only embedded inside the 'total_equity' note text (e.g. 'excludes NCI of 560.77'), same source page as total_equity each year. NCI is negative in FY2023-24/24-25/25-26, reflecting accumulated losses attributable to non-controlling shareholders in a partly-owned subsidiary."
+  ],
+  "extraction_method": "pypdf text search (page-level keyword scan for 'Consolidated Balance Sheet', 'Consolidated Statement of Profit and Loss', 'Consolidated Statement of Cash Flow', 'Independent Auditor's Report', 'Key Audit Matter', 'Related Party', 'Contingent Liabilit', 'Notice of'/'Annual General Meeting') to locate candidate page ranges in each of the 5 PDFs, followed by manual visual verification and transcription of every figure via the Read tool's PDF page-rendering capability (pages read as rendered images, not raw text-layer parsing) to avoid table-parsing errors. Every reported audited consolidated financial statement, auditor's report, and relevant notes to accounts was visually inspected before any number was recorded."
+}

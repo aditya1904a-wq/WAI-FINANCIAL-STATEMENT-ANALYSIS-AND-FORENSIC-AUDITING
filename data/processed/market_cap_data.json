@@ -1,0 +1,150 @@
+{
+  "BHARATFORG": {
+    "FY2021-22": {
+      "price": 700.60,
+      "price_date": "2022-03-31",
+      "shares_outstanding": 465590000,
+      "market_value_equity_crore": 32619.24,
+      "source": "Price: Yahoo Finance historical data for BHARATFORG.NS (https://finance.yahoo.com/quote/BHARATFORG.NS/history), close on 31-Mar-2022 (actual trading day). Shares outstanding: stockanalysis.com balance sheet data for BOM:500493 (https://stockanalysis.com/quote/bom/500493/financials/balance-sheet/), FY2022 (Mar 2022) = 465.59 million, cross-checked against Trendlyne shareholding pattern implied total (~465.6 million) for Mar-2022 quarter."
+    },
+    "FY2022-23": {
+      "price": 770.45,
+      "price_date": "2023-03-31",
+      "shares_outstanding": 465590000,
+      "market_value_equity_crore": 35871.38,
+      "source": "Price: Yahoo Finance historical data for BHARATFORG.NS, close on 31-Mar-2023 (actual trading day). Shares outstanding unchanged at 465.59 million per stockanalysis.com (FY2023 = Mar 2023)."
+    },
+    "FY2023-24": {
+      "price": 1129.60,
+      "price_date": "2024-03-28",
+      "shares_outstanding": 465590000,
+      "market_value_equity_crore": 52593.05,
+      "source": "Price: Yahoo Finance historical data for BHARATFORG.NS. 31-Mar-2024 was a Sunday and 29-Mar-2024 (Good Friday) was a market holiday; last trading day before fiscal year end was 28-Mar-2024. Shares outstanding 465.59 million per stockanalysis.com (FY2024 = Mar 2024, unchanged from FY2023)."
+    },
+    "FY2024-25": {
+      "price": 1169.15,
+      "price_date": "2025-03-28",
+      "shares_outstanding": 478090000,
+      "market_value_equity_crore": 55895.89,
+      "source": "Price: Yahoo Finance historical data for BHARATFORG.NS. 31-Mar-2025 was a market holiday (Eid-ul-Fitr); last trading day before fiscal year end was 28-Mar-2025. Shares outstanding per stockanalysis.com jumped to 478.09 million as of Mar-2025 (from 465.59 million as of Sep-2024), consistent with a capital raise/share issuance during H2 FY2024-25."
+    },
+    "FY2025-26": {
+      "price": 1674.60,
+      "price_date": "2026-03-30",
+      "shares_outstanding": 478090000,
+      "market_value_equity_crore": 80060.95,
+      "source": "Price: Yahoo Finance historical data for BHARATFORG.NS. 31-Mar-2026 (Tuesday) had no quoted close in Yahoo's table, implying a market holiday; last trading day before fiscal year end was 30-Mar-2026. Shares outstanding 478.09 million per stockanalysis.com (Q4 FY2026 = Mar 2026)."
+    }
+  },
+  "RKFORGE": {
+    "FY2021-22": {
+      "price": 157.40,
+      "price_date": "2022-03-31",
+      "shares_outstanding": 159890000,
+      "market_value_equity_crore": 2516.67,
+      "source": "Price: Yahoo Finance historical data for RKFORGE.NS, close on 31-Mar-2022 (actual trading day). Shares outstanding: stockanalysis.com balance sheet data for BOM:532527, FY2022 (Mar 2022) = 159.89 million."
+    },
+    "FY2022-23": {
+      "price": 286.10,
+      "price_date": "2023-03-31",
+      "shares_outstanding": 159890000,
+      "market_value_equity_crore": 4574.45,
+      "source": "Price: Yahoo Finance historical data for RKFORGE.NS, close on 31-Mar-2023 (actual trading day). Shares outstanding unchanged at 159.89 million per stockanalysis.com (FY2023 = Mar 2023)."
+    },
+    "FY2023-24": {
+      "price": 691.25,
+      "price_date": "2024-03-28",
+      "shares_outstanding": 180780000,
+      "market_value_equity_crore": 12496.42,
+      "source": "Price: Yahoo Finance historical data for RKFORGE.NS. Last trading day before fiscal year end (31-Mar-2024 was Sunday, 29-Mar-2024 was Good Friday holiday) was 28-Mar-2024. Shares outstanding rose to 180.78 million per stockanalysis.com (FY2024 = Mar 2024), up from 159.91M in Sep-2023, consistent with a preferential allotment / QIP during FY2023-24."
+    },
+    "FY2024-25": {
+      "price": 773.30,
+      "price_date": "2025-03-28",
+      "shares_outstanding": 181030000,
+      "market_value_equity_crore": 13999.05,
+      "source": "Price: Yahoo Finance historical data for RKFORGE.NS. 31-Mar-2025 was an Eid market holiday; last trading day before fiscal year end was 28-Mar-2025. Shares outstanding 181.03 million per stockanalysis.com (FY2025 = Mar 2025)."
+    },
+    "FY2025-26": {
+      "price": 466.60,
+      "price_date": "2026-03-30",
+      "shares_outstanding": 181450000,
+      "market_value_equity_crore": 8466.46,
+      "source": "Price: Yahoo Finance historical data for RKFORGE.NS. No quote for 31-Mar-2026 in Yahoo's table (market holiday); last trading day before fiscal year end was 30-Mar-2026. Shares outstanding 181.45 million per stockanalysis.com (Q4 FY2026 = Mar 2026). Note: large price decline vs FY2024-25 (773.30 -> 466.60) appears to reflect a genuine market sell-off in the stock during FY2025-26 (confirmed via web search discussing 'why is Ramkrishna Forgings share price falling'), not a stock split (shares outstanding did not materially change)."
+    }
+  },
+  "MMFORGINGS": {
+    "FY2021-22": {
+      "price": 422.88,
+      "price_date": "2022-03-31",
+      "shares_outstanding": 48280000,
+      "market_value_equity_crore": 2041.66,
+      "source": "Price: Yahoo Finance historical data for MMFL.NS, close on 31-Mar-2022 (actual trading day). Shares outstanding: stockanalysis.com balance sheet data for BOM:522241, constant at 48.28 million across all fiscal year-ends Mar-2022 through Mar-2026 (no splits/bonus issues found)."
+    },
+    "FY2022-23": {
+      "price": 419.58,
+      "price_date": "2023-03-31",
+      "shares_outstanding": 48280000,
+      "market_value_equity_crore": 2025.73,
+      "source": "Price: Yahoo Finance historical data for MMFL.NS, close on 31-Mar-2023 (actual trading day). Shares outstanding 48.28 million (unchanged)."
+    },
+    "FY2023-24": {
+      "price": 437.30,
+      "price_date": "2024-03-28",
+      "shares_outstanding": 48280000,
+      "market_value_equity_crore": 2111.28,
+      "source": "Price: Yahoo Finance historical data for MMFL.NS. 31-Mar-2024 was Sunday, 29-Mar-2024 Good Friday holiday; last trading day before fiscal year end was 28-Mar-2024. Shares outstanding 48.28 million (unchanged)."
+    },
+    "FY2024-25": {
+      "price": 338.60,
+      "price_date": "2025-03-28",
+      "shares_outstanding": 48280000,
+      "market_value_equity_crore": 1634.76,
+      "source": "Price: Yahoo Finance historical data for MMFL.NS. 31-Mar-2025 was an Eid market holiday; last trading day before fiscal year end was 28-Mar-2025. Shares outstanding 48.28 million (unchanged)."
+    },
+    "FY2025-26": {
+      "price": 371.55,
+      "price_date": "2026-03-30",
+      "shares_outstanding": 48280000,
+      "market_value_equity_crore": 1793.84,
+      "source": "Price: Yahoo Finance historical data for MMFL.NS. No quote for 31-Mar-2026 (market holiday); last trading day before fiscal year end was 30-Mar-2026. Shares outstanding 48.28 million (unchanged)."
+    }
+  },
+  "BALUFORGE": {
+    "FY2021-22": {
+      "price": null,
+      "price_date": null,
+      "shares_outstanding": 82310000,
+      "market_value_equity_crore": null,
+      "source": "UNAVAILABLE. Balu Forge Industries Ltd (BSE 531112) was renamed from 'Amaze Entertech Ltd' on 19-Oct-2020 (per arihantcapital.com name-change records) and was not listed on the NSE until 29-Apr-2024 (confirmed via indmoney.com and a DSIJ news article dated 02-May-2024 noting the NSE listing date); it traded only on the BSE prior to that. Extensive search across Yahoo Finance (.BO ticker blocked by robots.txt), stockanalysis.com, trendlyne, moneycontrol, indiainfoline, twelvedata, pocketful, groww, screener.in and BSE's own site did not yield a verifiable historical closing price for 31-Mar-2022. All of these sources either show only recent/live prices or JS-rendered charts not accessible via static fetch. DO NOT USE AN ESTIMATE for this cell; shares_outstanding (82.31 million, from stockanalysis.com balance sheet BOM:531112, Mar-2022) is reported for reference only."
+    },
+    "FY2022-23": {
+      "price": null,
+      "price_date": null,
+      "shares_outstanding": 83360000,
+      "market_value_equity_crore": null,
+      "source": "UNAVAILABLE for the same reasons as FY2021-22 (stock traded on BSE only, no accessible historical BSE quote found for 31-Mar-2023 despite multiple source attempts). Shares outstanding 83.36 million (stockanalysis.com, Mar-2023) reported for reference only."
+    },
+    "FY2023-24": {
+      "price": null,
+      "price_date": null,
+      "shares_outstanding": 102590000,
+      "market_value_equity_crore": null,
+      "source": "UNAVAILABLE. NSE listing occurred 29-Apr-2024, i.e. one month after this fiscal year end, so Yahoo's BALUFORGE.NS ticker has no data for Mar-2024 ('There are no [results] in the selected time period'). BSE-only historical quotes for 31-Mar-2024 could not be retrieved from any accessible source. A DSIJ article (02-May-2024) cites a 52-week range of Rs 92.55-307 as of early May 2024, which loosely suggests the stock was trading somewhere in that broad band around fiscal year-end, but this is not a verified closing price for the specific date and is NOT used as the data point. Shares outstanding 102.59 million (stockanalysis.com, Mar-2024) reported for reference only."
+    },
+    "FY2024-25": {
+      "price": 639.50,
+      "price_date": "2025-03-28",
+      "shares_outstanding": 110770000,
+      "market_value_equity_crore": 7083.74,
+      "source": "Price: Yahoo Finance historical data for BALUFORGE.NS (available post NSE listing of 29-Apr-2024). 31-Mar-2025 was an Eid market holiday; last trading day before fiscal year end was 28-Mar-2025. Shares outstanding 110.77 million per stockanalysis.com balance sheet (BOM:531112, FY2025 = Mar 2025). Confidence: moderate-high (price from NSE ticker data, consistent with the stock's known strong run during this period)."
+    },
+    "FY2025-26": {
+      "price": 386.20,
+      "price_date": "2026-03-30",
+      "shares_outstanding": 121390000,
+      "market_value_equity_crore": 4688.08,
+      "source": "Price: Yahoo Finance historical data for BALUFORGE.NS. No quote for 31-Mar-2026 (market holiday); last trading day before fiscal year end was 30-Mar-2026. Shares outstanding 121.39 million per stockanalysis.com (Q4 FY2026 = Mar 2026). Sanity check: at the current (01-Dec-2026) price of ~Rs 525-532 and shares around 116-121 million, implied market cap is roughly Rs 6,100-6,400 crore, in line with a separately reported live market cap of Rs 5,886 crore (pocketful.in, 01-Dec-2026), supporting the reliability of the shares-outstanding figure used here."
+    }
+  }
+}

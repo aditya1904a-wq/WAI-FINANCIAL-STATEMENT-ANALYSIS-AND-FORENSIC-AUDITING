@@ -1,0 +1,62 @@
+{
+  "FY2020-21": {
+    "audit_opinion_type": "Unqualified",
+    "emphasis_of_matter_notes": null,
+    "going_concern_material_uncertainty": false,
+    "key_audit_matters": [],
+    "related_party_transactions_value": 6.0665,
+    "contingent_liabilities_value": 5.8724,
+    "accounting_policy_changes_count": 0,
+    "is_synthetic": false
+  },
+  "FY2021-22": {
+    "audit_opinion_type": "Unqualified",
+    "emphasis_of_matter_notes": null,
+    "going_concern_material_uncertainty": false,
+    "key_audit_matters": [],
+    "related_party_transactions_value": 14.2751,
+    "contingent_liabilities_value": 6.2357000000000005,
+    "accounting_policy_changes_count": 0,
+    "is_synthetic": false
+  },
+  "FY2022-23": {
+    "audit_opinion_type": "Unqualified",
+    "emphasis_of_matter_notes": null,
+    "going_concern_material_uncertainty": false,
+    "key_audit_matters": [],
+    "related_party_transactions_value": 17.1775,
+    "contingent_liabilities_value": 0.0,
+    "accounting_policy_changes_count": 0,
+    "is_synthetic": false
+  },
+  "FY2023-24": {
+    "audit_opinion_type": "Unqualified",
+    "emphasis_of_matter_notes": null,
+    "going_concern_material_uncertainty": false,
+    "key_audit_matters": [],
+    "related_party_transactions_value": 20.3598,
+    "contingent_liabilities_value": 0.0,
+    "accounting_policy_changes_count": 1,
+    "is_synthetic": false
+  },
+  "FY2024-25": {
+    "audit_opinion_type": "Unqualified",
+    "emphasis_of_matter_notes": null,
+    "going_concern_material_uncertainty": false,
+    "key_audit_matters": [],
+    "related_party_transactions_value": 20.6072,
+    "contingent_liabilities_value": 0.0,
+    "accounting_policy_changes_count": 0,
+    "is_synthetic": false
+  },
+  "FY2025-26": {
+    "audit_opinion_type": "Unqualified",
+    "emphasis_of_matter_notes": null,
+    "going_concern_material_uncertainty": false,
+    "key_audit_matters": [],
+    "related_party_transactions_value": 14.5987,
+    "contingent_liabilities_value": 50.647200000000005,
+    "accounting_policy_changes_count": 0,
+    "is_synthetic": false
+  }
+}

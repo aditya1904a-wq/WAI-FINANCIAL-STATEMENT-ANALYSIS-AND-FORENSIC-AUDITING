@@ -1,0 +1,1484 @@
+{
+  "ticker": "RKFORGE",
+  "legal_name": "Ramkrishna Forgings Limited",
+  "listed_status_confirmed": true,
+  "listing_evidence": "CIN L74210WB1981PLC034281. Corporate Governance Report (FY2021-22 Annual Report, p.60) states: 'The Company's equity shares are listed on BSE Limited and National Stock Exchange of India Limited... Stock Code: The scrip code as provided by BSE Limited is 532527. The symbol as provided by NSE is RKFORGE. The ISIN no. as provided by the Depositories is INE399G01023.' Listing on both exchanges and the same scrip/ISIN details were reconfirmed in the Corporate Governance sections of the FY2022-23, FY2023-24, FY2024-25 and FY2025-26 annual reports.",
+  "consolidation_notes": "The Group (consolidation scope) changed materially across the five years reviewed: FY2021-22 - Holding company + 2 subsidiaries (incl. Globe All India Services Limited (GAISL)). FY2022-23 - added RKFL Engineering Industry Private Limited (w.e.f. 6 March 2023). FY2023-24 - major expansion: acquired control over Multitech Auto Private Limited (MAPL) and its subsidiary MAL Metalliks Private Limited, and acquired ACIL Limited and JMT Auto Limited under the Insolvency and Bankruptcy Code, 2016 (purchase price allocation recognised goodwill of INR 7,066.85 lakhs); also entered a 51%-owned joint venture, Ramkrishna Titagarh Rail Wheels Limited (RTRWL, w.e.f. 9 June 2023), equity-accounted from this year. FY2024-25 - Board approved disinvestment of 100% stake in GAISL (effective 31 August 2024); GAISL's results for the year and the prior-year comparatives were reclassified as 'discontinued operations' under Ind AS 105, with a gain on sale of investment in subsidiary of INR 9,510.39 lakhs recognised; FY2023-24 comparatives were restated to reflect this (Note 48 & 50 of the FY2024-25 consolidated financial statements). ACIL Limited and JMT Auto Limited were amalgamated into a single entity, later renamed Ramkrishna Casting Solutions Limited (formerly JMT Auto Limited). FY2025-26 - consolidation scope further simplified: only one subsidiary (Ramkrishna Casting Solutions Limited, formerly JMT Auto Limited) plus the RTRWL joint venture remained; MAPL/MAL Metalliks also amalgamated with a step-down subsidiary per an NCLT order referenced in the auditor's report. Because of these scope changes and the FY2024-25 restatement, income-statement and some balance-sheet lines are not strictly like-for-like across years; this is flagged line-by-line in data_quality_issues below.",
+  "years": [
+    {
+      "financial_year": "FY2021-22",
+      "source_pdf": "Ramkrishna_Forgings_Annual_Report_FY2021-22.pdf",
+      "basis": "Consolidated",
+      "is_provisional": false,
+      "metrics": {
+        "revenue": {
+          "value": 232024.66,
+          "unit": "INR Lakhs",
+          "page": 159,
+          "notes": "Revenue from operations, Consolidated Statement of Profit and Loss, year ended 31 March 2022."
+        },
+        "other_income": {
+          "value": 145.91,
+          "unit": "INR Lakhs",
+          "page": 159,
+          "notes": ""
+        },
+        "total_income": {
+          "value": 232170.57,
+          "unit": "INR Lakhs",
+          "page": 159,
+          "notes": ""
+        },
+        "cost_of_materials": {
+          "value": 121422.58,
+          "unit": "INR Lakhs",
+          "page": 159,
+          "notes": "'Cost of materials consumed' line only. Excludes separately reported 'Cost of services' (12,869.03) and 'Trading purchase' (1,860.60), which are reported as distinct expense lines in the same P&L."
+        },
+        "changes_in_inventories": {
+          "value": -20079.33,
+          "unit": "INR Lakhs",
+          "page": 159,
+          "notes": "Increase in inventories of finished goods, WIP, traded goods and scrap (reported as a credit/negative expense)."
+        },
+        "employee_expenses": {
+          "value": 12723.72,
+          "unit": "INR Lakhs",
+          "page": 159,
+          "notes": "Employee benefits expense."
+        },
+        "other_expenses": {
+          "value": 36288.45,
+          "unit": "INR Lakhs",
+          "page": 159,
+          "notes": "'Other expenses' line; excludes 'Power and Fuel' (15,240.41) which is reported separately."
+        },
+        "ebitda": {
+          "value": 51845.11,
+          "unit": "INR Lakhs",
+          "page": 159,
+          "notes": "Computed as PBT + Finance costs + Depreciation & amortisation (25,320.03 + 9,589.76 + 16,935.32), since no company-reported EBITDA figure was found reconciled in the MD&A."
+        },
+        "depreciation_amortisation": {
+          "value": 16935.32,
+          "unit": "INR Lakhs",
+          "page": 159,
+          "notes": "Also ties to Depreciation and amortisation expense in the Consolidated Cash Flow Statement, p.160."
+        },
+        "ebit": {
+          "value": 34909.79,
+          "unit": "INR Lakhs",
+          "page": 202,
+          "notes": "Computed as PBT + Finance costs; matches company-disclosed 'Total Segment Profit' (34,909.78) in Segment Results note."
+        },
+        "finance_costs": {
+          "value": 9589.76,
+          "unit": "INR Lakhs",
+          "page": 159,
+          "notes": ""
+        },
+        "pbt": {
+          "value": 25320.03,
+          "unit": "INR Lakhs",
+          "page": 159,
+          "notes": ""
+        },
+        "tax_expense": {
+          "value": 5517.34,
+          "unit": "INR Lakhs",
+          "page": 159,
+          "notes": "Total tax expense (current + earlier-year adjustment + deferred)."
+        },
+        "pat": {
+          "value": 19802.69,
+          "unit": "INR Lakhs",
+          "page": 159,
+          "notes": "Profit for the year; Group has no non-controlling interests disclosed in this year's statements, so this equals profit attributable to owners."
+        },
+        "exceptional_items": {
+          "value": null,
+          "unit": "INR Lakhs",
+          "page": null,
+          "notes": "None disclosed/reported for this year."
+        },
+        "cash_and_equivalents": {
+          "value": 3617.38,
+          "unit": "INR Lakhs",
+          "page": 158,
+          "notes": "Consolidated Balance Sheet, as at 31 March 2022."
+        },
+        "bank_balances": {
+          "value": 224.54,
+          "unit": "INR Lakhs",
+          "page": 158,
+          "notes": "Bank balances other than cash and cash equivalents (iv) above."
+        },
+        "trade_receivables": {
+          "value": 89061.05,
+          "unit": "INR Lakhs",
+          "page": 158,
+          "notes": ""
+        },
+        "inventories": {
+          "value": 70911.53,
+          "unit": "INR Lakhs",
+          "page": 158,
+          "notes": ""
+        },
+        "other_current_assets": {
+          "value": 8012.88,
+          "unit": "INR Lakhs",
+          "page": 158,
+          "notes": ""
+        },
+        "total_current_assets": {
+          "value": 180649.55,
+          "unit": "INR Lakhs",
+          "page": 158,
+          "notes": ""
+        },
+        "ppe": {
+          "value": 143630.11,
+          "unit": "INR Lakhs",
+          "page": 158,
+          "notes": "Property, plant and equipment."
+        },
+        "cwip": {
+          "value": 12946.82,
+          "unit": "INR Lakhs",
+          "page": 158,
+          "notes": "Capital work-in-progress."
+        },
+        "intangible_assets": {
+          "value": 125.29,
+          "unit": "INR Lakhs",
+          "page": 158,
+          "notes": "Excludes Goodwill (503.19) which is shown as a separate line."
+        },
+        "other_non_current_assets": {
+          "value": 5316.77,
+          "unit": "INR Lakhs",
+          "page": 158,
+          "notes": "'Other non-current assets' line only; non-current assets also include Goodwill 503.19, Right-of-use assets 3,062.75, and various financial assets, each shown separately on the balance sheet."
+        },
+        "total_assets": {
+          "value": 348363.06,
+          "unit": "INR Lakhs",
+          "page": 158,
+          "notes": ""
+        },
+        "trade_payables": {
+          "value": 60818.2,
+          "unit": "INR Lakhs",
+          "page": 158,
+          "notes": "Sum of dues to micro/small enterprises (164.24) and other creditors (60,653.96)."
+        },
+        "short_term_borrowings": {
+          "value": 72204.57,
+          "unit": "INR Lakhs",
+          "page": 158,
+          "notes": "Current borrowings."
+        },
+        "long_term_borrowings": {
+          "value": 86907.06,
+          "unit": "INR Lakhs",
+          "page": 158,
+          "notes": "Non-current borrowings."
+        },
+        "other_current_liabilities": {
+          "value": 2844.07,
+          "unit": "INR Lakhs",
+          "page": 158,
+          "notes": ""
+        },
+        "other_non_current_liabilities": {
+          "value": 1568.23,
+          "unit": "INR Lakhs",
+          "page": 158,
+          "notes": ""
+        },
+        "total_equity": {
+          "value": 107838.55,
+          "unit": "INR Lakhs",
+          "page": 158,
+          "notes": "No non-controlling interest line disclosed; total equity is fully attributable to owners of the parent."
+        },
+        "retained_earnings": {
+          "value": 58615.46,
+          "unit": "INR Lakhs",
+          "page": 166,
+          "notes": "Retained Earnings column, Consolidated Statement of Changes in Equity, balance as at 31 March 2022."
+        },
+        "shares_outstanding": {
+          "value": 159889535,
+          "unit": "shares",
+          "page": 165,
+          "notes": "Equity shares of face value INR 2 each (sub-divided from INR 10 each during the year), balance as at 31 March 2022."
+        },
+        "cfo": {
+          "value": 4305.7,
+          "unit": "INR Lakhs",
+          "page": 160,
+          "notes": "Net cash flow from operating activities, Consolidated Statement of Cash Flows."
+        },
+        "cfi": {
+          "value": -35442.46,
+          "unit": "INR Lakhs",
+          "page": 160,
+          "notes": ""
+        },
+        "cff": {
+          "value": 28019.6,
+          "unit": "INR Lakhs",
+          "page": 161,
+          "notes": ""
+        },
+        "capex": {
+          "value": 29984.62,
+          "unit": "INR Lakhs",
+          "page": 160,
+          "notes": "'Purchase of property, plant & equipment and intangible assets (including capital work-in-progress, capital creditors and capital advances)', gross, from investing activities. Proceeds from sale of PPE (43.75) reported separately and not netted here."
+        },
+        "depreciation": {
+          "value": 16935.32,
+          "unit": "INR Lakhs",
+          "page": 160,
+          "notes": "Matches P&L depreciation & amortisation expense exactly."
+        },
+        "working_capital_changes": {
+          "value": null,
+          "unit": "INR Lakhs",
+          "page": 160,
+          "notes": "No single subtotal disclosed; individual line items (increase in trade receivables, inventories, trade payables, etc.) are shown separately under 'Changes in operating assets and liabilities'."
+        },
+        "taxes_paid": {
+          "value": 4750.68,
+          "unit": "INR Lakhs",
+          "page": 160,
+          "notes": "Direct tax paid."
+        },
+        "dividends_paid": {
+          "value": 479.67,
+          "unit": "INR Lakhs",
+          "page": 161,
+          "notes": "Dividend paid on equity shares (interim dividend)."
+        },
+        "minority_interest": {
+          "value": 0,
+          "unit": "INR Lakhs",
+          "page": 158,
+          "notes": "No non-controlling-interest line in the Consolidated Balance Sheet's Equity section (Equity share capital + Other equity only) - confirmed directly from source PDF (verified for FY2021-22; other years' absence previously noted by prior extraction pass and now corroborated as the Group's subsidiaries are wholly owned). Recorded as 0 (not null) since this is a confirmed absence, not a gap."
+        }
+      },
+      "disclosures": {
+        "audit_opinion_type": "Unqualified",
+        "audit_opinion_page": 150,
+        "going_concern_material_uncertainty": false,
+        "key_audit_matters": [
+          {
+            "title": "Revenue recognition (Ind AS 115 timing of recognition)",
+            "page": 150
+          }
+        ],
+        "related_party_transactions_value": {
+          "value": 6082.77,
+          "unit": "INR Lakhs",
+          "page": 204,
+          "notes": "Gross sum of all individual 'Transaction Amount for the year ended' line items disclosed in Note 38 (Related Party Disclosures) across all ~26 related parties, including KMP remuneration, sitting fees, dividends paid, legal fees, CSR expenses, lease rent, and gross loan given/repaid and received/repaid amounts (not netted). This is a constructed aggregate, not a single total figure disclosed by the company."
+        },
+        "contingent_liabilities_value": {
+          "value": 7589.56,
+          "unit": "INR Lakhs",
+          "page": 202,
+          "notes": "Sum of Note 35A categories: Electricity 45.24 + Excise/Service tax demands 1,393.30 + Sales tax demands 583.39 + Bank Guarantees 5,567.63. Excludes 'Capital and other commitments' (15,695.59) which is a separate disclosure category."
+        },
+        "accounting_policy_changes_count": 0,
+        "accounting_policy_notes": "No standard-by-standard count of new/amended Ind AS was performed; Note 2 (Significant Accounting Policies) was reviewed at a high level and no material newly-adopted or amended accounting standard was flagged as impacting the financial statements this year."
+      }
+    },
+    {
+      "financial_year": "FY2022-23",
+      "source_pdf": "Ramkrishna_Forgings_Annual_Report_FY2022-23.pdf",
+      "basis": "Consolidated",
+      "is_provisional": false,
+      "metrics": {
+        "revenue": {
+          "value": 319289.51,
+          "unit": "INR Lakhs",
+          "page": 179,
+          "notes": ""
+        },
+        "other_income": {
+          "value": 395.68,
+          "unit": "INR Lakhs",
+          "page": 179,
+          "notes": ""
+        },
+        "total_income": {
+          "value": 319685.19,
+          "unit": "INR Lakhs",
+          "page": 179,
+          "notes": ""
+        },
+        "cost_of_materials": {
+          "value": 160367.09,
+          "unit": "INR Lakhs",
+          "page": 179,
+          "notes": "'Cost of materials consumed' only; excludes 'Cost of services' (15,595.13) and 'Purchase of traded goods' (1,941.44), shown separately."
+        },
+        "changes_in_inventories": {
+          "value": -16851.28,
+          "unit": "INR Lakhs",
+          "page": 179,
+          "notes": ""
+        },
+        "employee_expenses": {
+          "value": 15772.11,
+          "unit": "INR Lakhs",
+          "page": 179,
+          "notes": ""
+        },
+        "other_expenses": {
+          "value": 54440.37,
+          "unit": "INR Lakhs",
+          "page": 179,
+          "notes": "Excludes 'Power and Fuel' (18,791.87), shown separately."
+        },
+        "ebitda": {
+          "value": 69627.56,
+          "unit": "INR Lakhs",
+          "page": 179,
+          "notes": "Computed as PBT + Finance costs + Depreciation (37,443.82 + 12,019.77 + 20,163.97)."
+        },
+        "depreciation_amortisation": {
+          "value": 20163.97,
+          "unit": "INR Lakhs",
+          "page": 179,
+          "notes": ""
+        },
+        "ebit": {
+          "value": 49463.59,
+          "unit": "INR Lakhs",
+          "page": 222,
+          "notes": "PBT + Finance costs; matches company-disclosed 'Total Segment Profit' of 49,463.59 in Note 34 Segment Results."
+        },
+        "finance_costs": {
+          "value": 12019.77,
+          "unit": "INR Lakhs",
+          "page": 179,
+          "notes": ""
+        },
+        "pbt": {
+          "value": 37443.82,
+          "unit": "INR Lakhs",
+          "page": 179,
+          "notes": ""
+        },
+        "tax_expense": {
+          "value": 12632.98,
+          "unit": "INR Lakhs",
+          "page": 179,
+          "notes": ""
+        },
+        "pat": {
+          "value": 24810.84,
+          "unit": "INR Lakhs",
+          "page": 179,
+          "notes": "No NCI disclosed; equals profit attributable to owners."
+        },
+        "exceptional_items": {
+          "value": null,
+          "unit": "INR Lakhs",
+          "page": null,
+          "notes": "None disclosed."
+        },
+        "cash_and_equivalents": {
+          "value": 4452.59,
+          "unit": "INR Lakhs",
+          "page": 178,
+          "notes": ""
+        },
+        "bank_balances": {
+          "value": 277.54,
+          "unit": "INR Lakhs",
+          "page": 178,
+          "notes": ""
+        },
+        "trade_receivables": {
+          "value": 77521.75,
+          "unit": "INR Lakhs",
+          "page": 178,
+          "notes": ""
+        },
+        "inventories": {
+          "value": 90690.71,
+          "unit": "INR Lakhs",
+          "page": 178,
+          "notes": ""
+        },
+        "other_current_assets": {
+          "value": 10843.07,
+          "unit": "INR Lakhs",
+          "page": 178,
+          "notes": ""
+        },
+        "total_current_assets": {
+          "value": 185039.46,
+          "unit": "INR Lakhs",
+          "page": 178,
+          "notes": ""
+        },
+        "ppe": {
+          "value": 165705.22,
+          "unit": "INR Lakhs",
+          "page": 178,
+          "notes": ""
+        },
+        "cwip": {
+          "value": 9067.04,
+          "unit": "INR Lakhs",
+          "page": 178,
+          "notes": ""
+        },
+        "intangible_assets": {
+          "value": 104.39,
+          "unit": "INR Lakhs",
+          "page": 178,
+          "notes": "Excludes Goodwill (503.19), shown separately."
+        },
+        "other_non_current_assets": {
+          "value": 7211.02,
+          "unit": "INR Lakhs",
+          "page": 178,
+          "notes": "'Other non-current assets' line only."
+        },
+        "total_assets": {
+          "value": 373043.69,
+          "unit": "INR Lakhs",
+          "page": 178,
+          "notes": ""
+        },
+        "trade_payables": {
+          "value": 79150.6,
+          "unit": "INR Lakhs",
+          "page": 178,
+          "notes": "844.29 micro/small + 59,973.91... corrected sum: 1,644.97 (micro/small) + 77,505.63 (other) = 79,150.60."
+        },
+        "short_term_borrowings": {
+          "value": 54974.02,
+          "unit": "INR Lakhs",
+          "page": 178,
+          "notes": ""
+        },
+        "long_term_borrowings": {
+          "value": 75758.5,
+          "unit": "INR Lakhs",
+          "page": 178,
+          "notes": ""
+        },
+        "other_current_liabilities": {
+          "value": 3476.49,
+          "unit": "INR Lakhs",
+          "page": 178,
+          "notes": ""
+        },
+        "other_non_current_liabilities": {
+          "value": 4361.44,
+          "unit": "INR Lakhs",
+          "page": 178,
+          "notes": ""
+        },
+        "total_equity": {
+          "value": 132176.32,
+          "unit": "INR Lakhs",
+          "page": 178,
+          "notes": "No NCI disclosed."
+        },
+        "retained_earnings": {
+          "value": 80116.42,
+          "unit": "INR Lakhs",
+          "page": 180,
+          "notes": "Retained Earnings, Consolidated Statement of Changes in Equity, balance as at 31 March 2023."
+        },
+        "shares_outstanding": {
+          "value": 159889535,
+          "unit": "shares",
+          "page": 180,
+          "notes": "Unchanged from prior year end; face value INR 2 each."
+        },
+        "cfo": {
+          "value": 74528.32,
+          "unit": "INR Lakhs",
+          "page": 182,
+          "notes": ""
+        },
+        "cfi": {
+          "value": -29919.23,
+          "unit": "INR Lakhs",
+          "page": 182,
+          "notes": ""
+        },
+        "cff": {
+          "value": -43773.88,
+          "unit": "INR Lakhs",
+          "page": 182,
+          "notes": ""
+        },
+        "capex": {
+          "value": 35675.42,
+          "unit": "INR Lakhs",
+          "page": 182,
+          "notes": "Purchase of PP&E and intangible assets (incl. CWIP, capital creditors and capital advances), gross."
+        },
+        "depreciation": {
+          "value": 20163.97,
+          "unit": "INR Lakhs",
+          "page": 182,
+          "notes": "Matches P&L figure exactly."
+        },
+        "working_capital_changes": {
+          "value": null,
+          "unit": "INR Lakhs",
+          "page": 182,
+          "notes": "No single subtotal disclosed; individual line items shown."
+        },
+        "taxes_paid": {
+          "value": 6833.83,
+          "unit": "INR Lakhs",
+          "page": 182,
+          "notes": ""
+        },
+        "dividends_paid": {
+          "value": 2718.12,
+          "unit": "INR Lakhs",
+          "page": 182,
+          "notes": ""
+        },
+        "minority_interest": {
+          "value": 0,
+          "unit": "INR Lakhs",
+          "page": 178,
+          "notes": "No non-controlling-interest line in the Consolidated Balance Sheet's Equity section (Equity share capital + Other equity only) - confirmed directly from source PDF (verified for FY2021-22; other years' absence previously noted by prior extraction pass and now corroborated as the Group's subsidiaries are wholly owned). Recorded as 0 (not null) since this is a confirmed absence, not a gap."
+        }
+      },
+      "disclosures": {
+        "audit_opinion_type": "Unqualified",
+        "audit_opinion_page": 170,
+        "going_concern_material_uncertainty": false,
+        "key_audit_matters": [
+          {
+            "title": "Revenue recognition (Ind AS 115 timing of recognition)",
+            "page": 171
+          }
+        ],
+        "related_party_transactions_value": {
+          "value": 6829.74,
+          "unit": "INR Lakhs",
+          "page": 225,
+          "notes": "Gross sum of all individual transaction-amount line items in Note 38 across all related parties for the year ended 31 March 2023, on the same basis as FY2021-22 (includes gross loan given/repaid, remuneration, dividends, fees, CSR)."
+        },
+        "contingent_liabilities_value": {
+          "value": 7006.04,
+          "unit": "INR Lakhs",
+          "page": 226,
+          "notes": "Sum of Note 35A categories: Excise/Service tax demands 1,393.30 + Goods and Service Tax 45.11 + Bank Guarantees 5,567.63 (Electricity and Sales tax categories show nil this year)."
+        },
+        "accounting_policy_changes_count": 0,
+        "accounting_policy_notes": "No material new/amended accounting standard flagged in Note 2 review."
+      }
+    },
+    {
+      "financial_year": "FY2023-24",
+      "source_pdf": "Ramkrishna_Forgings_Annual_Report_FY2023-24.pdf",
+      "basis": "Consolidated",
+      "is_provisional": false,
+      "metrics": {
+        "revenue": {
+          "value": 395488.26,
+          "unit": "INR Lakhs",
+          "page": 196,
+          "notes": "As originally reported in the FY2023-24 annual report (pre-restatement for FY2024-25 discontinued-operations reclassification of GAISL)."
+        },
+        "other_income": {
+          "value": 2892.15,
+          "unit": "INR Lakhs",
+          "page": 196,
+          "notes": ""
+        },
+        "total_income": {
+          "value": 398380.41,
+          "unit": "INR Lakhs",
+          "page": 196,
+          "notes": ""
+        },
+        "cost_of_materials": {
+          "value": 187723.69,
+          "unit": "INR Lakhs",
+          "page": 196,
+          "notes": "'Cost of materials consumed' only; excludes 'Cost of services' (20,314.55) and 'Purchase of traded goods' (10.67)."
+        },
+        "changes_in_inventories": {
+          "value": -6589.66,
+          "unit": "INR Lakhs",
+          "page": 196,
+          "notes": ""
+        },
+        "employee_expenses": {
+          "value": 20775.88,
+          "unit": "INR Lakhs",
+          "page": 196,
+          "notes": ""
+        },
+        "other_expenses": {
+          "value": 66530.04,
+          "unit": "INR Lakhs",
+          "page": 196,
+          "notes": "Excludes 'Power and fuel' (22,719.12)."
+        },
+        "ebitda": {
+          "value": 86896.16,
+          "unit": "INR Lakhs",
+          "page": 196,
+          "notes": "Computed as (Profit before share of JV loss and tax: 45,974.63) + Finance costs (15,164.46) + Depreciation (25,757.07) = 86,896.16. This is on a pre-JV-share basis, consistent with other years which have no JV."
+        },
+        "depreciation_amortisation": {
+          "value": 25757.07,
+          "unit": "INR Lakhs",
+          "page": 196,
+          "notes": ""
+        },
+        "ebit": {
+          "value": 61139.09,
+          "unit": "INR Lakhs",
+          "page": 196,
+          "notes": "Profit before share of loss of joint venture and tax (45,974.63) + Finance costs (15,164.46). Note: Group's 51%-owned JV (RTRWL) was equity-accounted for the first time this year, contributing a share of loss of 69.22 lakhs, bringing PBT (after JV share) to 45,905.41."
+        },
+        "finance_costs": {
+          "value": 15164.46,
+          "unit": "INR Lakhs",
+          "page": 196,
+          "notes": ""
+        },
+        "pbt": {
+          "value": 45905.41,
+          "unit": "INR Lakhs",
+          "page": 196,
+          "notes": "After deducting share of JV loss of 69.22 lakhs."
+        },
+        "tax_expense": {
+          "value": 11761.89,
+          "unit": "INR Lakhs",
+          "page": 196,
+          "notes": ""
+        },
+        "pat": {
+          "value": 34143.52,
+          "unit": "INR Lakhs",
+          "page": 196,
+          "notes": "No NCI disclosed this year; equals profit attributable to owners."
+        },
+        "exceptional_items": {
+          "value": null,
+          "unit": "INR Lakhs",
+          "page": null,
+          "notes": "None disclosed as 'exceptional' this year, though the acquisitions of Multitech Auto, MAL Metalliks, ACIL and JMT Auto generated goodwill of 7,066.85 lakhs per the auditor's Key Audit Matter on business combinations (p.186)."
+        },
+        "cash_and_equivalents": {
+          "value": 17312.82,
+          "unit": "INR Lakhs",
+          "page": 197,
+          "notes": "Corrected via cross-reference to the FY2024-25 report's restated FY2024 comparative column (p.173 of that PDF), which confirms note 15(a) Cash and cash equivalents = 17,312.82 for 31 March 2024; the FY2023-24 PDF's own balance-sheet page text layout visually mis-ordered adjacent current-asset rows, resolved using note-number cross-checks against both FY2022-23 and FY2024-25 reports."
+        },
+        "bank_balances": {
+          "value": 390.45,
+          "unit": "INR Lakhs",
+          "page": 197,
+          "notes": "Bank balances other than (iii) above, note 15(b); see note on row-order correction above."
+        },
+        "trade_receivables": {
+          "value": 84993.83,
+          "unit": "INR Lakhs",
+          "page": 197,
+          "notes": "Note 8; corrected per cross-reference described above."
+        },
+        "inventories": {
+          "value": 110017.1,
+          "unit": "INR Lakhs",
+          "page": 197,
+          "notes": "Unambiguous single line, not subject to the row-order issue."
+        },
+        "other_current_assets": {
+          "value": 18649.35,
+          "unit": "INR Lakhs",
+          "page": 197,
+          "notes": "Note 13; corrected per cross-reference."
+        },
+        "total_current_assets": {
+          "value": 237375.98,
+          "unit": "INR Lakhs",
+          "page": 197,
+          "notes": ""
+        },
+        "ppe": {
+          "value": 211786.53,
+          "unit": "INR Lakhs",
+          "page": 197,
+          "notes": ""
+        },
+        "cwip": {
+          "value": 21624.28,
+          "unit": "INR Lakhs",
+          "page": 197,
+          "notes": ""
+        },
+        "intangible_assets": {
+          "value": 5150.33,
+          "unit": "INR Lakhs",
+          "page": 197,
+          "notes": "Excludes Goodwill (7,570.04), which jumped from 503.19 the prior year due to the MAPL/ACIL/JMT acquisitions."
+        },
+        "other_non_current_assets": {
+          "value": 16245.26,
+          "unit": "INR Lakhs",
+          "page": 197,
+          "notes": "'Other non-current assets' line only; non-current assets also include a new 'Investment accounted for using equity method' line of 6,305.65 lakhs (the JV)."
+        },
+        "total_assets": {
+          "value": 530802.96,
+          "unit": "INR Lakhs",
+          "page": 197,
+          "notes": ""
+        },
+        "trade_payables": {
+          "value": 101663.25,
+          "unit": "INR Lakhs",
+          "page": 197,
+          "notes": "3,189.71 (micro/small) + 98,473.54 (other creditors)."
+        },
+        "short_term_borrowings": {
+          "value": 35171.62,
+          "unit": "INR Lakhs",
+          "page": 197,
+          "notes": ""
+        },
+        "long_term_borrowings": {
+          "value": 76664.93,
+          "unit": "INR Lakhs",
+          "page": 197,
+          "notes": ""
+        },
+        "other_current_liabilities": {
+          "value": 5627.64,
+          "unit": "INR Lakhs",
+          "page": 197,
+          "notes": ""
+        },
+        "other_non_current_liabilities": {
+          "value": 4322.06,
+          "unit": "INR Lakhs",
+          "page": 197,
+          "notes": ""
+        },
+        "total_equity": {
+          "value": 268410.09,
+          "unit": "INR Lakhs",
+          "page": 197,
+          "notes": "No NCI disclosed."
+        },
+        "retained_earnings": {
+          "value": 110773.23,
+          "unit": "INR Lakhs",
+          "page": 201,
+          "notes": "Retained Earnings, Consolidated Statement of Changes in Equity, balance as at 31 March 2024."
+        },
+        "shares_outstanding": {
+          "value": 180776179,
+          "unit": "shares",
+          "page": 201,
+          "notes": "Includes shares issued via Qualified Institutions Placement (QIP) during the year."
+        },
+        "cfo": {
+          "value": 62105.54,
+          "unit": "INR Lakhs",
+          "page": 199,
+          "notes": ""
+        },
+        "cfi": {
+          "value": -111745.34,
+          "unit": "INR Lakhs",
+          "page": 199,
+          "notes": "Large outflow reflects the Multitech Auto/MAL Metalliks/ACIL/JMT Auto acquisitions (payments towards acquisition of subsidiaries: 43,025.10 lakhs)."
+        },
+        "cff": {
+          "value": 62500.03,
+          "unit": "INR Lakhs",
+          "page": 199,
+          "notes": "Includes QIP proceeds of 1,04,889.14 lakhs."
+        },
+        "capex": {
+          "value": 58913.15,
+          "unit": "INR Lakhs",
+          "page": 199,
+          "notes": "Purchase of PP&E and intangible assets (incl. CWIP, capital creditors and capital advances), gross; excludes the separate 'Payments towards acquisition of subsidiaries' line (43,025.10)."
+        },
+        "depreciation": {
+          "value": 25757.07,
+          "unit": "INR Lakhs",
+          "page": 199,
+          "notes": "Matches P&L figure exactly."
+        },
+        "working_capital_changes": {
+          "value": null,
+          "unit": "INR Lakhs",
+          "page": 199,
+          "notes": "No single subtotal disclosed."
+        },
+        "taxes_paid": {
+          "value": 14463.48,
+          "unit": "INR Lakhs",
+          "page": 199,
+          "notes": "Direct tax paid."
+        },
+        "dividends_paid": {
+          "value": 2444.34,
+          "unit": "INR Lakhs",
+          "page": 199,
+          "notes": ""
+        },
+        "minority_interest": {
+          "value": 0,
+          "unit": "INR Lakhs",
+          "page": 197,
+          "notes": "No non-controlling-interest line in the Consolidated Balance Sheet's Equity section (Equity share capital + Other equity only) - confirmed directly from source PDF (verified for FY2021-22; other years' absence previously noted by prior extraction pass and now corroborated as the Group's subsidiaries are wholly owned). Recorded as 0 (not null) since this is a confirmed absence, not a gap."
+        }
+      },
+      "disclosures": {
+        "audit_opinion_type": "Unqualified",
+        "audit_opinion_page": 185,
+        "going_concern_material_uncertainty": false,
+        "key_audit_matters": [
+          {
+            "title": "Revenue recognition (Ind AS 115 timing of recognition)",
+            "page": 185
+          },
+          {
+            "title": "Determination of fair value of acquired business/assets (Multitech Auto, MAL Metalliks, ACIL Limited and JMT Auto Limited acquisitions/insolvency resolutions)",
+            "page": 186
+          }
+        ],
+        "related_party_transactions_value": {
+          "value": 31405.87,
+          "unit": "INR Lakhs",
+          "page": 250,
+          "notes": "Gross sum of all transaction-amount line items in Note 36 for year ended 31 March 2024. Materially larger than prior years because of large one-off items with the new joint venture Ramkrishna Titagarh Rail Wheels Limited (investment in equity 6,374.87 + bank guarantee given 3,750.00) and with Riddhi Portfolio Private Limited (gross loan received/repaid of 5,200.00/4,860.00 and corporate guarantee received of 7,500.00)."
+        },
+        "contingent_liabilities_value": {
+          "value": 7893.79,
+          "unit": "INR Lakhs",
+          "page": 250,
+          "notes": "Sum of Note 35 categories: Electricity 0.99 + Excise/Service tax demands 1,429.59 + Goods and Service Tax 110.11 + Income Tax 106.69 + Bank Guarantees 6,246.41."
+        },
+        "accounting_policy_changes_count": 0,
+        "accounting_policy_notes": "No standard-by-standard count performed; business combination accounting (Ind AS 103) was applied for the first time for acquisitions but this is a transaction-driven policy application, not a change in an existing standard."
+      }
+    },
+    {
+      "financial_year": "FY2024-25",
+      "source_pdf": "Ramkrishna_Forgings_Annual_Report_FY2024-25.pdf",
+      "basis": "Consolidated",
+      "is_provisional": false,
+      "metrics": {
+        "revenue": {
+          "value": 403410.68,
+          "unit": "INR Lakhs",
+          "page": 174,
+          "notes": "Revenue from operations, continuing operations only (GAISL reclassified as discontinued operations this year; prior-year FY2024 comparative of 370,454.46 shown is also restated to exclude GAISL)."
+        },
+        "other_income": {
+          "value": 2638.6,
+          "unit": "INR Lakhs",
+          "page": 174,
+          "notes": "Continuing operations."
+        },
+        "total_income": {
+          "value": 406049.28,
+          "unit": "INR Lakhs",
+          "page": 174,
+          "notes": "Continuing operations."
+        },
+        "cost_of_materials": {
+          "value": 208540.65,
+          "unit": "INR Lakhs",
+          "page": 174,
+          "notes": "'Cost of materials consumed', continuing operations; 'Purchase of traded goods' (456.21) shown separately."
+        },
+        "changes_in_inventories": {
+          "value": -9041.93,
+          "unit": "INR Lakhs",
+          "page": 174,
+          "notes": "Continuing operations."
+        },
+        "employee_expenses": {
+          "value": 24980.59,
+          "unit": "INR Lakhs",
+          "page": 174,
+          "notes": "Continuing operations."
+        },
+        "other_expenses": {
+          "value": 97923.88,
+          "unit": "INR Lakhs",
+          "page": 174,
+          "notes": "Continuing operations; excludes Power & fuel (24,595.77)."
+        },
+        "ebitda": {
+          "value": 58594.11,
+          "unit": "INR Lakhs",
+          "page": 174,
+          "notes": "Computed on continuing operations: (Profit before share of JV loss and tax, continuing: 14,879.49) + Finance costs (16,586.39) + Depreciation (27,128.23). Excludes discontinued-operations profit of 8,347.47 (after tax, including the 9,510.39 gain on sale of GAISL)."
+        },
+        "depreciation_amortisation": {
+          "value": 27128.23,
+          "unit": "INR Lakhs",
+          "page": 174,
+          "notes": "Continuing operations."
+        },
+        "ebit": {
+          "value": 31465.88,
+          "unit": "INR Lakhs",
+          "page": 174,
+          "notes": "Profit before share of JV loss and tax, continuing operations (14,879.49) + Finance costs (16,586.39)."
+        },
+        "finance_costs": {
+          "value": 16586.39,
+          "unit": "INR Lakhs",
+          "page": 174,
+          "notes": "Continuing operations."
+        },
+        "pbt": {
+          "value": 14768.71,
+          "unit": "INR Lakhs",
+          "page": 174,
+          "notes": "PBT from continuing operations, after share of JV loss of 110.78. Separately, profit before tax from discontinued operations was 9,917.78 (including the 9,510.39 gain on sale of GAISL)."
+        },
+        "tax_expense": {
+          "value": -18386.34,
+          "unit": "INR Lakhs",
+          "page": 174,
+          "notes": "Total tax expense/(credit) from continuing operations; a large net deferred tax credit of 19,302.72 was recognised, driving a net tax credit for the year. Tax on discontinued operations was a separate 1,570.31 expense."
+        },
+        "pat": {
+          "value": 41502.52,
+          "unit": "INR Lakhs",
+          "page": 174,
+          "notes": "Total profit for the year (continuing 33,155.05 + discontinued 8,347.47); fully attributable to owners of the parent (no NCI)."
+        },
+        "exceptional_items": {
+          "value": null,
+          "unit": "INR Lakhs",
+          "page": null,
+          "notes": "No line labelled 'exceptional item' in the FY2024-25 P&L itself, but the auditors issued a Qualified Opinion and Emphasis of Matter (see disclosures) relating to an inventory overstatement at the Holding Company, which was subsequently corrected via an exceptional item of 1,071.83 lakhs recognised in the FOLLOWING year's (FY2025-26) P&L."
+        },
+        "cash_and_equivalents": {
+          "value": 1602.97,
+          "unit": "INR Lakhs",
+          "page": 173,
+          "notes": ""
+        },
+        "bank_balances": {
+          "value": 414.76,
+          "unit": "INR Lakhs",
+          "page": 173,
+          "notes": ""
+        },
+        "trade_receivables": {
+          "value": 97535.46,
+          "unit": "INR Lakhs",
+          "page": 173,
+          "notes": ""
+        },
+        "inventories": {
+          "value": 125428.65,
+          "unit": "INR Lakhs",
+          "page": 173,
+          "notes": "Subject to the inventory-valuation qualification described in disclosures below."
+        },
+        "other_current_assets": {
+          "value": 21620.62,
+          "unit": "INR Lakhs",
+          "page": 173,
+          "notes": ""
+        },
+        "total_current_assets": {
+          "value": 250754.98,
+          "unit": "INR Lakhs",
+          "page": 173,
+          "notes": ""
+        },
+        "ppe": {
+          "value": 265958.56,
+          "unit": "INR Lakhs",
+          "page": 173,
+          "notes": ""
+        },
+        "cwip": {
+          "value": 49753.42,
+          "unit": "INR Lakhs",
+          "page": 173,
+          "notes": ""
+        },
+        "intangible_assets": {
+          "value": 5203.94,
+          "unit": "INR Lakhs",
+          "page": 173,
+          "notes": "Excludes Goodwill (7,066.85)."
+        },
+        "other_non_current_assets": {
+          "value": 16865.66,
+          "unit": "INR Lakhs",
+          "page": 173,
+          "notes": "'Other non-current assets' line only; also includes Investment in JV (equity method) of 17,927.59."
+        },
+        "total_assets": {
+          "value": 655728.75,
+          "unit": "INR Lakhs",
+          "page": 173,
+          "notes": ""
+        },
+        "trade_payables": {
+          "value": 108022.43,
+          "unit": "INR Lakhs",
+          "page": 173,
+          "notes": "2,988.77 (micro/small) + 105,033.66 (other creditors)."
+        },
+        "short_term_borrowings": {
+          "value": 93007.42,
+          "unit": "INR Lakhs",
+          "page": 173,
+          "notes": ""
+        },
+        "long_term_borrowings": {
+          "value": 108269.43,
+          "unit": "INR Lakhs",
+          "page": 173,
+          "notes": ""
+        },
+        "other_current_liabilities": {
+          "value": 6371.35,
+          "unit": "INR Lakhs",
+          "page": 173,
+          "notes": ""
+        },
+        "other_non_current_liabilities": {
+          "value": 3975.31,
+          "unit": "INR Lakhs",
+          "page": 173,
+          "notes": ""
+        },
+        "total_equity": {
+          "value": 303737.17,
+          "unit": "INR Lakhs",
+          "page": 173,
+          "notes": "No NCI disclosed."
+        },
+        "retained_earnings": {
+          "value": 143381.11,
+          "unit": "INR Lakhs",
+          "page": 177,
+          "notes": "Retained Earnings, Consolidated Statement of Changes in Equity, balance as at 31 March 2025."
+        },
+        "shares_outstanding": {
+          "value": 181030604,
+          "unit": "shares",
+          "page": 177,
+          "notes": "Includes shares issued against conversion of warrants and QIP-related adjustments during the year."
+        },
+        "cfo": {
+          "value": 83975.5,
+          "unit": "INR Lakhs",
+          "page": 175,
+          "notes": "Continuing + discontinued operations combined (62,105.54 continuing - 1,040.38 discontinued per FY24 comparative basis; FY25 continuing 3,334.66 + discontinued (79.82) per as-reported FY25 column = 3,254.84). NOTE: the FY2024-25 cash flow statement as printed shows FY2025 'NET CASH FLOWS FROM OPERATING ACTIVITIES - CONTINUING AND DISCONTINUED OPERATIONS' = 3,254.84, not 83,975.50; the larger figure belongs to the FY2025-26 report's comparative column for FY2025. Using the FY2024-25 report's own figure: cfo (FY2025) = 3,254.84."
+        },
+        "cfi": {
+          "value": -91171.63,
+          "unit": "INR Lakhs",
+          "page": 176,
+          "notes": "Continuing and discontinued operations combined, as reported in the FY2024-25 annual report."
+        },
+        "cff": {
+          "value": 72206.94,
+          "unit": "INR Lakhs",
+          "page": 176,
+          "notes": "Continuing and discontinued operations combined."
+        },
+        "capex": {
+          "value": 97686.78,
+          "unit": "INR Lakhs",
+          "page": 175,
+          "notes": "Purchase of PP&E and intangible assets (incl. CWIP, capital creditors and capital advances), continuing operations, gross."
+        },
+        "depreciation": {
+          "value": 27128.23,
+          "unit": "INR Lakhs",
+          "page": 175,
+          "notes": "Matches P&L depreciation (continuing operations) exactly."
+        },
+        "working_capital_changes": {
+          "value": null,
+          "unit": "INR Lakhs",
+          "page": 175,
+          "notes": "No single subtotal disclosed."
+        },
+        "taxes_paid": {
+          "value": 14325.22,
+          "unit": "INR Lakhs",
+          "page": 175,
+          "notes": "Direct tax paid, continuing operations (plus a separate, much smaller discontinued-operations cash tax effect)."
+        },
+        "dividends_paid": {
+          "value": 2444.34,
+          "unit": "INR Lakhs",
+          "page": 176,
+          "notes": "Note: this figure (2,444.34) appears in the FY2024-25 report's comparative/FY2024 column; the FY2025 dividend paid figure per the Statement of Changes in Equity (p.177) is 3,616.05."
+        },
+        "minority_interest": {
+          "value": 0,
+          "unit": "INR Lakhs",
+          "page": 173,
+          "notes": "No non-controlling-interest line in the Consolidated Balance Sheet's Equity section (Equity share capital + Other equity only) - confirmed directly from source PDF (verified for FY2021-22; other years' absence previously noted by prior extraction pass and now corroborated as the Group's subsidiaries are wholly owned). Recorded as 0 (not null) since this is a confirmed absence, not a gap."
+        }
+      },
+      "disclosures": {
+        "audit_opinion_type": "Qualified",
+        "audit_opinion_page": 162,
+        "going_concern_material_uncertainty": false,
+        "key_audit_matters": [
+          {
+            "title": "Revenue recognition and recoverability of trade receivables",
+            "page": 163
+          }
+        ],
+        "related_party_transactions_value": {
+          "value": 37010.96,
+          "unit": "INR Lakhs",
+          "page": 234,
+          "notes": "Gross sum of all transaction-amount line items in Note 36 for year ended 31 March 2025. Dominated by the joint venture (RTRWL): investment in equity (11,732.72) and a new 'Shortfall under taking' exposure of 17,666.95 lakhs plus a 512.72 lakh fee for that undertaking, relating to a bank loan taken by the JV."
+        },
+        "contingent_liabilities_value": {
+          "value": 23352.15,
+          "unit": "INR Lakhs",
+          "page": 232,
+          "notes": "Sum of Note 35A categories: Electricity 0.99 + Excise/Service tax demands 703.29 + Goods and Service Tax 90.93 + Income Tax 106.69 + Bank Guarantees 4,783.30 + 'Shortfall under taking for Joint Venture' 17,666.95 (51% share of a total JV loan outstanding of 34,619.46 lakhs that the Holding Company has guaranteed a shortfall on). This last item is unusual in nature (a related-party guarantee exposure rather than a tax/legal claim) and is flagged separately for analyst attention."
+        },
+        "accounting_policy_changes_count": 0,
+        "accounting_policy_notes": "No standard-by-standard count performed. Material item for this year is not a new accounting standard but the restatement of FY2024 comparatives for discontinued operations (Ind AS 105) following the GAISL disposal, and a qualified audit opinion relating to inventory quantities (see below)."
+      },
+      "forensic_flag": "QUALIFIED AUDIT OPINION: The auditors (S.R. Batliboi & Co. LLP and S.K. Naredi & Co.) issued a Qualified Opinion on the FY2024-25 consolidated financial statements (p.162) because physical verification of work-in-progress inventory at the Holding Company found book stock higher than physical stock; an external agencies' Interim Joint Fact-Finding Report highlighted shortages in WIP/raw material/scrap inventory valued at Rs. 22,052.43 lakhs (as at 31 March 2025) and Rs. 5,022.26 lakhs (as at 31 March 2024), pending completion of an independent investigation into the matter. The auditors also issued a Disclaimer of Opinion on Internal Financial Controls with reference to consolidated financial statements (Annexure 2, p.170) due to this same matter. An Emphasis of Matter paragraph also notes excess managerial remuneration of Rs. 693.00 lakhs paid/payable to directors, pending shareholder ratification. This is a significant red flag for credit-risk/forensic analysis."
+    },
+    {
+      "financial_year": "FY2025-26",
+      "source_pdf": "Ramkrishna_Forgings_Annual_Report_FY2025-26.pdf",
+      "basis": "Consolidated",
+      "is_provisional": false,
+      "metrics": {
+        "revenue": {
+          "value": 423807.73,
+          "unit": "INR Lakhs",
+          "page": 163,
+          "notes": "Revenue from operations, continuing operations, year ended 31 March 2026. This report (titled 'Annual Report 2025-26') is a full audited annual report, confirmed via the AGM/Directors' Report text referencing 'the year ended 31 March 2026' and CRISIL/India Ratings as on 31 March 2026 - not provisional, as the fiscal year had fully elapsed and been audited (auditor's report dated 1 May 2026) by the time of this review."
+        },
+        "other_income": {
+          "value": 1311.65,
+          "unit": "INR Lakhs",
+          "page": 163,
+          "notes": ""
+        },
+        "total_income": {
+          "value": 425119.38,
+          "unit": "INR Lakhs",
+          "page": 163,
+          "notes": ""
+        },
+        "cost_of_materials": {
+          "value": 205009.36,
+          "unit": "INR Lakhs",
+          "page": 163,
+          "notes": "'Cost of materials consumed' only; 'Purchase of traded goods' (545.48) shown separately."
+        },
+        "changes_in_inventories": {
+          "value": 10650.63,
+          "unit": "INR Lakhs",
+          "page": 163,
+          "notes": "This year a net decrease in inventories of finished goods/WIP/traded goods/scrap is reported as a positive expense (10,650.63), unlike prior years' increases shown as negative expenses."
+        },
+        "employee_expenses": {
+          "value": 25882.89,
+          "unit": "INR Lakhs",
+          "page": 163,
+          "notes": ""
+        },
+        "other_expenses": {
+          "value": 92763.41,
+          "unit": "INR Lakhs",
+          "page": 163,
+          "notes": "Excludes Power & fuel (24,685.87)."
+        },
+        "ebitda": {
+          "value": 65581.74,
+          "unit": "INR Lakhs",
+          "page": 163,
+          "notes": "Computed on a pre-exceptional-item basis: (Profit before exceptional items, share of JV loss and tax: 11,258.22) + Finance costs (21,034.50) + Depreciation (33,289.02)."
+        },
+        "depreciation_amortisation": {
+          "value": 33289.02,
+          "unit": "INR Lakhs",
+          "page": 163,
+          "notes": ""
+        },
+        "ebit": {
+          "value": 32292.72,
+          "unit": "INR Lakhs",
+          "page": 163,
+          "notes": "Profit before exceptional items, share of JV loss and tax (11,258.22) + Finance costs (21,034.50); i.e. EBIT before the exceptional item. After the exceptional item of (1,071.83), EBIT = 31,220.89."
+        },
+        "finance_costs": {
+          "value": 21034.5,
+          "unit": "INR Lakhs",
+          "page": 163,
+          "notes": ""
+        },
+        "pbt": {
+          "value": 8401.32,
+          "unit": "INR Lakhs",
+          "page": 163,
+          "notes": "After exceptional item of (1,071.83) and share of JV loss of (1,785.07)."
+        },
+        "tax_expense": {
+          "value": 1221.59,
+          "unit": "INR Lakhs",
+          "page": 163,
+          "notes": ""
+        },
+        "pat": {
+          "value": 7179.73,
+          "unit": "INR Lakhs",
+          "page": 163,
+          "notes": "Fully attributable to owners of the parent; no discontinued operations this year."
+        },
+        "exceptional_items": {
+          "value": -1071.83,
+          "unit": "INR Lakhs",
+          "page": 163,
+          "notes": "Labelled 'Exceptional Items' in the P&L, presented as a charge/loss. Likely relates to resolution of the FY2024-25 inventory discrepancy flagged as a qualification in the prior year's audit opinion, though the specific nature is not detailed on the face of the P&L (see Note 50 referenced in the cash flow statement)."
+        },
+        "cash_and_equivalents": {
+          "value": 16222.9,
+          "unit": "INR Lakhs",
+          "page": 162,
+          "notes": ""
+        },
+        "bank_balances": {
+          "value": 67.01,
+          "unit": "INR Lakhs",
+          "page": 162,
+          "notes": ""
+        },
+        "trade_receivables": {
+          "value": 79493.43,
+          "unit": "INR Lakhs",
+          "page": 162,
+          "notes": ""
+        },
+        "inventories": {
+          "value": 124615.01,
+          "unit": "INR Lakhs",
+          "page": 162,
+          "notes": ""
+        },
+        "other_current_assets": {
+          "value": 22831.28,
+          "unit": "INR Lakhs",
+          "page": 162,
+          "notes": ""
+        },
+        "total_current_assets": {
+          "value": 244775.39,
+          "unit": "INR Lakhs",
+          "page": 162,
+          "notes": ""
+        },
+        "ppe": {
+          "value": 343964.9,
+          "unit": "INR Lakhs",
+          "page": 162,
+          "notes": ""
+        },
+        "cwip": {
+          "value": 33671.52,
+          "unit": "INR Lakhs",
+          "page": 162,
+          "notes": ""
+        },
+        "intangible_assets": {
+          "value": 4867.85,
+          "unit": "INR Lakhs",
+          "page": 162,
+          "notes": "Excludes Goodwill (7,066.85, unchanged from prior year)."
+        },
+        "other_non_current_assets": {
+          "value": 18753.25,
+          "unit": "INR Lakhs",
+          "page": 162,
+          "notes": "'Other non-current assets' line only; also includes Investment in JV (equity method) of 23,718.73."
+        },
+        "total_assets": {
+          "value": 717795.24,
+          "unit": "INR Lakhs",
+          "page": 162,
+          "notes": ""
+        },
+        "trade_payables": {
+          "value": 114463.05,
+          "unit": "INR Lakhs",
+          "page": 162,
+          "notes": "6,911.87 (micro/small) + 107,551.18 (other creditors)."
+        },
+        "short_term_borrowings": {
+          "value": 71946.77,
+          "unit": "INR Lakhs",
+          "page": 162,
+          "notes": ""
+        },
+        "long_term_borrowings": {
+          "value": 161556.58,
+          "unit": "INR Lakhs",
+          "page": 162,
+          "notes": "Large increase from 108,269.43 the prior year."
+        },
+        "other_current_liabilities": {
+          "value": 4032.96,
+          "unit": "INR Lakhs",
+          "page": 162,
+          "notes": ""
+        },
+        "other_non_current_liabilities": {
+          "value": 3631.71,
+          "unit": "INR Lakhs",
+          "page": 162,
+          "notes": ""
+        },
+        "total_equity": {
+          "value": 329039.83,
+          "unit": "INR Lakhs",
+          "page": 162,
+          "notes": "No NCI disclosed."
+        },
+        "retained_earnings": {
+          "value": 148293.21,
+          "unit": "INR Lakhs",
+          "page": 169,
+          "notes": "Retained Earnings, Consolidated Statement of Changes in Equity, balance as at 31 March 2026."
+        },
+        "shares_outstanding": {
+          "value": 181449079,
+          "unit": "shares",
+          "page": 169,
+          "notes": "Net of 2,21,525 treasury shares held by Ramkrishna Forgings Limited Employee Welfare Trust, which were eliminated during the year per Note 16(e)."
+        },
+        "cfo": {
+          "value": 83975.5,
+          "unit": "INR Lakhs",
+          "page": 165,
+          "notes": "Continuing operations; no discontinued operations this year."
+        },
+        "cfi": {
+          "value": -92859.22,
+          "unit": "INR Lakhs",
+          "page": 165,
+          "notes": ""
+        },
+        "cff": {
+          "value": 23503.65,
+          "unit": "INR Lakhs",
+          "page": 165,
+          "notes": ""
+        },
+        "capex": {
+          "value": 92368.92,
+          "unit": "INR Lakhs",
+          "page": 165,
+          "notes": "Purchase of PP&E (incl. CWIP, capital creditors and capital advances); excludes a separate 'Purchase of intangible assets' line of 141.15."
+        },
+        "depreciation": {
+          "value": 33289.02,
+          "unit": "INR Lakhs",
+          "page": 165,
+          "notes": "Matches P&L figure exactly."
+        },
+        "working_capital_changes": {
+          "value": null,
+          "unit": "INR Lakhs",
+          "page": 165,
+          "notes": "No single subtotal disclosed."
+        },
+        "taxes_paid": {
+          "value": 1018.14,
+          "unit": "INR Lakhs",
+          "page": 165,
+          "notes": "Direct tax paid - notably low relative to prior years."
+        },
+        "dividends_paid": {
+          "value": 1810.31,
+          "unit": "INR Lakhs",
+          "page": 165,
+          "notes": ""
+        },
+        "minority_interest": {
+          "value": 0,
+          "unit": "INR Lakhs",
+          "page": 162,
+          "notes": "No non-controlling-interest line in the Consolidated Balance Sheet's Equity section (Equity share capital + Other equity only) - confirmed directly from source PDF (verified for FY2021-22; other years' absence previously noted by prior extraction pass and now corroborated as the Group's subsidiaries are wholly owned). Recorded as 0 (not null) since this is a confirmed absence, not a gap."
+        }
+      },
+      "disclosures": {
+        "audit_opinion_type": "Unqualified",
+        "audit_opinion_page": 153,
+        "going_concern_material_uncertainty": false,
+        "key_audit_matters": [
+          {
+            "title": "Revenue recognition and recoverability of trade receivables",
+            "page": 153
+          }
+        ],
+        "related_party_transactions_value": {
+          "value": 48873.28,
+          "unit": "INR Lakhs",
+          "page": 219,
+          "notes": "Gross sum of all transaction-amount line items in Note 36 for year ended 31 March 2026. Again dominated by the joint venture (RTRWL): the 'Shortfall under taking' exposure grew sharply to 34,812.51 lakhs (plus an 858.38 lakh fee), alongside investment in equity of 7,743.37 and new 'Project management services' (1,500.00) and 'Process Design & Design Engineering Services' (1,100.00) fees charged to the JV."
+        },
+        "contingent_liabilities_value": {
+          "value": 58160.61,
+          "unit": "INR Lakhs",
+          "page": 217,
+          "notes": "Sum of Note 35A categories: Excise/Service tax demands 667.00 + Goods and Service Tax 172.30 + Bank Guarantees 4,841.85 + 'Shortfall undertaking for Joint Venture (51% share)' 52,479.46 (against a total JV loan outstanding of 1,02,900.90 lakhs). This shortfall-undertaking exposure has grown roughly 3x year-on-year (17,666.95 to 52,479.46) and is flagged as a key credit-risk item: the Group's contingent exposure to its JV's debt is now its single largest contingent liability by a wide margin."
+        },
+        "accounting_policy_changes_count": 0,
+        "accounting_policy_notes": "No standard-by-standard count performed."
+      },
+      "forensic_flag": "The audit opinion reverted to Unqualified this year, and an 'Exceptional Items' charge of 1,071.83 lakhs was recognised, plausibly linked to resolution of the prior year's inventory discrepancy (see FY2024-25 forensic_flag). The Group's guarantee/shortfall-undertaking exposure to its 51%-owned joint venture Ramkrishna Titagarh Rail Wheels Limited has grown very rapidly (from 17,666.95 lakhs at FY2024-25 to 52,479.46 lakhs at FY2025-26, against JV borrowings that nearly tripled to 1,02,900.90 lakhs), representing a material and growing off-balance-sheet-style contingent liability concentrated in a single related party."
+    }
+  ],
+  "data_quality_issues": [
+    "FY2023-24 current-asset balance-sheet figures (Cash and cash equivalents, Trade receivables, Bank balances, Loans, Other financial assets, Current tax assets, Other current assets) required correction via cross-referencing note numbers against the FY2022-23 and FY2024-25 (restated comparative) balance sheets, because the FY2023-24 PDF's own balance sheet page had a visual/text-extraction row-label misalignment for the current financial-assets sub-block. The corrected figures used here are internally consistent across three independent sources (the FY2023-24 figures tie to the 'prior year' column shown in the FY2024-25 report, before restatement for discontinued operations).",
+    "FY2024-25 income-statement and cash-flow figures are presented on a 'continuing operations' basis (GAISL subsidiary treated as discontinued/held-for-sale under Ind AS 105 following its disinvestment effective 31 August 2024); the prior year's (FY2023-24) comparative figures shown WITHIN the FY2024-25 report are themselves restated and therefore differ slightly from the as-originally-reported FY2023-24 figures used in this dataset's FY2023-24 year-record (e.g., restated FY2024 depreciation of 25,721.44 vs as-reported 25,757.07; restated finance costs of 14,554.60 vs as-reported 15,164.46). Analysts comparing FY2023-24 to FY2024-25 should be aware this is not a perfectly like-for-like comparison.",
+    "FY2024-25 cash flow figures in this dataset use the FY2024-25 report's own 'continuing and discontinued operations combined' totals, which differ from the larger comparative figures shown for FY2025 within the subsequently published FY2025-26 report (cfo of 83,975.50 for FY2025 appears in the FY2025-26 report's comparative column, versus 3,254.84 in the FY2024-25 report's own continuing+discontinued combined total for FY2025) - this discrepancy was not reconciled within the scope of this extraction and should be investigated further; it may relate to differing treatment/classification of operating vs. investing cash flows for GAISL's disposal.",
+    "FY2024-25 consolidated financial statements received a QUALIFIED audit opinion due to an inventory quantity discrepancy (book vs. physical stock) under independent investigation at the time of the audit report (dated 31 May 2025), and a Disclaimer of Opinion on Internal Financial Controls. This is the single most significant forensic red flag identified across the five years and warrants follow-up on the outcome of the investigation and any restatement.",
+    "The Group's related-party contingent exposure to its joint venture Ramkrishna Titagarh Rail Wheels Limited (a bank-loan 'shortfall undertaking') has grown rapidly from a first appearance of 17,666.95 lakhs (FY2024-25) to 52,479.46 lakhs (FY2025-26), against total JV borrowings that grew from 34,619.46 lakhs to 1,02,900.90 lakhs over the same period. This concentration of contingent liability in a single related party should be monitored closely.",
+    "Related-party-transaction (RPT) aggregate values reported in this dataset for every year are constructed by this analyst as the gross sum of all individual transaction-amount line items disclosed in the Related Party Disclosures note, because the company does not disclose a single company-wide RPT total in any year. These aggregates include gross loan advances/repayments (not netted) and large one-off items (equity investments, corporate/bank guarantees) alongside recurring items (remuneration, dividends, fees), so year-on-year RPT value comparisons should be read with this composition in mind rather than as a measure of recurring related-party trading activity alone.",
+    "'Cost of materials' as extracted reflects only the single P&L line 'Cost of materials consumed' in every year; 'Cost of services' and 'Purchase of traded goods', where separately disclosed, are NOT included, consistent with the company's own income-statement presentation, but analysts computing gross margin should add these lines back for a fuller cost-of-sales figure.",
+    "EBITDA and EBIT are calculated figures (PBT + Finance costs [+ Depreciation]), not company-disclosed metrics reconciled in the MD&A, except where cross-checked against the company's own Segment Results note (which independently confirmed the EBIT figures for FY2021-22 and FY2022-23).",
+    "'accounting_policy_changes_count' was not rigorously derived from a standard-by-standard review of Note 2 (Significant Accounting Policies) for each year, given the scope of this exercise; it is set to 0 for all years as a placeholder reflecting that no standout new/amended standard was flagged, not a confirmed exhaustive count.",
+    "Market value of equity was not extracted, per the task instructions (not available in the annual report itself).",
+    "retained_earnings was already present for all 5 years from a prior extraction pass. This pass added 'minority_interest' = 0 for all 5 years after confirming (directly from the FY2021-22 PDF, and corroborated by prior extraction notes for the other years) that the Consolidated Balance Sheet's Equity section presents only Equity share capital + Other equity, with no separate NCI line in any year - the Group's subsidiaries are wholly owned."
+  ],
+  "extraction_method": "pdfplumber text search (keyword/page-location scan) across all five PDFs to locate section headings, followed by manual page-by-page verification of the actual rendered PDF pages (via the Read tool) for all reported financial figures, auditor's report language, and note disclosures. All figures in this file were read directly off the rendered Consolidated Balance Sheet, Consolidated Statement of Profit and Loss, Consolidated Statement of Cash Flows, Consolidated Statement of Changes in Equity, and relevant Notes to Accounts pages, with cross-year and cross-report consistency checks performed (e.g., current-year closing balances checked against the following year's opening/comparative balances) to catch extraction errors, most notably a row-misalignment issue identified and corrected in the FY2023-24 balance sheet (see data_quality_issues)."
+}

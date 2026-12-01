@@ -1,0 +1,69 @@
+{
+  "FY2021-22": {
+    "audit_opinion_type": "Unqualified",
+    "emphasis_of_matter_notes": null,
+    "going_concern_material_uncertainty": false,
+    "key_audit_matters": [
+      "Completeness of revenue",
+      "Hedge accounting including valuations thereof",
+      "Impairment assessment of investments in associates and joint ventures",
+      "Impairment assessment of property, plant and equipment in relation to wholly owned step-down subsidiaries in Germany and Sweden"
+    ],
+    "related_party_transactions_value": 2815.174,
+    "contingent_liabilities_value": 153.001,
+    "accounting_policy_changes_count": null,
+    "is_synthetic": false
+  },
+  "FY2022-23": {
+    "audit_opinion_type": "Unqualified",
+    "emphasis_of_matter_notes": null,
+    "going_concern_material_uncertainty": false,
+    "key_audit_matters": [
+      "Revenue from Sale of Products",
+      "Assessment of impairment of Goodwill and Property, Plant and Equipment in relation to Cash Generating Unit (CGU) at certain wholly owned subsidiaries"
+    ],
+    "related_party_transactions_value": 3048.452,
+    "contingent_liabilities_value": 492.18100000000004,
+    "accounting_policy_changes_count": null,
+    "is_synthetic": false
+  },
+  "FY2023-24": {
+    "audit_opinion_type": "Unqualified",
+    "emphasis_of_matter_notes": null,
+    "going_concern_material_uncertainty": false,
+    "key_audit_matters": [
+      "Revenue from Sale of Products",
+      "Assessment of impairment of Property, Plant and Equipment (PPE), Intangible Assets (IA) and Goodwill in relation to Cash Generating Units (CGU) at certain wholly owned subsidiaries"
+    ],
+    "related_party_transactions_value": 3069.206,
+    "contingent_liabilities_value": 559.329,
+    "accounting_policy_changes_count": 3,
+    "is_synthetic": false
+  },
+  "FY2024-25": {
+    "audit_opinion_type": "Unqualified",
+    "emphasis_of_matter_notes": null,
+    "going_concern_material_uncertainty": false,
+    "key_audit_matters": [
+      "Revenue from sale of goods",
+      "Assessment of impairment of Property, Plant and Equipment (PPE) and Intangible Assets (IA) in relation to Cash Generating Units (CGU) at certain subsidiaries"
+    ],
+    "related_party_transactions_value": 3102.4790000000003,
+    "contingent_liabilities_value": 605.676,
+    "accounting_policy_changes_count": 0,
+    "is_synthetic": false
+  },
+  "FY2025-26": {
+    "audit_opinion_type": "Unqualified",
+    "emphasis_of_matter_notes": null,
+    "going_concern_material_uncertainty": false,
+    "key_audit_matters": [
+      "Revenue from sale of goods",
+      "Assessment of impairment of Property, Plant and Equipment (PPE) and Intangible Assets (IA) in relation to Cash Generating Units (CGU) at certain subsidiaries"
+    ],
+    "related_party_transactions_value": 2939.151,
+    "contingent_liabilities_value": 1046.794,
+    "accounting_policy_changes_count": 1,
+    "is_synthetic": false
+  }
+}

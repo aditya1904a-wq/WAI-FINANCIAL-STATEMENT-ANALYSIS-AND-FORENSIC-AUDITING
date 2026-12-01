@@ -1,0 +1,59 @@
+{
+  "FY2021-22": {
+    "audit_opinion_type": "Unqualified",
+    "emphasis_of_matter_notes": null,
+    "going_concern_material_uncertainty": false,
+    "key_audit_matters": [
+      "Valuation of Inventories (from Standalone audit report; the Consolidated audit report, pages 142-149, contains no separate Key Audit Matters section/table -- it moves directly from 'Basis for Opinion' to 'Information Other than the Financial Statements', which is unusual but consistent across all years reviewed for this company)",
+      "Trade Receivables - recoverability/provisioning (from Standalone audit report)"
+    ],
+    "related_party_transactions_value": 555.67,
+    "contingent_liabilities_value": 0,
+    "accounting_policy_changes_count": null,
+    "is_synthetic": false
+  },
+  "FY2022-23": {
+    "audit_opinion_type": "Unqualified",
+    "emphasis_of_matter_notes": null,
+    "going_concern_material_uncertainty": false,
+    "key_audit_matters": [],
+    "related_party_transactions_value": 333.42,
+    "contingent_liabilities_value": 0,
+    "accounting_policy_changes_count": null,
+    "is_synthetic": false
+  },
+  "FY2023-24": {
+    "audit_opinion_type": "Unqualified",
+    "emphasis_of_matter_notes": null,
+    "going_concern_material_uncertainty": false,
+    "key_audit_matters": [],
+    "related_party_transactions_value": 533.35,
+    "contingent_liabilities_value": 0,
+    "accounting_policy_changes_count": null,
+    "is_synthetic": false
+  },
+  "FY2024-25": {
+    "audit_opinion_type": "Unqualified",
+    "emphasis_of_matter_notes": null,
+    "going_concern_material_uncertainty": false,
+    "key_audit_matters": [
+      "None disclosed in the Consolidated Independent Auditor's Report (pages 164-166) -- same pattern as FY2021-22: the report moves directly from 'Basis for Opinion' to 'Other Information' with no intervening KAM section. The Standalone auditor's report (pages 101-104) does include KAM wording but specific titles were not captured in this pass (time-boxed); based on the FY2025-26 standalone report's KAM (Revenue recognition under Ind AS 115) it is plausible a similar KAM recurs, but this was not directly confirmed for FY2024-25."
+    ],
+    "related_party_transactions_value": 385.81,
+    "contingent_liabilities_value": 0,
+    "accounting_policy_changes_count": null,
+    "is_synthetic": false
+  },
+  "FY2025-26": {
+    "audit_opinion_type": "Unqualified",
+    "emphasis_of_matter_notes": "with Emphasis of Matter",
+    "going_concern_material_uncertainty": false,
+    "key_audit_matters": [
+      "Revenue recognition (timing of revenue recognition under Ind AS 115 for export and domestic sale of goods/services) -- from the Standalone Independent Auditor's Report (consolidated report again has no separate KAM table, same pattern as prior years)"
+    ],
+    "related_party_transactions_value": 659.68,
+    "contingent_liabilities_value": 0,
+    "accounting_policy_changes_count": null,
+    "is_synthetic": false
+  }
+}

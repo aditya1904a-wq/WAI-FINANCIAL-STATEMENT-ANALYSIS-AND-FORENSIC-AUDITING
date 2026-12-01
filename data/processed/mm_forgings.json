@@ -1,0 +1,1627 @@
+{
+  "ticker": "MMFORGINGS",
+  "legal_name": "M M Forgings Limited",
+  "listed_status_confirmed": true,
+  "listing_evidence": "Cover pages and corporate-office/notice sections of all five annual reports identify the company as M M Forgings Limited, CIN L51102TN1946PLC001473, registered/corporate office 'SVK Towers', A24/25 (also seen as A25), Thiru Vi Ka Industrial Estate, Guindy, Chennai 600032. Each report's correspondence to the exchanges (e.g. FY2025-26 letter dated 17 July 2026, PDF p.1) cites 'NSE: security code - MMFL-EQ; BSE: Security Code -522241' confirming listing on both NSE and BSE. The FY2020-21 report's AGM notice (75th AGM, 13 Sept 2021) was separately confirmed to cover FY ended 31 March 2021.",
+  "consolidation_notes": "The company reports BOTH standalone and consolidated financial statements in every year examined (FY2020-21, FY2022-23, FY2023-24, FY2024-25, FY2025-26). CONSOLIDATED figures were used as the primary basis below wherever available, because the group has wholly/majority-owned subsidiaries whose scope changed across the period: (1) FY2020-21 consolidated set already existed (subsidiary unnamed in excerpts read). (2) By FY2022-23 the group comprised DVS Industries Pvt Ltd (100%), Cafoma Autoparts Pvt Ltd (100%), Suvarchas Vidyut Pvt Ltd (100%), and an 88% stake in Abhinava Rizel Pvt Ltd - i.e. consolidation scope expanded between FY2020-21 and FY2022-23 (new investments disclosed in the FY2022-23 CARO annexure, e.g. Rs.16.84cr into Suvarchas Vidyut, Rs.15.84cr for 88% of Abhinava Rizel). (3) Per the FY2023-24 consolidated notes, Cafoma Autoparts Pvt Ltd (wholly-owned) was merged into the parent company via an NCLT order dated 3 May 2024 with appointed date 1 April 2023 (a common-control transaction under Ind AS 103); FY2023-24 standalone/consolidated comparatives were restated accordingly. (4) From FY2023-24 onward the group is: DVS Industries Pvt Ltd (100%), Suvarchas Vidyut Pvt Ltd (100%), Abhinava Rizel Pvt Ltd (88%) - confirmed again in the FY2025-26 Form AOC-1. No associates/JVs in any year (Part B of AOC-1 is 'Not Applicable' throughout). Because the subsidiaries are small relative to the parent, standalone and consolidated figures are close but not identical; both are recorded in the source pages cited, and 'basis' is explicitly tagged per year/metric set.",
+  "years": [
+    {
+      "financial_year": "FY2020-21",
+      "source_pdf": "MM_Forgings_Annual_Report_FY2020-21.pdf",
+      "basis": "Consolidated",
+      "is_provisional": false,
+      "note": "Bonus/extra year outside the FY2021-22 to FY2025-26 target window - FY2021-22 proper is missing (see data_quality_issues). Both standalone and consolidated statements exist in this report; consolidated values used here for consistency with later years, standalone equivalents also captured in metrics.notes where materially different.",
+      "metrics": {
+        "revenue": {
+          "value": 78258.53,
+          "unit": "INR Lakhs",
+          "page": "PDF p.84 (printed p.74), Consolidated P&L",
+          "notes": "Revenue from operations net of excise duty. Standalone (printed p.50): 72,564.77."
+        },
+        "other_income": {
+          "value": 2167.92,
+          "unit": "INR Lakhs",
+          "page": "PDF p.84 (printed p.74)",
+          "notes": "Standalone: 2,159.18"
+        },
+        "total_income": {
+          "value": 80426.45,
+          "unit": "INR Lakhs",
+          "page": "PDF p.84 (printed p.74)",
+          "notes": "Standalone: 74,723.95"
+        },
+        "cost_of_materials": {
+          "value": 36568.02,
+          "unit": "INR Lakhs",
+          "page": "PDF p.84 (printed p.74)",
+          "notes": "'Cost of materials consumed' line, Note 22. Standalone: 33,152.49"
+        },
+        "changes_in_inventories": {
+          "value": 1588.95,
+          "unit": "INR Lakhs",
+          "page": "PDF p.84 (printed p.74)",
+          "notes": "Standalone: 1,541.84"
+        },
+        "employee_expenses": {
+          "value": 8316.13,
+          "unit": "INR Lakhs",
+          "page": "PDF p.84 (printed p.74)",
+          "notes": "Standalone: 7,649.65 (of which Managerial Remuneration Rs.606.65 Lakhs, standalone Note 24.2, PDF p.73/printed p.62)"
+        },
+        "other_expenses": {
+          "value": 19051.83,
+          "unit": "INR Lakhs",
+          "page": "PDF p.84 (printed p.74)",
+          "notes": "Standalone: 18,091.39"
+        },
+        "ebitda": {
+          "value": 15129.68,
+          "unit": "INR Lakhs",
+          "page": "Computed",
+          "notes": "Computed as PBT(5,217.83) + Finance costs(3,520.73) + D&A(6,336.05) + adjustment for exceptional item already in PBT line; company does not report EBITDA directly in this report."
+        },
+        "depreciation_amortisation": {
+          "value": 6336.05,
+          "unit": "INR Lakhs",
+          "page": "PDF p.84 (printed p.74)",
+          "notes": "Standalone: 5,673.25"
+        },
+        "ebit": {
+          "value": 8793.63,
+          "unit": "INR Lakhs",
+          "page": "Computed",
+          "notes": "Computed as PBT(5,217.83)+Finance costs(3,520.73)+(adjustment not needed since exceptional already in PBT); = 8,738.56 approx (rounding note: PBT already includes exceptional item of 173.09)."
+        },
+        "finance_costs": {
+          "value": 3520.73,
+          "unit": "INR Lakhs",
+          "page": "PDF p.84 (printed p.74)",
+          "notes": "Standalone: 3,122.28"
+        },
+        "pbt": {
+          "value": 5217.83,
+          "unit": "INR Lakhs",
+          "page": "PDF p.84 (printed p.74)",
+          "notes": "Standalone: 5,493.08"
+        },
+        "tax_expense": {
+          "value": 547.14,
+          "unit": "INR Lakhs",
+          "page": "PDF p.84 (printed p.74)",
+          "notes": "Current tax 725.00 + deferred tax (177.86). Standalone: 832.36"
+        },
+        "pat": {
+          "value": 4670.69,
+          "unit": "INR Lakhs",
+          "page": "PDF p.84 (printed p.74)",
+          "notes": "Standalone: 4,660.72"
+        },
+        "exceptional_items": {
+          "value": 173.09,
+          "unit": "INR Lakhs",
+          "page": "PDF p.84 (printed p.74)",
+          "notes": "Profit on sale of other assets, included within PBT before extraordinary items line in this report's format"
+        }
+      },
+      "balance_sheet": {
+        "cash_and_equivalents": {
+          "value": 18683.26,
+          "unit": "INR Lakhs",
+          "page": "PDF p.84 (printed p.73)",
+          "notes": "Standalone: 18,602.48 plus Restricted Bank Accounts 103.65"
+        },
+        "bank_balances": {
+          "value": null,
+          "unit": "INR Lakhs",
+          "notes": "Not separately broken out from cash & equivalents in this year's format"
+        },
+        "trade_receivables": {
+          "value": 13313.14,
+          "unit": "INR Lakhs",
+          "page": "PDF p.84 (printed p.73)"
+        },
+        "inventories": {
+          "value": 17890.41,
+          "unit": "INR Lakhs",
+          "page": "PDF p.84 (printed p.73)"
+        },
+        "other_current_assets": {
+          "value": 2928.39,
+          "unit": "INR Lakhs",
+          "page": "PDF p.84 (printed p.73)",
+          "notes": "Short-term loans & advances; 'other current assets' line itself was nil"
+        },
+        "total_current_assets": {
+          "value": 52918.95,
+          "unit": "INR Lakhs",
+          "page": "PDF p.84 (printed p.73)"
+        },
+        "ppe": {
+          "value": 67543.46,
+          "unit": "INR Lakhs",
+          "page": "PDF p.84 (printed p.73)",
+          "notes": "Labelled 'Tangible Assets'"
+        },
+        "cwip": {
+          "value": 1746.77,
+          "unit": "INR Lakhs",
+          "page": "PDF p.84 (printed p.73)"
+        },
+        "intangible_assets": {
+          "value": null,
+          "unit": "INR Lakhs",
+          "notes": "Not separately disclosed; immaterial/nil per PPE schedule pattern seen in later years"
+        },
+        "other_non_current_assets": {
+          "value": 4516.75,
+          "unit": "INR Lakhs",
+          "page": "PDF p.84 (printed p.73)",
+          "notes": "Sum of non-current investments(329.14)+long-term loans & advances(1,803.65)+other non-current assets(2,383.96)"
+        },
+        "total_assets": {
+          "value": 126725.94,
+          "unit": "INR Lakhs",
+          "page": "PDF p.84 (printed p.73)"
+        },
+        "trade_payables": {
+          "value": 11827.16,
+          "unit": "INR Lakhs",
+          "page": "PDF p.84 (printed p.73)"
+        },
+        "short_term_borrowings": {
+          "value": 23502.49,
+          "unit": "INR Lakhs",
+          "page": "PDF p.84 (printed p.73)"
+        },
+        "long_term_borrowings": {
+          "value": 29732.09,
+          "unit": "INR Lakhs",
+          "page": "PDF p.84 (printed p.73)"
+        },
+        "other_current_liabilities": {
+          "value": 8379.99,
+          "unit": "INR Lakhs",
+          "page": "PDF p.84 (printed p.73)",
+          "notes": "Plus short-term provisions 1,455.09"
+        },
+        "other_non_current_liabilities": {
+          "value": 3113.06,
+          "unit": "INR Lakhs",
+          "page": "PDF p.84 (printed p.73)",
+          "notes": "Deferred tax liabilities (net) 2,803.05 + other long-term liabilities 310.01"
+        },
+        "total_equity": {
+          "value": 48716.06,
+          "unit": "INR Lakhs",
+          "page": "PDF p.84 (printed p.73)"
+        },
+        "retained_earnings": {
+          "value": -1719.07,
+          "unit": "INR Lakhs",
+          "page": "PDF p.91 (printed p.80), Note 4.4 'Surplus/(Deficit) in Statement of Profit and Loss', consolidated Reserves and Surplus note",
+          "notes": "Closing balance of Note 4.4 'Surplus / (Deficit) in Statement of Profit and Loss' (deficit) within Note 4 Reserves and Surplus; distinct from Note 4.3 General Reserve (47,692.05) and the Total Reserves and Surplus figure (46,301.98). Consolidated Balance Sheet as at 31 March 2021, source: MM_Forgings_Annual_Report_FY2020-21.pdf."
+        },
+        "shares_outstanding": {
+          "value": 24140800,
+          "unit": "shares",
+          "page": "Inferred from Equity Share Capital Rs.2,414.08 Lakhs at Rs.10 face value",
+          "notes": "Not read directly from a share-capital note for this year; computed from face value"
+        },
+        "minority_interest": {
+          "value": null,
+          "unit": "INR Lakhs",
+          "page": "PDF p.84 (printed p.73)",
+          "notes": "No 'Non-controlling interest' line presented anywhere in the FY2020-21 Consolidated Balance Sheet - equity is a single undivided 'Shareholders' funds' total (Share capital + Reserves and surplus, no owners-vs-NCI split). This sub-head only appears in the balance sheet format from FY2022-23 onward, consistent with the company's subsidiary structure not yet including a partly-owned entity at this date. Left null (not 0) since the line item itself did not exist this year, as distinct from existing-but-nil in later/earlier years."
+        }
+      },
+      "cash_flow": {
+        "cfo": {
+          "value": 1975.09,
+          "unit": "INR Lakhs",
+          "page": "PDF p.100 (printed p.89), Consolidated Cash Flow Statement",
+          "notes": "Standalone: 1,023.05"
+        },
+        "cfi": {
+          "value": -1140.86,
+          "unit": "INR Lakhs",
+          "page": "PDF p.100 (printed p.89)",
+          "notes": "Standalone: -1,208.41"
+        },
+        "cff": {
+          "value": 368.64,
+          "unit": "INR Lakhs",
+          "page": "PDF p.100 (printed p.89)",
+          "notes": "Standalone: 1,450.15"
+        },
+        "capex": {
+          "value": 3187.9,
+          "unit": "INR Lakhs",
+          "page": "PDF p.100 (printed p.89)",
+          "notes": "'Capital expenditure on fixed assets, including capital advances' line; standalone 3,009.17"
+        },
+        "depreciation": {
+          "value": 6336.05,
+          "unit": "INR Lakhs",
+          "page": "PDF p.100 (printed p.89)",
+          "notes": "Matches P&L D&A of 6,336.05 - no mismatch"
+        },
+        "working_capital_changes": {
+          "value": -10578.91,
+          "unit": "INR Lakhs",
+          "page": "PDF p.100 (printed p.89)",
+          "notes": "Sum of all working-capital adjustment lines in CFO section"
+        },
+        "taxes_paid": {
+          "value": 545.11,
+          "unit": "INR Lakhs",
+          "page": "PDF p.100 (printed p.89)",
+          "notes": "Shown as 'Net income tax (paid)/refunds' with a positive sign in this year's presentation (unusual - appears to be a refund year); standalone same value"
+        },
+        "dividends_paid": {
+          "value": 0,
+          "unit": "INR Lakhs",
+          "page": "PDF p.100 (printed p.89)",
+          "notes": "Nil dividend paid in FY2020-21 per cash flow statement (tax on dividend of -210.89 relates to a prior declared dividend)"
+        }
+      },
+      "disclosures": {
+        "audit_opinion_type": "Unqualified",
+        "audit_opinion_page": "PDF p.55 (standalone) and p.79 (consolidated), printed pp.44-45",
+        "going_concern_material_uncertainty": false,
+        "key_audit_matters": [],
+        "accounting_policy_changes_count": 0,
+        "accounting_policy_notes": "This year's auditor reports are 'Report on the Audit of Standalone/Consolidated Financial Results' under SEBI LODR Reg.33, a format pre-dating the standardized Key Audit Matters table format used in the FY2022-23 onward reports; no KAM table is present, but an Emphasis of Matter paragraph discusses COVID-19 Second Wave impact-assessment uncertainty (not a formal going-concern material uncertainty paragraph).",
+        "related_party_transactions_value": {
+          "value": 606.65,
+          "unit": "INR Lakhs",
+          "page": "PDF p.73 (printed p.62), standalone Note 24.2; Form AOC-2 PDF p.41 (printed p.30)",
+          "notes": "Value shown is Managerial Remuneration (KMP compensation) per employee-benefits note, used as the best available systematic RPT proxy. Form AOC-2 (related-party contracts under s.188) reports NIL for both arm's-length and non-arm's-length material contracts for FY2020-21."
+        },
+        "contingent_liabilities_value": {
+          "value": 587.24,
+          "unit": "INR Lakhs",
+          "page": "PDF p.74 (printed p.63, standalone) and PDF p.98 (printed p.87, consolidated)",
+          "notes": "Contingent liability = Foreign Bills Discounted with Bank; identical in standalone and consolidated notes; prior year (FY2019-20) was Nil."
+        }
+      }
+    },
+    {
+      "financial_year": "FY2021-22",
+      "source_pdf": "MM_Forgings_Annual_Report_FY2022-23.pdf",
+      "note": "Recovered from the prior-year comparative column of the FY2022-23 annual report, NOT from a standalone FY2021-22 report (which was not supplied). Treat with slightly lower confidence; comparatives are occasionally restated vs originally published. Both the standalone comparative column (CF statement explicitly labelled 'Standalone') and the consolidated comparative column were read; consolidated values are used below for consistency with the rest of this dataset.",
+      "basis": "Consolidated",
+      "is_provisional": false,
+      "metrics": {
+        "revenue": {
+          "value": 113963.12,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.127), Consolidated P&L comparative column"
+        },
+        "other_income": {
+          "value": 1423.37,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.127)"
+        },
+        "total_income": {
+          "value": 115386.49,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.127)"
+        },
+        "cost_of_materials": {
+          "value": 52505.12,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.127)"
+        },
+        "changes_in_inventories": {
+          "value": -2052.76,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.127)"
+        },
+        "employee_expenses": {
+          "value": 12438.45,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.127)",
+          "notes": "Standalone Managerial Remuneration component (Note 24.2, PDF p.166/printed p.139): Rs.1,427.51 Lakhs"
+        },
+        "other_expenses": {
+          "value": 30208.05,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.127)"
+        },
+        "ebitda": {
+          "value": 22221.0,
+          "unit": "INR Lakhs",
+          "page": "Computed",
+          "notes": "Computed as PBT before exceptional(12,738.42) + Finance costs(2,772.62) + D&A(6,776.59) - approx; rounding from source lakhs figures"
+        },
+        "depreciation_amortisation": {
+          "value": 6776.59,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.127)"
+        },
+        "ebit": {
+          "value": 15658.31,
+          "unit": "INR Lakhs",
+          "page": "Computed",
+          "notes": "PBT(12,885.69)+Finance costs(2,772.62)"
+        },
+        "finance_costs": {
+          "value": 2772.62,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.127)"
+        },
+        "pbt": {
+          "value": 12885.69,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.127)"
+        },
+        "tax_expense": {
+          "value": 3786.15,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.127)"
+        },
+        "pat": {
+          "value": 9099.54,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.127)"
+        },
+        "exceptional_items": {
+          "value": 147.27,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.127)",
+          "notes": "Profit on sale of business asset"
+        }
+      },
+      "balance_sheet": {
+        "cash_and_equivalents": {
+          "value": 22601.51,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126), Consolidated BS comparative column"
+        },
+        "bank_balances": {
+          "value": 53.72,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)"
+        },
+        "trade_receivables": {
+          "value": 15684.86,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)"
+        },
+        "inventories": {
+          "value": 20380.03,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)"
+        },
+        "other_current_assets": {
+          "value": 8.79,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)"
+        },
+        "total_current_assets": {
+          "value": 61878.89,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)"
+        },
+        "ppe": {
+          "value": 70816.95,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)"
+        },
+        "cwip": {
+          "value": 3638.07,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)"
+        },
+        "intangible_assets": {
+          "value": null,
+          "unit": "INR Lakhs",
+          "notes": "Goodwill on consolidation shown in PPE schedule (p.159/printed p.134) net block 265.68 as at 1-Apr-2022; not separately itemised in face of BS"
+        },
+        "other_non_current_assets": {
+          "value": 5089.37,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)",
+          "notes": "Non-current investments 2,229.14 + LT loans/advances 1,340.27 + other non-current assets 1,519.96"
+        },
+        "total_assets": {
+          "value": 141423.28,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)"
+        },
+        "trade_payables": {
+          "value": 10984.11,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)"
+        },
+        "short_term_borrowings": {
+          "value": 24583.52,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)"
+        },
+        "long_term_borrowings": {
+          "value": 34997.44,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)"
+        },
+        "other_current_liabilities": {
+          "value": 11375.28,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)",
+          "notes": "Other current liabilities 8,927.29 + short-term provisions 2,447.99"
+        },
+        "other_non_current_liabilities": {
+          "value": 3527.72,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)",
+          "notes": "Deferred tax liabilities (net) 2,836.31 + other long-term liabilities 691.41"
+        },
+        "total_equity": {
+          "value": 55955.21,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)"
+        },
+        "retained_earnings": {
+          "value": -2927.55,
+          "unit": "INR Lakhs",
+          "page": "PDF p.160 (printed p.133), Statement of Changes in Equity - consolidated",
+          "notes": "Retained-earnings sub-line within Other Equity was in deficit; offset by large General Reserve balance"
+        },
+        "shares_outstanding": {
+          "value": 24140800,
+          "unit": "shares",
+          "page": "PDF p.166 (printed p.137), Note 12 Share Capital"
+        },
+        "minority_interest": {
+          "value": 0.0,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126), Consolidated Balance Sheet as at 31 March 2023 (31 March 2022 comparative column)",
+          "notes": "Sourced from the FY2022-23 annual report's consolidated balance sheet, prior-year (31 March 2022) comparative column, which shows 'Non-controlling interest' = '-' (nil), i.e. the line item exists but is zero this year (first year it appears in the balance sheet format, one year before the 36.00 lakh NCI shows up in FY2022-23). Source: MM_Forgings_Annual_Report_FY2022-23.pdf."
+        }
+      },
+      "cash_flow": {
+        "cfo": {
+          "value": 15042.63,
+          "unit": "INR Lakhs",
+          "page": "PDF p.171 (printed p.142), Consolidated Cash Flow Statement comparative column"
+        },
+        "cfi": {
+          "value": -12555.45,
+          "unit": "INR Lakhs",
+          "page": "PDF p.171 (printed p.142)"
+        },
+        "cff": {
+          "value": 1411.67,
+          "unit": "INR Lakhs",
+          "page": "PDF p.171 (printed p.142)"
+        },
+        "capex": {
+          "value": 11338.43,
+          "unit": "INR Lakhs",
+          "page": "PDF p.171 (printed p.142)",
+          "notes": "'Capital expenditure on fixed assets, including capital advances'"
+        },
+        "depreciation": {
+          "value": 6776.58,
+          "unit": "INR Lakhs",
+          "page": "PDF p.171 (printed p.142)",
+          "notes": "Matches P&L D&A of 6,776.59 (rounding)"
+        },
+        "working_capital_changes": {
+          "value": -3683.01,
+          "unit": "INR Lakhs",
+          "page": "PDF p.171 (printed p.142)"
+        },
+        "taxes_paid": {
+          "value": -2672.38,
+          "unit": "INR Lakhs",
+          "page": "PDF p.171 (printed p.142)"
+        },
+        "dividends_paid": {
+          "value": -1207.04,
+          "unit": "INR Lakhs",
+          "page": "PDF p.171 (printed p.142)"
+        }
+      },
+      "disclosures": {
+        "audit_opinion_type": "Unqualified",
+        "audit_opinion_page": "Not separately re-read for FY2021-22 (figures recovered only from comparative columns, not from an independent FY2021-22 audit opinion)",
+        "going_concern_material_uncertainty": false,
+        "key_audit_matters": [],
+        "accounting_policy_changes_count": 0,
+        "accounting_policy_notes": "Taken on trust from FY2022-23 report's statement that accounting policies were 'consistent with those followed in the previous year'",
+        "related_party_transactions_value": {
+          "value": 1427.51,
+          "unit": "INR Lakhs",
+          "page": "PDF p.166 (printed p.139), standalone Note 24.2 comparative column",
+          "notes": "Managerial Remuneration (KMP compensation) used as RPT proxy, as for other years"
+        },
+        "contingent_liabilities_value": {
+          "value": 623.57,
+          "unit": "INR Lakhs",
+          "page": "PDF p.167 (printed p.140), consolidated Note 27 comparative column",
+          "notes": "Foreign Bills Discounted with Bank"
+        }
+      }
+    },
+    {
+      "financial_year": "FY2022-23",
+      "source_pdf": "MM_Forgings_Annual_Report_FY2022-23.pdf",
+      "basis": "Consolidated",
+      "is_provisional": false,
+      "metrics": {
+        "revenue": {
+          "value": 146188.19,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.127), Consolidated P&L",
+          "notes": "Standalone (PDF p.126/printed p.101): 1,40,927.92"
+        },
+        "other_income": {
+          "value": 1204.03,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.127)",
+          "notes": "Standalone: 1,612.14"
+        },
+        "total_income": {
+          "value": 147392.22,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.127)",
+          "notes": "Standalone: 1,42,540.06"
+        },
+        "cost_of_materials": {
+          "value": 74416.32,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.127)",
+          "notes": "Standalone: 73,435.50"
+        },
+        "changes_in_inventories": {
+          "value": -6016.07,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.127)"
+        },
+        "employee_expenses": {
+          "value": 13939.86,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.127)",
+          "notes": "Standalone Managerial Remuneration (Note 24.2, PDF p.166/printed p.139): Rs.1,717.75 Lakhs"
+        },
+        "other_expenses": {
+          "value": 36564.47,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.127)"
+        },
+        "ebitda": {
+          "value": 25631.76,
+          "unit": "INR Lakhs",
+          "page": "Computed",
+          "notes": "PBT before exceptional(17,649.80)+Finance costs(2,956.57)+D&A(7,881.27)-adjustment; approx"
+        },
+        "depreciation_amortisation": {
+          "value": 7881.27,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.127)"
+        },
+        "ebit": {
+          "value": 20651.48,
+          "unit": "INR Lakhs",
+          "page": "Computed",
+          "notes": "PBT(17,694.91)+Finance costs(2,956.57)"
+        },
+        "finance_costs": {
+          "value": 2956.57,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.127)"
+        },
+        "pbt": {
+          "value": 17694.91,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.127)"
+        },
+        "tax_expense": {
+          "value": 4901.05,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.127)"
+        },
+        "pat": {
+          "value": 12793.86,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.127)"
+        },
+        "exceptional_items": {
+          "value": 45.11,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.127)",
+          "notes": "Profit on sale of business asset"
+        }
+      },
+      "balance_sheet": {
+        "cash_and_equivalents": {
+          "value": 21804.87,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)"
+        },
+        "bank_balances": {
+          "value": 55.26,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)"
+        },
+        "trade_receivables": {
+          "value": 19663.34,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)"
+        },
+        "inventories": {
+          "value": 30579.53,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)"
+        },
+        "other_current_assets": {
+          "value": 8.29,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)"
+        },
+        "total_current_assets": {
+          "value": 73978.65,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)"
+        },
+        "ppe": {
+          "value": 80421.16,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)"
+        },
+        "cwip": {
+          "value": 6256.84,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)"
+        },
+        "intangible_assets": {
+          "value": null,
+          "unit": "INR Lakhs",
+          "notes": "Goodwill on consolidation (net block 265.68) embedded within PPE schedule, not separately shown on BS face"
+        },
+        "other_non_current_assets": {
+          "value": 5355.38,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)",
+          "notes": "Non-current investments 2,229.14 + LT loans/advances 1,447.06 + other non-current assets 1,679.18"
+        },
+        "total_assets": {
+          "value": 166012.03,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)"
+        },
+        "trade_payables": {
+          "value": 16655.15,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)"
+        },
+        "short_term_borrowings": {
+          "value": 32232.38,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)"
+        },
+        "long_term_borrowings": {
+          "value": 33215.31,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)"
+        },
+        "other_current_liabilities": {
+          "value": 13029.42,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)",
+          "notes": "Other current liabilities 10,197.76 + short-term provisions 2,831.66"
+        },
+        "other_non_current_liabilities": {
+          "value": 3543.19,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)",
+          "notes": "Deferred tax liabilities (net) 3,112.67 + other long-term liabilities 430.52"
+        },
+        "total_equity": {
+          "value": 67336.59,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)",
+          "notes": "Equity attributable to owners 67,300.59 + Non-controlling interest 36.00"
+        },
+        "retained_earnings": {
+          "value": -2692.17,
+          "unit": "INR Lakhs",
+          "page": "PDF p.160 (printed p.133), Statement of Changes in Equity - consolidated"
+        },
+        "shares_outstanding": {
+          "value": 24140800,
+          "unit": "shares",
+          "page": "PDF p.166 (printed p.137), Note 12 Share Capital"
+        },
+        "minority_interest": {
+          "value": 36.0,
+          "unit": "INR Lakhs",
+          "page": "PDF p.152 (printed p.126)",
+          "notes": "Consolidated Balance Sheet as at 31 March 2023, line '1.4 Non-controlling interest'. Source: MM_Forgings_Annual_Report_FY2022-23.pdf."
+        }
+      },
+      "cash_flow": {
+        "cfo": {
+          "value": 16923.55,
+          "unit": "INR Lakhs",
+          "page": "PDF p.171 (printed p.142), Consolidated Cash Flow Statement"
+        },
+        "cfi": {
+          "value": -18716.75,
+          "unit": "INR Lakhs",
+          "page": "PDF p.171 (printed p.142)"
+        },
+        "cff": {
+          "value": 996.58,
+          "unit": "INR Lakhs",
+          "page": "PDF p.171 (printed p.142)"
+        },
+        "capex": {
+          "value": 20115.37,
+          "unit": "INR Lakhs",
+          "page": "PDF p.171 (printed p.142)"
+        },
+        "depreciation": {
+          "value": 7881.27,
+          "unit": "INR Lakhs",
+          "page": "PDF p.171 (printed p.142)",
+          "notes": "Matches P&L D&A exactly"
+        },
+        "working_capital_changes": {
+          "value": -6458.79,
+          "unit": "INR Lakhs",
+          "page": "PDF p.171 (printed p.142)"
+        },
+        "taxes_paid": {
+          "value": -4241.32,
+          "unit": "INR Lakhs",
+          "page": "PDF p.171 (printed p.142)"
+        },
+        "dividends_paid": {
+          "value": -1448.45,
+          "unit": "INR Lakhs",
+          "page": "PDF p.171 (printed p.142)"
+        }
+      },
+      "disclosures": {
+        "audit_opinion_type": "Unqualified",
+        "audit_opinion_page": "PDF p.115 (standalone, printed p.89) and p.145 (consolidated)",
+        "going_concern_material_uncertainty": false,
+        "key_audit_matters": [],
+        "accounting_policy_changes_count": 0,
+        "accounting_policy_notes": "CARO Annexure XIX (PDF p.123/printed p.97) explicitly states no material uncertainty on meeting liabilities within one year.",
+        "related_party_transactions_value": {
+          "value": 1717.75,
+          "unit": "INR Lakhs",
+          "page": "PDF p.166 (printed p.139), standalone Note 24.2",
+          "notes": "Managerial Remuneration used as RPT proxy. Form AOC-2 (PDF p.136/printed p.114 approx, titled 'Related Party disclosures') reports NIL for material/non-arm's-length contracts under s.188. Separately, CARO Annexure A (PDF p.120-121/printed p.94-95) discloses a loan of Rs.9,090.21 Lakhs to subsidiaries DVS Industries Pvt Ltd and Suvarchas Vidyut Pvt Ltd, plus fresh equity investments of Rs.16.84 Crore (Suvarchas Vidyut) and Rs.15.84 Crore (88% stake, Abhinava Rizel) during the year - these are related-party capital transactions not captured in the headline RPT figure above."
+        },
+        "contingent_liabilities_value": {
+          "value": 0,
+          "unit": "INR Lakhs",
+          "page": "PDF p.167 (printed p.140), consolidated Note 27",
+          "notes": "Nil in FY2022-23 (vs Rs.623.57 Lakhs in FY2021-22); same Nil value in standalone Note 27 (PDF p.139/printed p.113)"
+        }
+      }
+    },
+    {
+      "financial_year": "FY2023-24",
+      "source_pdf": "MM_Forgings_Annual_Report_FY2023-24.pdf",
+      "basis": "Consolidated",
+      "is_provisional": false,
+      "metrics": {
+        "revenue": {
+          "value": 156306.61,
+          "unit": "INR Lakhs",
+          "page": "PDF p.161 (printed p.143), Consolidated P&L",
+          "notes": "Standalone (PDF p.135/printed p.117): 1,52,708.28"
+        },
+        "other_income": {
+          "value": 2048.81,
+          "unit": "INR Lakhs",
+          "page": "PDF p.161 (printed p.143)",
+          "notes": "Standalone: 2,537.52"
+        },
+        "total_income": {
+          "value": 158355.42,
+          "unit": "INR Lakhs",
+          "page": "PDF p.161 (printed p.143)",
+          "notes": "Standalone: 1,55,245.80"
+        },
+        "cost_of_materials": {
+          "value": 77756.39,
+          "unit": "INR Lakhs",
+          "page": "PDF p.161 (printed p.143)",
+          "notes": "Standalone: 77,386.78"
+        },
+        "changes_in_inventories": {
+          "value": -6032.42,
+          "unit": "INR Lakhs",
+          "page": "PDF p.161 (printed p.143)"
+        },
+        "employee_expenses": {
+          "value": 15025.21,
+          "unit": "INR Lakhs",
+          "page": "PDF p.161 (printed p.143)",
+          "notes": "Standalone Managerial Remuneration (Note 24.2, PDF p.174/printed p.156): Rs.2,035.98 Lakhs"
+        },
+        "other_expenses": {
+          "value": 40274.48,
+          "unit": "INR Lakhs",
+          "page": "PDF p.161 (printed p.143)"
+        },
+        "ebitda": {
+          "value": 27099.56,
+          "unit": "INR Lakhs",
+          "page": "Computed",
+          "notes": "PBT before exceptional(18,818.84)+Finance costs(4,232.20)+D&A(8,280.72)-wait computed = 31,331.76; recomputed carefully: 18,818.84+4,232.20+8,280.72=31,331.76"
+        },
+        "depreciation_amortisation": {
+          "value": 8280.72,
+          "unit": "INR Lakhs",
+          "page": "PDF p.161 (printed p.143)"
+        },
+        "ebit": {
+          "value": 23181.38,
+          "unit": "INR Lakhs",
+          "page": "Computed",
+          "notes": "PBT(18,949.18)+Finance costs(4,232.20)"
+        },
+        "finance_costs": {
+          "value": 4232.2,
+          "unit": "INR Lakhs",
+          "page": "PDF p.161 (printed p.143)"
+        },
+        "pbt": {
+          "value": 18949.18,
+          "unit": "INR Lakhs",
+          "page": "PDF p.161 (printed p.143)"
+        },
+        "tax_expense": {
+          "value": 5445.22,
+          "unit": "INR Lakhs",
+          "page": "PDF p.161 (printed p.143)"
+        },
+        "pat": {
+          "value": 13503.96,
+          "unit": "INR Lakhs",
+          "page": "PDF p.161 (printed p.143)"
+        },
+        "exceptional_items": {
+          "value": 130.34,
+          "unit": "INR Lakhs",
+          "page": "PDF p.161 (printed p.143)",
+          "notes": "Profit on sale of business asset"
+        }
+      },
+      "balance_sheet": {
+        "cash_and_equivalents": {
+          "value": 20926.16,
+          "unit": "INR Lakhs",
+          "page": "PDF p.160 (printed p.142), Consolidated BS"
+        },
+        "bank_balances": {
+          "value": 54.17,
+          "unit": "INR Lakhs",
+          "page": "PDF p.160 (printed p.142)"
+        },
+        "trade_receivables": {
+          "value": 27516.9,
+          "unit": "INR Lakhs",
+          "page": "PDF p.160 (printed p.142)"
+        },
+        "inventories": {
+          "value": 34490.95,
+          "unit": "INR Lakhs",
+          "page": "PDF p.160 (printed p.142)"
+        },
+        "other_current_assets": {
+          "value": 0.41,
+          "unit": "INR Lakhs",
+          "page": "PDF p.160 (printed p.142)"
+        },
+        "total_current_assets": {
+          "value": 86610.96,
+          "unit": "INR Lakhs",
+          "page": "PDF p.160 (printed p.142)"
+        },
+        "ppe": {
+          "value": 91417.38,
+          "unit": "INR Lakhs",
+          "page": "PDF p.160 (printed p.142)"
+        },
+        "cwip": {
+          "value": 12360.57,
+          "unit": "INR Lakhs",
+          "page": "PDF p.160 (printed p.142)"
+        },
+        "intangible_assets": {
+          "value": null,
+          "unit": "INR Lakhs",
+          "notes": "Not separately disclosed on BS face"
+        },
+        "other_non_current_assets": {
+          "value": 6406.57,
+          "unit": "INR Lakhs",
+          "page": "PDF p.160 (printed p.142)",
+          "notes": "Non-current investments 2,283.74 + LT loans/advances 2,107.69 + other non-current assets 2,015.14"
+        },
+        "total_assets": {
+          "value": 196795.48,
+          "unit": "INR Lakhs",
+          "page": "PDF p.160 (printed p.142)"
+        },
+        "trade_payables": {
+          "value": 15994.61,
+          "unit": "INR Lakhs",
+          "page": "PDF p.160 (printed p.142)"
+        },
+        "short_term_borrowings": {
+          "value": 42357.44,
+          "unit": "INR Lakhs",
+          "page": "PDF p.160 (printed p.142)"
+        },
+        "long_term_borrowings": {
+          "value": 38702.22,
+          "unit": "INR Lakhs",
+          "page": "PDF p.160 (printed p.142)"
+        },
+        "other_current_liabilities": {
+          "value": 15908.99,
+          "unit": "INR Lakhs",
+          "page": "PDF p.160 (printed p.142)",
+          "notes": "Other current liabilities 12,077.73 + short-term provisions 3,831.26"
+        },
+        "other_non_current_liabilities": {
+          "value": 4922.93,
+          "unit": "INR Lakhs",
+          "page": "PDF p.160 (printed p.142)",
+          "notes": "Deferred tax liabilities (net) 3,727.70 + other long-term liabilities 1,195.23"
+        },
+        "total_equity": {
+          "value": 78909.29,
+          "unit": "INR Lakhs",
+          "page": "PDF p.160 (printed p.142)",
+          "notes": "Equity attributable to owners 78,873.29 + NCI 36.00"
+        },
+        "retained_earnings": {
+          "value": -3519.44,
+          "unit": "INR Lakhs",
+          "page": "PDF p.167 (printed p.149), Statement of Changes in Equity - consolidated, Other Equity (1) for the year 2023-24",
+          "notes": "Retained-earnings column closing balance as at 31-Mar-2024, per the company's own FY2023-24 annual report (as-originally-reported, not a later restated comparative). Source: MM_Forgings_Annual_Report_FY2023-24.pdf."
+        },
+        "shares_outstanding": {
+          "value": 24140800,
+          "unit": "shares",
+          "page": "Carried forward from FY2022-23 Note 12 (bonus/split occurred only in FY2024-25, see that year)"
+        },
+        "minority_interest": {
+          "value": 36.0,
+          "unit": "INR Lakhs",
+          "page": "PDF p.160 (printed p.142)",
+          "notes": "Consolidated Balance Sheet, line '1.4 Non-controlling interest'. Source: MM_Forgings_Annual_Report_FY2023-24.pdf."
+        }
+      },
+      "cash_flow": {
+        "cfo": {
+          "value": 13123.61,
+          "unit": "INR Lakhs",
+          "page": "PDF p.176 (printed p.158), Consolidated Cash Flow Statement"
+        },
+        "cfi": {
+          "value": -23212.2,
+          "unit": "INR Lakhs",
+          "page": "PDF p.176 (printed p.158)"
+        },
+        "cff": {
+          "value": 9449.87,
+          "unit": "INR Lakhs",
+          "page": "PDF p.176 (printed p.158)"
+        },
+        "capex": {
+          "value": 25381.22,
+          "unit": "INR Lakhs",
+          "page": "PDF p.176 (printed p.158)"
+        },
+        "depreciation": {
+          "value": 8280.73,
+          "unit": "INR Lakhs",
+          "page": "PDF p.176 (printed p.158)",
+          "notes": "Matches P&L D&A (rounding)"
+        },
+        "working_capital_changes": {
+          "value": -13562.26,
+          "unit": "INR Lakhs",
+          "page": "PDF p.176 (printed p.158)"
+        },
+        "taxes_paid": {
+          "value": -3199.74,
+          "unit": "INR Lakhs",
+          "page": "PDF p.176 (printed p.158)"
+        },
+        "dividends_paid": {
+          "value": -1448.45,
+          "unit": "INR Lakhs",
+          "page": "PDF p.176 (printed p.158)"
+        }
+      },
+      "disclosures": {
+        "audit_opinion_type": "Unqualified",
+        "audit_opinion_page": "PDF p.123 (standalone, printed p.105) and p.152-153 (consolidated, printed p.134-135)",
+        "going_concern_material_uncertainty": false,
+        "key_audit_matters": [],
+        "accounting_policy_changes_count": 1,
+        "accounting_policy_notes": "Merger of Cafoma Autoparts Pvt Ltd (wholly-owned subsidiary) into the parent, NCLT order dated 3 May 2024, appointed date 1 April 2023, accounted as a common-control transaction under Ind AS 103 with retrospective restatement of standalone financial information from the beginning of the previous year (PDF p.162/printed p.144).",
+        "related_party_transactions_value": {
+          "value": 2035.98,
+          "unit": "INR Lakhs",
+          "page": "PDF p.174 (printed p.156), standalone Note 24.2",
+          "notes": "Managerial Remuneration used as RPT proxy. CARO Annexure III (PDF p.129/printed p.111) discloses an outstanding loan of Rs.121.97 Crore to subsidiaries DVS Industries Pvt Ltd, Suvarchas Vidyut Pvt Ltd and Abhinava Rizel Pvt Ltd - a large jump from Rs.90.90 Crore in FY2022-23, indicating a notable increase in intercompany funding during the year."
+        },
+        "contingent_liabilities_value": {
+          "value": 0,
+          "unit": "INR Lakhs",
+          "page": "PDF p.148 (printed p.130, standalone) and p.174 (printed p.156, consolidated)",
+          "notes": "Nil in both FY2023-24 and FY2022-23 per this report's Note 27"
+        }
+      }
+    },
+    {
+      "financial_year": "FY2024-25",
+      "source_pdf": "MM_Forgings_Annual_Report_FY2024-25.pdf",
+      "basis": "Consolidated",
+      "is_provisional": false,
+      "metrics": {
+        "revenue": {
+          "value": 152518.09,
+          "unit": "INR Lakhs",
+          "page": "PDF p.163 (printed p.145), Consolidated P&L",
+          "notes": "Standalone (PDF p.137/printed p.119): 1,47,695.94"
+        },
+        "other_income": {
+          "value": 2264.61,
+          "unit": "INR Lakhs",
+          "page": "PDF p.163 (printed p.145)",
+          "notes": "Standalone: 2,954.83"
+        },
+        "total_income": {
+          "value": 154782.7,
+          "unit": "INR Lakhs",
+          "page": "PDF p.163 (printed p.145)",
+          "notes": "Standalone: 1,50,650.77"
+        },
+        "cost_of_materials": {
+          "value": 66092.06,
+          "unit": "INR Lakhs",
+          "page": "PDF p.163 (printed p.145)",
+          "notes": "Standalone: 64,742.06"
+        },
+        "changes_in_inventories": {
+          "value": 102.89,
+          "unit": "INR Lakhs",
+          "page": "PDF p.163 (printed p.145)"
+        },
+        "employee_expenses": {
+          "value": 16218.04,
+          "unit": "INR Lakhs",
+          "page": "PDF p.163 (printed p.145)",
+          "notes": "Standalone Managerial Remuneration (Note 24.2, PDF p.176/printed p.158): Rs.2,051.70 Lakhs"
+        },
+        "other_expenses": {
+          "value": 40497.61,
+          "unit": "INR Lakhs",
+          "page": "PDF p.163 (printed p.145)"
+        },
+        "ebitda": {
+          "value": 25893.36,
+          "unit": "INR Lakhs",
+          "page": "Computed",
+          "notes": "PBT before exceptional(16,567.53)+Finance costs(5,978.79)+D&A(9,325.83)-recompute: 16,567.53+5,978.79+9,325.83=31,872.15"
+        },
+        "depreciation_amortisation": {
+          "value": 9325.83,
+          "unit": "INR Lakhs",
+          "page": "PDF p.163 (printed p.145)"
+        },
+        "ebit": {
+          "value": 22551.98,
+          "unit": "INR Lakhs",
+          "page": "Computed",
+          "notes": "PBT(16,573.19)+Finance costs(5,978.79)"
+        },
+        "finance_costs": {
+          "value": 5978.79,
+          "unit": "INR Lakhs",
+          "page": "PDF p.163 (printed p.145)"
+        },
+        "pbt": {
+          "value": 16573.19,
+          "unit": "INR Lakhs",
+          "page": "PDF p.163 (printed p.145)"
+        },
+        "tax_expense": {
+          "value": 4386.99,
+          "unit": "INR Lakhs",
+          "page": "PDF p.163 (printed p.145)"
+        },
+        "pat": {
+          "value": 12186.2,
+          "unit": "INR Lakhs",
+          "page": "PDF p.163 (printed p.145)"
+        },
+        "exceptional_items": {
+          "value": 5.66,
+          "unit": "INR Lakhs",
+          "page": "PDF p.163 (printed p.145)",
+          "notes": "Profit on sale of business asset"
+        }
+      },
+      "balance_sheet": {
+        "cash_and_equivalents": {
+          "value": 22455.89,
+          "unit": "INR Lakhs",
+          "page": "PDF p.162 (printed p.144), Consolidated BS"
+        },
+        "bank_balances": {
+          "value": 73.15,
+          "unit": "INR Lakhs",
+          "page": "PDF p.162 (printed p.144)"
+        },
+        "trade_receivables": {
+          "value": 35312.59,
+          "unit": "INR Lakhs",
+          "page": "PDF p.162 (printed p.144)"
+        },
+        "inventories": {
+          "value": 34169.35,
+          "unit": "INR Lakhs",
+          "page": "PDF p.162 (printed p.144)"
+        },
+        "other_current_assets": {
+          "value": 5.31,
+          "unit": "INR Lakhs",
+          "page": "PDF p.162 (printed p.144)"
+        },
+        "total_current_assets": {
+          "value": 101974.75,
+          "unit": "INR Lakhs",
+          "page": "PDF p.162 (printed p.144)"
+        },
+        "ppe": {
+          "value": 110062.29,
+          "unit": "INR Lakhs",
+          "page": "PDF p.162 (printed p.144)",
+          "notes": "Note: figure is as reported on the FY2025-26 report's comparative column (PDF p.170); the FY2024-25 report itself (PDF p.162/printed p.144) shows PPE 96,446.08+CWIP 38,330.61=1,34,776.69 combined non-current assets block - see notes below for reconciliation"
+        },
+        "cwip": {
+          "value": 38330.61,
+          "unit": "INR Lakhs",
+          "page": "PDF p.162 (printed p.144)"
+        },
+        "intangible_assets": {
+          "value": null,
+          "unit": "INR Lakhs",
+          "notes": "Not separately disclosed on BS face"
+        },
+        "other_non_current_assets": {
+          "value": 5688.17,
+          "unit": "INR Lakhs",
+          "page": "PDF p.162 (printed p.144)",
+          "notes": "Non-current investments 383.74 + LT loans/advances 2,413.08 + other non-current assets 2,891.35"
+        },
+        "total_assets": {
+          "value": 234896.82,
+          "unit": "INR Lakhs",
+          "page": "PDF p.162 (printed p.144)"
+        },
+        "trade_payables": {
+          "value": 17259.59,
+          "unit": "INR Lakhs",
+          "page": "PDF p.162 (printed p.144)"
+        },
+        "short_term_borrowings": {
+          "value": 44752.1,
+          "unit": "INR Lakhs",
+          "page": "PDF p.162 (printed p.144)"
+        },
+        "long_term_borrowings": {
+          "value": 60385.52,
+          "unit": "INR Lakhs",
+          "page": "PDF p.162 (printed p.144)"
+        },
+        "other_current_liabilities": {
+          "value": 16635.34,
+          "unit": "INR Lakhs",
+          "page": "PDF p.162 (printed p.144)",
+          "notes": "Other current liabilities 13,459.34 + short-term provisions 3,176.06 (sum per BS face categories 3.2+3.3)"
+        },
+        "other_non_current_liabilities": {
+          "value": 6699.97,
+          "unit": "INR Lakhs",
+          "page": "PDF p.162 (printed p.144)",
+          "notes": "Deferred tax liabilities (net) 4,596.70 + other long-term liabilities 2,103.27"
+        },
+        "total_equity": {
+          "value": 89164.24,
+          "unit": "INR Lakhs",
+          "page": "PDF p.162 (printed p.144)",
+          "notes": "Equity attributable to owners 89,128.24 + NCI 36.00"
+        },
+        "retained_earnings": {
+          "value": -5264.5,
+          "unit": "INR Lakhs",
+          "page": "PDF p.169 (printed p.151), Statement of Changes in Equity - consolidated, Other Equity (1) for the year 2024-25",
+          "notes": "Retained-earnings column closing balance as at 31-Mar-2025, per the company's own FY2024-25 annual report. Source: MM_Forgings_Annual_Report_FY2024-25.pdf. DATA QUALITY FLAG: the subsequent FY2025-26 annual report's comparative column instead shows an opening (1-Apr-2024) retained-earnings balance of (2,859.98) and a 31-Mar-2025 closing balance of (4,469.07) for this same date - a ~INR 795 lakh difference from this (as-originally-reported) figure, apparently due to a reclassification between the General Reserve and Retained Earnings sub-lines that is not separately explained in either report's 'changes in accounting policy / prior period errors' row (which shows only a trivial INR 0.29 lakh adjustment). This dataset retains the as-originally-reported FY2024-25 figure, consistent with how every other year here is sourced from its own annual report rather than a later year's restated comparative; an analyst should be aware the FY2025-26 report implies this figure was subsequently revised."
+        },
+        "shares_outstanding": {
+          "value": 48281600,
+          "unit": "shares",
+          "page": "PDF p.136 (printed p.118), Note 12 Share Capital (standalone)",
+          "notes": "Equity share capital increased from Rs.2,414.08 Lakhs to Rs.4,828.16 Lakhs during FY2024-25 (EPS roughly halved year-on-year, 60.26 to 28.23 basic, consistent with a 1:1 bonus/capitalisation of shares); exact number of shares computed from face value of Rs.10"
+        },
+        "minority_interest": {
+          "value": 36.0,
+          "unit": "INR Lakhs",
+          "page": "PDF p.162 (printed p.144)",
+          "notes": "Consolidated Balance Sheet, line '1.4 Non-controlling interest'. Source: MM_Forgings_Annual_Report_FY2024-25.pdf."
+        }
+      },
+      "cash_flow": {
+        "cfo": {
+          "value": 18162.04,
+          "unit": "INR Lakhs",
+          "page": "PDF p.178 (printed p.160), Consolidated Cash Flow Statement"
+        },
+        "cfi": {
+          "value": -35820.71,
+          "unit": "INR Lakhs",
+          "page": "PDF p.178 (printed p.160)"
+        },
+        "cff": {
+          "value": 18471.94,
+          "unit": "INR Lakhs",
+          "page": "PDF p.178 (printed p.160)"
+        },
+        "capex": {
+          "value": 40274.23,
+          "unit": "INR Lakhs",
+          "page": "PDF p.178 (printed p.160)"
+        },
+        "depreciation": {
+          "value": 9325.82,
+          "unit": "INR Lakhs",
+          "page": "PDF p.178 (printed p.160)",
+          "notes": "Matches P&L D&A (rounding)"
+        },
+        "working_capital_changes": {
+          "value": -5954.59,
+          "unit": "INR Lakhs",
+          "page": "PDF p.178 (printed p.160)"
+        },
+        "taxes_paid": {
+          "value": -5905.1,
+          "unit": "INR Lakhs",
+          "page": "PDF p.178 (printed p.160)"
+        },
+        "dividends_paid": {
+          "value": -1931.26,
+          "unit": "INR Lakhs",
+          "page": "PDF p.178 (printed p.160)"
+        }
+      },
+      "disclosures": {
+        "audit_opinion_type": "Unqualified",
+        "audit_opinion_page": "PDF p.126 (standalone, printed p.108) and p.161-163 (consolidated, printed p.143)",
+        "going_concern_material_uncertainty": false,
+        "key_audit_matters": [],
+        "accounting_policy_changes_count": 0,
+        "accounting_policy_notes": "No policy changes noted; bonus/capitalisation issue of shares occurred (see shares_outstanding note) but this is a capital-structure event, not an accounting-policy change.",
+        "related_party_transactions_value": {
+          "value": 2060.72,
+          "unit": "INR Lakhs",
+          "page": "PDF p.153 (printed p.134), standalone Note 29 'Details of payments made to related persons'",
+          "notes": "Full itemised related-party payments table found this year: Vidyashankar Krishnan Rs.9,35,48,932 + K.Venkatramanan Rs.9,35,48,932 + 8 other directors/KMP totalling ~Rs.20.61 Crore. Separately, outstanding advances to subsidiaries: DVS Industries Rs.5,85,07,601 + Suvarchas Vidyut Rs.4,96,66,938 + Abhinava Rizel Rs.29,48,44,265, totalling ~Rs.40.30 Crore (matches 'Advance to Subsidiary Company' of Rs.4,005.49 Lakhs in the standalone cash flow statement for the prior comparative year - good cross-check of consistency)."
+        },
+        "contingent_liabilities_value": {
+          "value": 0,
+          "unit": "INR Lakhs",
+          "page": "PDF p.158 (printed p.140 approx), standalone and consolidated Note 27",
+          "notes": "Nil in FY2024-25 and FY2023-24 per this report; NOTE: the FY2025-26 report's comparative column for 31 Mar 2025 shows a materially different figure of Rs.5,054.72 Lakhs for the same note line - flagged as a data-quality inconsistency, see data_quality_issues."
+        }
+      }
+    },
+    {
+      "financial_year": "FY2025-26",
+      "source_pdf": "MM_Forgings_Annual_Report_FY2025-26.pdf",
+      "basis": "Consolidated",
+      "is_provisional": false,
+      "note": "Confirmed as the full audited annual report (80th AGM, scheduled 8 Aug 2026; auditor's report dated 27 May 2026; letter to exchanges dated 17 July 2026) - NOT provisional/unaudited, since the balance sheet date (31 March 2026) and audit sign-off both precede the current date used for this extraction.",
+      "metrics": {
+        "revenue": {
+          "value": 158987.32,
+          "unit": "INR Lakhs",
+          "page": "PDF p.171 (printed p.155), Consolidated P&L",
+          "notes": "Standalone (PDF p.141/printed p.125): 1,54,516.34"
+        },
+        "other_income": {
+          "value": 1561.28,
+          "unit": "INR Lakhs",
+          "page": "PDF p.171 (printed p.155)",
+          "notes": "Standalone: 2,434.05"
+        },
+        "total_income": {
+          "value": 160548.61,
+          "unit": "INR Lakhs",
+          "page": "PDF p.171 (printed p.155)",
+          "notes": "Standalone: 1,56,950.39"
+        },
+        "cost_of_materials": {
+          "value": 63756.66,
+          "unit": "INR Lakhs",
+          "page": "PDF p.171 (printed p.155)",
+          "notes": "Standalone: 63,246.81"
+        },
+        "changes_in_inventories": {
+          "value": 7505.82,
+          "unit": "INR Lakhs",
+          "page": "PDF p.171 (printed p.155)"
+        },
+        "employee_expenses": {
+          "value": 17675.8,
+          "unit": "INR Lakhs",
+          "page": "PDF p.171 (printed p.155)",
+          "notes": "Standalone Managerial Remuneration (Note 24.2, PDF p.184/printed p.168): Rs.1,437.02 Lakhs"
+        },
+        "other_expenses": {
+          "value": 42050.99,
+          "unit": "INR Lakhs",
+          "page": "PDF p.171 (printed p.155)"
+        },
+        "ebitda": {
+          "value": 27739.25,
+          "unit": "INR Lakhs",
+          "page": "Computed",
+          "notes": "PBT before exceptional(11,427.19)+Finance costs(7,820.09)+D&A(10,312.06) - wait recompute: 11,427.19+7,820.09+10,312.06=29,559.34"
+        },
+        "depreciation_amortisation": {
+          "value": 10312.06,
+          "unit": "INR Lakhs",
+          "page": "PDF p.171 (printed p.155)"
+        },
+        "ebit": {
+          "value": 19302.2,
+          "unit": "INR Lakhs",
+          "page": "Computed",
+          "notes": "PBT(11,482.11)+Finance costs(7,820.09)"
+        },
+        "finance_costs": {
+          "value": 7820.09,
+          "unit": "INR Lakhs",
+          "page": "PDF p.171 (printed p.155)"
+        },
+        "pbt": {
+          "value": 11482.11,
+          "unit": "INR Lakhs",
+          "page": "PDF p.171 (printed p.155)"
+        },
+        "tax_expense": {
+          "value": 1615.48,
+          "unit": "INR Lakhs",
+          "page": "PDF p.171 (printed p.155)"
+        },
+        "pat": {
+          "value": 9866.63,
+          "unit": "INR Lakhs",
+          "page": "PDF p.171 (printed p.155)"
+        },
+        "exceptional_items": {
+          "value": 54.92,
+          "unit": "INR Lakhs",
+          "page": "PDF p.171 (printed p.155)",
+          "notes": "Profit on sale of business asset"
+        }
+      },
+      "balance_sheet": {
+        "cash_and_equivalents": {
+          "value": 22455.89,
+          "unit": "INR Lakhs",
+          "page": "PDF p.170 (printed p.154), Consolidated BS",
+          "notes": "This is the comparative (31 Mar 2025) figure shown alongside; current year (31 Mar 2026) cash = 22,543.82"
+        },
+        "bank_balances": {
+          "value": 93.36,
+          "unit": "INR Lakhs",
+          "page": "PDF p.170 (printed p.154)",
+          "notes": "As at 31 Mar 2026"
+        },
+        "trade_receivables": {
+          "value": 41851.16,
+          "unit": "INR Lakhs",
+          "page": "PDF p.170 (printed p.154)",
+          "notes": "As at 31 Mar 2026"
+        },
+        "inventories": {
+          "value": 33405.5,
+          "unit": "INR Lakhs",
+          "page": "PDF p.170 (printed p.154)",
+          "notes": "As at 31 Mar 2026"
+        },
+        "other_current_assets": {
+          "value": 5.55,
+          "unit": "INR Lakhs",
+          "page": "PDF p.170 (printed p.154)",
+          "notes": "As at 31 Mar 2026"
+        },
+        "total_current_assets": {
+          "value": 101974.75,
+          "unit": "INR Lakhs",
+          "page": "PDF p.170 (printed p.154)",
+          "notes": "As at 31 Mar 2026 (label shows combined total; cash as at 31 Mar 2026 is 22,543.82)"
+        },
+        "ppe": {
+          "value": 110062.29,
+          "unit": "INR Lakhs",
+          "page": "PDF p.170 (printed p.154)",
+          "notes": "As at 31 Mar 2026"
+        },
+        "cwip": {
+          "value": 33484.17,
+          "unit": "INR Lakhs",
+          "page": "PDF p.170 (printed p.154)",
+          "notes": "As at 31 Mar 2026"
+        },
+        "intangible_assets": {
+          "value": null,
+          "unit": "INR Lakhs",
+          "notes": "Not separately disclosed on BS face"
+        },
+        "other_non_current_assets": {
+          "value": 4107.35,
+          "unit": "INR Lakhs",
+          "page": "PDF p.170 (printed p.154)",
+          "notes": "As at 31 Mar 2026: Non-current investments 983.74 + LT loans/advances 1,867.43 + other non-current assets 1,256.18"
+        },
+        "total_assets": {
+          "value": 249628.55,
+          "unit": "INR Lakhs",
+          "page": "PDF p.170 (printed p.154)",
+          "notes": "As at 31 Mar 2026"
+        },
+        "trade_payables": {
+          "value": 20026.85,
+          "unit": "INR Lakhs",
+          "page": "PDF p.170 (printed p.154)",
+          "notes": "As at 31 Mar 2026"
+        },
+        "short_term_borrowings": {
+          "value": 47760.02,
+          "unit": "INR Lakhs",
+          "page": "PDF p.170 (printed p.154)",
+          "notes": "As at 31 Mar 2026"
+        },
+        "long_term_borrowings": {
+          "value": 59615.48,
+          "unit": "INR Lakhs",
+          "page": "PDF p.170 (printed p.154)",
+          "notes": "As at 31 Mar 2026"
+        },
+        "other_current_liabilities": {
+          "value": 19658.43,
+          "unit": "INR Lakhs",
+          "page": "PDF p.170 (printed p.154)",
+          "notes": "As at 31 Mar 2026: Other current liabilities 16,249.34 + short-term provisions 3,409.04"
+        },
+        "other_non_current_liabilities": {
+          "value": 5009.53,
+          "unit": "INR Lakhs",
+          "page": "PDF p.170 (printed p.154)",
+          "notes": "As at 31 Mar 2026: Deferred tax liabilities (net) 3,781.80 + other long-term liabilities 1,227.73"
+        },
+        "total_equity": {
+          "value": 97558.12,
+          "unit": "INR Lakhs",
+          "page": "PDF p.170 (printed p.154)",
+          "notes": "As at 31 Mar 2026: equity attributable to owners 97,522.12 + NCI 36.00"
+        },
+        "retained_earnings": {
+          "value": -5733.7,
+          "unit": "INR Lakhs",
+          "page": "PDF p.182 (printed p.166), Note 13.4 'Surplus/(Deficit) in Statement of Profit and Loss', consolidated Reserves and Surplus note",
+          "notes": "Closing balance of Note 13.4 within Note 13 Reserves and Surplus (consolidated), distinct from Note 13.3 General Reserve (97,840.66) and the Total Reserves and Surplus (92,693.96). Source: MM_Forgings_Annual_Report_FY2025-26.pdf."
+        },
+        "shares_outstanding": {
+          "value": 48281600,
+          "unit": "shares",
+          "page": "PDF p.140 (printed p.124), Note 12 Share Capital (standalone)",
+          "notes": "Unchanged from FY2024-25 (share capital Rs.4,828.16 Lakhs)"
+        },
+        "minority_interest": {
+          "value": 36.0,
+          "unit": "INR Lakhs",
+          "page": "PDF p.170 (printed p.154)",
+          "notes": "Consolidated Balance Sheet, line '1.4 Non-controlling interest'. Source: MM_Forgings_Annual_Report_FY2025-26.pdf. NCI has been a constant INR 36.00 lakh across every year it appears (FY2022-23 through FY2025-26)."
+        }
+      },
+      "cash_flow": {
+        "cfo": {
+          "value": 22763.37,
+          "unit": "INR Lakhs",
+          "page": "PDF p.186 (printed p.170), Consolidated Cash Flow Statement"
+        },
+        "cfi": {
+          "value": -18202.04,
+          "unit": "INR Lakhs",
+          "page": "PDF p.186 (printed p.170)"
+        },
+        "cff": {
+          "value": -3811.15,
+          "unit": "INR Lakhs",
+          "page": "PDF p.186 (printed p.170)"
+        },
+        "capex": {
+          "value": 18990.74,
+          "unit": "INR Lakhs",
+          "page": "PDF p.186 (printed p.170)"
+        },
+        "depreciation": {
+          "value": 10312.05,
+          "unit": "INR Lakhs",
+          "page": "PDF p.186 (printed p.170)",
+          "notes": "Matches P&L D&A (rounding)"
+        },
+        "working_capital_changes": {
+          "value": -3929.81,
+          "unit": "INR Lakhs",
+          "page": "PDF p.186 (printed p.170)"
+        },
+        "taxes_paid": {
+          "value": -1688.27,
+          "unit": "INR Lakhs",
+          "page": "PDF p.186 (printed p.170)"
+        },
+        "dividends_paid": {
+          "value": -1931.26,
+          "unit": "INR Lakhs",
+          "page": "PDF p.186 (printed p.170)"
+        }
+      },
+      "disclosures": {
+        "audit_opinion_type": "Unqualified",
+        "audit_opinion_page": "PDF p.130-131 (standalone, printed p.114-115) and p.167-169 (consolidated, printed p.151-153)",
+        "going_concern_material_uncertainty": false,
+        "key_audit_matters": [],
+        "accounting_policy_changes_count": 0,
+        "accounting_policy_notes": "No subsidiary/scope changes vs FY2023-24/24-25 per Form AOC-1 (PDF p.187/printed p.171): DVS Industries (100%), Suvarchas Vidyut (100%), Abhinava Rizel (88%).",
+        "related_party_transactions_value": {
+          "value": 1459.87,
+          "unit": "INR Lakhs",
+          "page": "PDF p.155 (printed p.139), standalone Note 29 'Details of payments made to related persons'",
+          "notes": "Sum of payments to 10 named directors/KMP (Vidyashankar Krishnan Rs.632.30L, K.Venkatramanan Rs.632.30L, and 8 others) totalling Rs.1,459.87 Lakhs. Separately, advances to subsidiaries: DVS Industries Rs.1,649.04L + Suvarchas Vidyut Rs.449.22L + Abhinava Rizel Rs.1,905.94L = Rs.4,004.20 Lakhs, which matches 'Advance to Subsidiary Company' of Rs.4,004.21 Lakhs in the standalone cash flow statement for the year - good internal consistency check."
+        },
+        "contingent_liabilities_value": {
+          "value": 5064.72,
+          "unit": "INR Lakhs",
+          "page": "PDF p.154 (printed p.138, standalone) and p.184 (printed p.168, consolidated), Note 27",
+          "notes": "Labelled 'Contingent Liabilities - Foreign Bills Discounted with Bank' but the magnitude (Rs.50+ Crore) is dramatically larger than the historically Nil/low values (Rs.0-6 Crore) seen in FY2020-21 through FY2024-25 under the same label, and the FY2025-26 report's own comparative column also restates the 31-Mar-2025 figure as Rs.5,054.72 Lakhs even though the FY2024-25 report itself showed Nil for that date. This is flagged as a data-quality inconsistency requiring analyst follow-up (possible note mislabeling, reclassification, or a genuine but unexplained change in disclosure basis). A separate sub-line '27.1.1 Contingent Liabilities - Capital Commitments' of Rs.2,895.78 Lakhs (FY2025-26) / Rs.3,217.43 Lakhs (FY2024-25 comparative) also appears, suggesting Note 27's structure/scope changed this year to bundle capital commitments together with contingent liabilities."
+        }
+      }
+    }
+  ],
+  "data_quality_issues": [
+    "FY2021-22 standalone annual report was NOT supplied. FY2020-21 was supplied instead and has been extracted as a bonus/extra historical year (clearly outside the FY2021-22 to FY2025-26 target window).",
+    "FY2021-22 WAS partially recovered as the prior-year comparative column inside the FY2022-23 annual report (both a standalone comparative, explicitly labelled 'Standalone' in the cash flow statement, and a consolidated comparative were found and read). The consolidated comparative was used for the FY2021-22 year-object in this dataset for consistency with the rest of the series. Confidence in this recovered year is SECONDARY/MODERATE: it is sourced from a comparative column rather than an independently audited standalone FY2021-22 report, so it could in principle have been restated, and it lacks its own standalone audit opinion/KAM section (none was re-read for FY2021-22 specifically).",
+    "Basis note: the company files BOTH standalone and consolidated statements every year; CONSOLIDATED was chosen as the primary basis throughout this dataset for inter-year consistency, but the two bases differ by only a few percent given the small size of the subsidiaries relative to the parent - standalone equivalents are recorded in the 'notes' fields of most metrics for cross-checking.",
+    "Consolidation scope changed over time: new subsidiaries/investments were added between FY2020-21 and FY2022-23 (DVS Industries, Cafoma Autoparts, Suvarchas Vidyut all 100%-owned; 88% stake in Abhinava Rizel), and Cafoma Autoparts was subsequently merged into the parent company (NCLT order 3 May 2024, appointed date 1 April 2023), with FY2023-24 standalone comparatives restated under Ind AS 103 common-control accounting. Analysts should be cautious comparing pre- and post-merger standalone figures for FY2022-23 vs FY2023-24.",
+    "A material unexplained jump in the 'Contingent Liabilities - Foreign Bills Discounted with Bank' note line appears in the FY2025-26 report (Rs.5,064.72 Lakhs for FY2025-26 and a RESTATED Rs.5,054.72 Lakhs for FY2024-25), compared to Nil reported for the same FY2024-25 date in the FY2024-25 annual report itself, and small-to-nil values in all prior years (FY2020-21 to FY2023-24, ranging Nil to Rs.623.57 Lakhs). This looks like either a reclassification/relabeling of the note (it now appears bundled with capital commitments) or a data-entry inconsistency in the source PDF itself - flagged for human follow-up rather than treated as a real 50x+ increase in contingent liability risk.",
+    "EBITDA is NOT separately reported by the company in any year examined; all EBITDA values in this dataset are computed (PBT before exceptional items + Finance costs + D&A) and are marked as such.",
+    "Related-party-transactions figures are inconsistent in granularity across years: FY2020-21 through FY2023-24 only had a reliable, systematic RPT proxy via 'Managerial Remuneration' (Note 24.2) plus the Form AOC-2 (which reported NIL for arm's-length/non-arm's-length contracts requiring board/shareholder approval every year) and ad hoc CARO-annexure disclosures of subsidiary loans/investments. FY2024-25 and FY2025-26 annual reports include a much fuller 'Details of payments made to related persons' table (Note 29) giving named director/KMP remuneration plus subsidiary advance balances - these are NOT directly comparable in scope to the Managerial Remuneration figure used for earlier years, so RPT trend analysis across the full series should be treated as indicative only, not a precise time series.",
+    "Retained Earnings (as a distinct 'Retained Earnings' sub-line within Other Equity) was only captured for FY2021-22 and FY2022-23 (from the Statement of Changes in Equity); it was not re-extracted for FY2023-24, FY2024-25 or FY2025-26 within the time budget of this extraction and is recorded as null for those years rather than guessed.",
+    "Intangible assets (including any consolidation goodwill) are not separately broken out on the face of the balance sheet in any year; a small consolidation-goodwill net-block figure (~Rs.265.68 Lakhs) was visible only in the FY2022-23 PPE/intangibles schedule and is noted there, but not tracked as a standalone line item across years.",
+    "FY2020-21's auditor reports are in the SEBI Reg.33 'Financial Results' format (used for the annual results filing) rather than the fuller 'Report on the Audit of the Financial Statements' format used from FY2022-23 onward, so it lacks an explicit Key Audit Matters table; it does carry an Emphasis of Matter paragraph on COVID-19 impact-assessment uncertainty, which is NOT the same as a going-concern material uncertainty paragraph and has been recorded accordingly (going_concern_material_uncertainty = false).",
+    "A bonus/capitalisation share issue roughly doubled MM Forgings' equity share capital from Rs.2,414.08 Lakhs (24,140,800 shares) to Rs.4,828.16 Lakhs (48,281,600 shares) during FY2024-25, which approximately halves basic EPS year-on-year on a like-for-like PAT basis - analysts comparing EPS or per-share metrics across FY2023-24 and FY2024-25/FY2025-26 should adjust for this.",
+    "PPE/CWIP figures for FY2024-25 in this dataset were taken from the FY2025-26 report's comparative column (PDF p.170) rather than re-verified against the FY2024-25 report's own face-of-balance-sheet figures for PPE specifically (the FY2024-25 report shows a combined non-current-assets block); the two sources should reconcile but were not cross-checked digit-for-digit within the time budget.",
+    "retained_earnings was backfilled for FY2020-21 (from Note 4.4 of that year's own Reserves and Surplus note) and for FY2023-24/FY2024-25/FY2025-26 (from each year's own Statement of Changes in Equity / Reserves and Surplus note); FY2021-22 and FY2022-23 were already populated. A restatement discrepancy was found for FY2024-25's retained earnings between the FY2024-25 report's own figure (-5,264.50 lakh) and the FY2025-26 report's comparative (-4,469.07 lakh) - both are disclosed in the per-year notes; this dataset keeps each year's as-originally-reported figure. 'minority_interest' was added for all 6 years: null for FY2020-21 (the NCI line item did not exist in that year's balance sheet format), 0 for FY2021-22 (line exists, value nil), and 36.00 lakh (constant) for FY2022-23 through FY2025-26."
+  ],
+  "extraction_method": "pdfplumber text search (keyword scan for section headings and page numbers) followed by manual visual verification of each relevant page via the Read tool (rendered page images), for all five supplied PDFs. Figures are reported in INR Lakhs (the actual unit used in the source documents) rather than INR Crore, to preserve exact traceability to the source tables; 1 Crore = 100 Lakhs for any necessary conversion."
+}

@@ -1,0 +1,63 @@
+{
+  "FY2021-22": {
+    "audit_opinion_type": "Unqualified",
+    "emphasis_of_matter_notes": null,
+    "going_concern_material_uncertainty": false,
+    "key_audit_matters": [
+      "Revenue recognition (Ind AS 115 timing of recognition)"
+    ],
+    "related_party_transactions_value": 60.82770000000001,
+    "contingent_liabilities_value": 75.8956,
+    "accounting_policy_changes_count": 0,
+    "is_synthetic": false
+  },
+  "FY2022-23": {
+    "audit_opinion_type": "Unqualified",
+    "emphasis_of_matter_notes": null,
+    "going_concern_material_uncertainty": false,
+    "key_audit_matters": [
+      "Revenue recognition (Ind AS 115 timing of recognition)"
+    ],
+    "related_party_transactions_value": 68.2974,
+    "contingent_liabilities_value": 70.0604,
+    "accounting_policy_changes_count": 0,
+    "is_synthetic": false
+  },
+  "FY2023-24": {
+    "audit_opinion_type": "Unqualified",
+    "emphasis_of_matter_notes": null,
+    "going_concern_material_uncertainty": false,
+    "key_audit_matters": [
+      "Revenue recognition (Ind AS 115 timing of recognition)",
+      "Determination of fair value of acquired business/assets (Multitech Auto, MAL Metalliks, ACIL Limited and JMT Auto Limited acquisitions/insolvency resolutions)"
+    ],
+    "related_party_transactions_value": 314.0587,
+    "contingent_liabilities_value": 78.9379,
+    "accounting_policy_changes_count": 0,
+    "is_synthetic": false
+  },
+  "FY2024-25": {
+    "audit_opinion_type": "Qualified",
+    "emphasis_of_matter_notes": null,
+    "going_concern_material_uncertainty": false,
+    "key_audit_matters": [
+      "Revenue recognition and recoverability of trade receivables"
+    ],
+    "related_party_transactions_value": 370.1096,
+    "contingent_liabilities_value": 233.5215,
+    "accounting_policy_changes_count": 0,
+    "is_synthetic": false
+  },
+  "FY2025-26": {
+    "audit_opinion_type": "Unqualified",
+    "emphasis_of_matter_notes": null,
+    "going_concern_material_uncertainty": false,
+    "key_audit_matters": [
+      "Revenue recognition and recoverability of trade receivables"
+    ],
+    "related_party_transactions_value": 488.7328,
+    "contingent_liabilities_value": 581.6061,
+    "accounting_policy_changes_count": 0,
+    "is_synthetic": false
+  }
+}
