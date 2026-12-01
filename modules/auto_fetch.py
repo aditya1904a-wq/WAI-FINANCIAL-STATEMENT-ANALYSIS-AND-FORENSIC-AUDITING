@@ -43,7 +43,7 @@ AUTO_DIR = PROJECT_ROOT / "data" / "processed" / "auto_fetched"
 AUTO_DIR.mkdir(parents=True, exist_ok=True)
 
 GEMINI_MODEL_SEARCH = "gemini-3.8-flash"
-GEMINI_MODEL_EXTRACT = "gemini-3.1-pro-preview"  # higher-accuracy model for the actual figure extraction
+GEMINI_MODEL_EXTRACT = "gemini-3.8-flash"  # higher-accuracy model for the actual figure extraction
 
 
 class AutoFetchError(Exception):
