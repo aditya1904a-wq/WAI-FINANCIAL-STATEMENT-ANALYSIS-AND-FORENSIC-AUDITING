@@ -42,8 +42,8 @@ from modules.ingest_extracted_data import _normalise_value, _normalise_opinion, 
 AUTO_DIR = PROJECT_ROOT / "data" / "processed" / "auto_fetched"
 AUTO_DIR.mkdir(parents=True, exist_ok=True)
 
-GEMINI_MODEL_SEARCH = "gemini-2.5-flash"
-GEMINI_MODEL_EXTRACT = "gemini-2.5-pro"  # higher-accuracy model for the actual figure extraction
+GEMINI_MODEL_SEARCH = "gemini-3.8-flash"
+GEMINI_MODEL_EXTRACT = "gemini-3.1-pro-preview"  # higher-accuracy model for the actual figure extraction
 
 
 class AutoFetchError(Exception):
